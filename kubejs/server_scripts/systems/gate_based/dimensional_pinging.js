@@ -21,89 +21,17 @@ ServerEvents.recipes((event) => {
         .itemOutputs('gtceu:dimensional_finder')
         .duration(3600)
         .stationResearch((researchRecipeBuilder) =>
-            researchRecipeBuilder.researchStack(Item.of('kubejs:coordinate_crystal')).EUt(GTValues.VHA[ZPM]).CWUt(24)
+            researchRecipeBuilder
+                .researchStack(Item.of('start_core:coordinate_crystal'))
+                .EUt(GTValues.VHA[ZPM])
+                .CWUt(24)
         )
         .EUtVHA(ZPM);
 
-    //Coordinate Crystals
-
-    event.recipes.gtceu
-        .dimensional_finder(id('abydos_coordinate_crystal'))
-        .itemInputs('kubejs:coordinate_crystal', '64x minecraft:sand', '16x gtceu:zpm_sensor')
-        .inputFluids('gtceu:naquadria 7200')
-        .chancedOutput('kubejs:abydos_coordinate_crystal', 500, 0)
-        .CWUt(48)
-        .totalCWU(230400)
-        .EUtVHA(UV)
-        .dimension('minecraft:overworld');
-
-    event.recipes.gtceu
-        .dimensional_finder(id('nether_coordinate_crystal'))
-        .itemInputs('kubejs:coordinate_crystal', '64x minecraft:netherrack', '16x gtceu:uv_sensor')
-        .inputFluids('minecraft:lava 50000')
-        .chancedOutput('kubejs:nether_coordinate_crystal', 500, 0)
-        .CWUt(192)
-        .totalCWU(921600)
-        .EUtVHA(UEV)
-        .dimension('sgjourney:abydos');
-
-    event.recipes.gtceu
-        .dimensional_finder(id('end_coordinate_crystal'))
-        .itemInputs('kubejs:coordinate_crystal', '64x minecraft:end_stone', '16x gtceu:uhv_sensor')
-        .inputFluids('gtceu:echo_r 7200')
-        .chancedOutput('kubejs:end_coordinate_crystal', 500, 0)
-        .CWUt(384)
-        .totalCWU(1843200)
-        .EUtVA(UIV)
-        .dimension('minecraft:the_nether');
-
-    /*event.recipes.gtceu.dimensional_finder(id('lantea_coordinate_crystal'))
-        .itemInputs('kubejs:coordinate_crystal', 'minecraft:prismarine', 'gtceu:uev_sensor')
-        .inputFluids('gtceu:rhexis 9072') //its just a fluid you cant make
-        .chancedOutput('kubejs:lantea_coordinate_crystal', 250, 50)
-        .duration(12000)
-        .EUtVHA(UEV)
-        .dimension('minecraft:the_nether');
-
-    event.recipes.gtceu.dimensional_finder(id('cavum_coordinate_crystal'))
-        .itemInputs('kubejs:coordinate_crystal', 'minecraft:obsidian', 'gtceu:uiv_sensor')
-        .inputFluids('gtceu:rhexis 9072') //its just a fluid you cant make
-        .chancedOutput('kubejs:cavum_coordinate_crystal', 250, 50)
-        .duration(12000)
-        .EUtVHA(UIV)
-        .dimension('minecraft:the_end');
-
-    event.recipes.gtceu.dimensional_finder(id('sea_coordinate_crystal'))
-        .itemInputs('kubejs:coordinate_crystal', 'minecraft:water_bucket', 'gtceu:uxv_sensor')
-        .inputFluids('gtceu:rhexis 9072') //its just a fluid you cant make
-        .chancedOutput('kubejs:sea_coordinate_crystal', 250, 50)
-        .duration(12000)
-        .EUtVHA(UXV)
-        .dimension('minecraft:lantea');
-
-    event.recipes.gtceu.dimensional_finder(id('void_coordinate_crystal'))
-        .itemInputs('kubejs:coordinate_crystal', 'minecraft:stone', 'gtceu:opv_sensor')
-        .inputFluids('gtceu:rhexis 9072') //its just a fluid you cant make
-        .chancedOutput('kubejs:void_coordinate_crystal', 250, 50)
-        .duration(12000)
-        .EUt(4*GTValues.VHA[UXV])
-        .dimension('minecraft:cavum_tenebrae');*/
-
-    /**
-     * @param {string} type
-     * @param {number} EUTScale
-     */
-    const crystalDuping = (type, EUTScale) => {
-        event.recipes.gtceu
-            .scanner(id(`${type}_crystal_duping`))
-            .itemInputs('kubejs:coordinate_crystal', `kubejs:${type}_coordinate_crystal`)
-            .itemOutputs(`2x kubejs:${type}_coordinate_crystal`)
-            .duration(3000)
-            .EUt(GTValues.VHA[ZPM] * Math.pow(4, EUTScale));
-    };
-    crystalDuping('abydos', 0);
-    crystalDuping('nether', 1);
-    crystalDuping('end', 2);
+    // todo: remove in Iota
+    event
+        .shapeless('start_core:coordinate_crystal', ['kubejs:coordinate_crystal'])
+        .id(id('exchange_coordinate_crystals'));
 });
 
 /**
@@ -112,40 +40,28 @@ ServerEvents.recipes((event) => {
  * @param {string} gate
  */
 const dimensionGS = (realmId, realm, gate) => {
-    // Coordinate crystal consumption
-    ItemEvents.rightClicked(`kubejs:${realm}_coordinate_crystal`, (event) => {
-        const { player, server } = event;
-
-        if (player.isCrouching()) {
-            server.runCommandSilent(
-                `execute at ${player.username} run playsound minecraft:block.enchantment_table.use player ${player.username} ~ ~ ~`
-            );
-            Utils.server.runCommandSilent(
-                `title ${player.username} title {"text":"You are being watched","color":"dark_gray","obfuscated":"true"}`
-            );
-            // eslint-disable-next-line no-unused-vars
-            server.scheduleInTicks(15, (ctx) => {
-                player.sendSystemMessage(
-                    Text.translate('effects.crystals.success').append(
-                        Text.translate(`effects.crystals.success.${realm}`)
-                    )
-                );
-                server.runCommand(
-                    `execute as ${player.username} run sgjourney stargateNetwork address ${realmId}:${realmId === 'minecraft' ? `the_${realm}` : realm}`
-                );
-            });
-        }
-    });
-
     //Dimensional Gamestages
     BlockEvents.rightClicked(`sgjourney:${gate}_stargate`, (event) => {
         const { player, item, server } = event;
 
-        if (item.id !== `kubejs:${realm}_coordinate_crystal`) return;
+        if (item.getId() !== 'start_core:coordinate_crystal' || !item.getId().match(/kubejs:.*_coordinate_crystal/)) {
+            return;
+        }
 
-        item.count--;
+        let discoveredRealm =
+            item.getId() === 'start_core:coordinate_crystal'
+                ? item.nbt.dimension &&
+                  item.nbt.is_dimension &&
+                  item.nbt.is_dimension === true &&
+                  item.nbt.engraved &&
+                  item.nbt.engraved === true
+                    ? item.nbt.dimension
+                    : null
+                : item.getId().split(':')[1].replace('the_', '').split('_')[0];
+
+        if (realm !== discoveredRealm) return;
+
         player.stages.add(`access_${realm}`);
-        server.runCommandSilent(`give ${player.username} kubejs:coordinate_crystal`);
         server.runCommandSilent(
             `execute at ${player.username} run playsound bingus:recall player ${player.username} ~ ~ ~`
         );
