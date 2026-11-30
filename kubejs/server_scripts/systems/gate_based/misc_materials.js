@@ -114,7 +114,7 @@ ServerEvents.recipes((event) => {
         .laser_engraver(id('coordinate_crystal'))
         .itemInputs('gtceu:exquisite_purified_naquadah_gem')
         .notConsumable('gtceu:nether_star_lens')
-        .itemOutputs('kubejs:coordinate_crystal')
+        .itemOutputs('start_core:coordinate_crystal')
         .duration(240)
         .EUtVHA(ZPM);
 
