@@ -612,7 +612,15 @@
 			size: 1.0d
 			tasks: [{
 				id: "7DE9755716893BE3"
-				item: "kubejs:nether_coordinate_crystal"
+				item: {
+					Count: 1
+					id: "start_core:coordinate_crystal"
+					tag: {
+						dimension: "minecraft:the_nether"
+						engaved: 1b
+						is_dimension: 1b
+					}
+				}
 				type: "item"
 			}]
 			x: 1.5d

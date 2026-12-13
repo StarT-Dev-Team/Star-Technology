@@ -2174,7 +2174,15 @@
 			shape: "gear"
 			tasks: [{
 				id: "3C82B2D2AF0F6099"
-				item: "kubejs:end_coordinate_crystal"
+				item: {
+					Count: 1
+					id: "start_core:coordinate_crystal"
+					tag: {
+						dimension: "minecraft:the_end"
+						engaved: 1b
+						is_dimension: 1b
+					}
+				}
 				type: "item"
 			}]
 			x: -9.5d

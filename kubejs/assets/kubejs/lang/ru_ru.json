@@ -13,14 +13,6 @@
     "effects.sand_erosion.message": "§eПески Абидоса разъедают вас...",
     "effects.uranium_fever.message": "§aУрановая лихорадка §fсвалила вас с ног...",
 
-    "effects.crystals.success.abydos": "Когда вы поглощаете эхо кристалла координат, вы слышите шепчущие голоса, а перед вашими глазами возникают странные числа вместе с видениями песчаных дюн и затерянного мира, погребённого под песком и пылью.",
-    "effects.crystals.success.nether": "Когда вы поглощаете эхо кристалла координат, вы слышите шепчущие голоса, а перед вашими глазами возникают странные числа вместе с видениями адского пейзажа из огня и разрушения.",
-    "effects.crystals.success.end": "Когда вы поглощаете эхо кристалла координат, вы слышите шепчущие голоса, а перед вашими глазами возникают странные числа вместе с видениями надвигающейся бездны, что темнее любой ночи.",
-    "effects.crystals.failure.start": "§kСоздатель Врат§r ещё не доволен вами.... Терпение",
-    "effects.crystals.failure.nether": "§4Преисподняя§r ещё не готова принять вас.",
-    "effects.crystals.failure.end": "§5Вторящая бездна§r ещё не готова принять вас.",
-    "effects.crystals.failure.punish": "Ваш разум затуманивается от замешательства",
-
     "effect.kubejs.reach": "Дальность взаимодействия",
 
     "information.kubejs.coordinate_crystals": "Присядьте и нажмите ПКМ, держа кристалл координат в воздухе, чтобы поглотить его скрытые знания.\n\nПрисядьте и нажмите ПКМ кристаллом координат по Звёздным вратам, чтобы получить доступ к их измерению.",
@@ -212,15 +204,6 @@
     "item.kubejs.uipic_chip.tooltip": "§7Ультра-колоссальная силовая ИМС",
     "item.kubejs.rift_infused_soc": "RISoC",
     "item.kubejs.rift_infused_soc.tooltip": "§7Заряженная рифтом система на кристалле",
-
-    "item.kubejs.blank_dimensional_coordinate_crystal": "Пустой пространственный кристалл координат",
-    "item.kubejs.blank_dimensional_coordinate_crystal.tooltip": "Если повезёт, вы сможете найти §l§uДом",
-    "item.kubejs.abydos_coordinate_crystal": "Записанный кристалл координат: Абидос",
-    "item.kubejs.abydos_coordinate_crystal.tooltip": "§eДревние пески",
-    "item.kubejs.nether_coordinate_crystal": "Записанный кристалл координат: Незер",
-    "item.kubejs.nether_coordinate_crystal.tooltip": "§4Пылающий ад",
-    "item.kubejs.end_coordinate_crystal": "Записанный кристалл координат: Энд",
-    "item.kubejs.end_coordinate_crystal.tooltip": "§5Драконья пустота",
 
     "item.kubejs.abydos_talisman": "Ожерелье фараона",
     "item.kubejs.abydos_talisman.tooltip": "§eДревнее ожерелье, когда-то принадлежавшее великим фараонам.",
@@ -900,7 +883,6 @@
     "effects.crystals.gate.abydos": "§7Вы чувствуете связь с §eСухими Песками§7.",
     "effects.crystals.gate.end": "§7Вы чувствуете связь с §5Пустотой Бездны§7.",
     "effects.crystals.gate.nether": "§7Вы чувствуете связь с §4Адским Пламенем§7.",
-    "effects.crystals.success": "§7Когда вы поглощаете отголоски §8координатного кристалла§7, вы слышите шёпот голосов, и перед вашими глазами появляются странные числа, ",
     "effects.dimensions.subtitle.abydos": "Поглотите координатный кристалл Абидоса, чтобы войти в эту область.",
     "effects.dimensions.subtitle.end": "Поглотите координатный кристалл Края, чтобы войти в это измерение.",
     "effects.dimensions.subtitle.inaccessible": "Как вы вообще попытались это сделать?",
