@@ -496,7 +496,15 @@
 			size: 1.0d
 			tasks: [{
 				id: "0D5B1D6D6083AF47"
-				item: "kubejs:abydos_coordinate_crystal"
+				item: {
+					Count: 1
+					id: "start_core:coordinate_crystal"
+					tag: {
+						dimension: "sgjourney:abydos"
+						engaved: 1b
+						is_dimension: 1b
+					}
+				}
 				type: "item"
 			}]
 			x: -6.0d
@@ -515,7 +523,7 @@
 			size: 1.0d
 			tasks: [{
 				id: "78DA046B7DA56437"
-				item: "kubejs:coordinate_crystal"
+				item: "start_core:coordinate_crystal"
 				type: "item"
 			}]
 			x: -5.0d

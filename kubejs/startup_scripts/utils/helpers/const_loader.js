@@ -144,3 +144,13 @@ const $StarTElements = Java.loadClass('com.startechnology.start_core.elements.St
 
 const $FillDirection = Java.loadClass('com.lowdragmc.lowdraglib2.gui.ui.data.FillDirection');
 const $GuiTextureGroup = Java.loadClass('com.lowdragmc.lowdraglib2.gui.texture.GuiTextureGroup');
+
+const $HeatChamberMachine = Java.loadClass('com.startechnology.start_core.machine.heat_chamber.HeatChamberMachine');
+
+const $DimensionalFinderMachine = Java.loadClass(
+    'com.startechnology.start_core.machine.dimensional_finder.DimensionalFinderMachine'
+);
+
+const $RunicCircuitryAssemblyStationMachine = Java.loadClass(
+    'com.startechnology.start_core.machine.runic_circuitry.RunicCircuitryAssemblyStationMachine'
+);

@@ -139,7 +139,9 @@
         scene
             .overlay()
             .showControls(util.vector().blockSurface([4, 1, 4], Direction.UP), PonderPointing.DOWN, 80)
-            .withItem('kubejs:abydos_coordinate_crystal')
+            .withItem(
+                Item.of('start_core:coordinate_crystal', '{dimension:"sgjourney:abydos",engraved:1b,is_dimension:1b}')
+            )
             .rightClick();
 
         scene.idle(100);
