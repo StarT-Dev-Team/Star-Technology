@@ -324,24 +324,24 @@ ServerEvents.recipes((event) => {
                     .itemInputs(
                         'sgjourney:classic_stargate_ring_block',
                         'kubejs:csg_chevron',
-                        '6x kubejs:activated_stargate_rod'
+                        '4x kubejs:activated_stargate_rod'
                     )
                     .next()
                     .itemInputs(
                         'kubejs:csg_field_stabiliser',
-                        'kubejs:csg_reinforced_plating',
+                        'kubejs:proto_solarus_rune',
                         '2x kubejs:activated_stargate_rod'
                     )
                     .next()
                     .itemInputs(
-                        'kubejs:proto_solarus_rune',
+                        '2x kubejs:csg_reinforced_plating',
                         '3x kubejs:proto_energized_rune',
-                        'kubejs:proto_lunarus_rune'
+                        '2x kubejs:activated_stargate_rod'
                     )
                     .next()
                     .itemInputs(
                         'kubejs:csg_field_stabiliser',
-                        'kubejs:csg_reinforced_plating',
+                        'kubejs:proto_lunarus_rune',
                         '2x kubejs:activated_stargate_rod'
                     )
             )
@@ -357,24 +357,24 @@ ServerEvents.recipes((event) => {
                     .itemInputs(
                         'sgjourney:classic_stargate_ring_block',
                         'kubejs:csg_dimensional_supercomputer',
-                        '6x kubejs:activated_stargate_rod'
+                        '4x kubejs:activated_stargate_rod'
                     )
                     .next()
                     .itemInputs(
                         'kubejs:csg_stellar_access_point',
-                        'kubejs:csg_reinforced_plating',
+                        '6x kubejs:proto_lunarus_rune',
                         '2x kubejs:activated_stargate_rod'
                     )
                     .next()
                     .itemInputs(
-                        '6x kubejs:proto_solarus_rune',
+                        '2x kubejs:csg_reinforced_plating',
                         '4x kubejs:proto_energized_rune',
-                        '6x kubejs:proto_lunarus_rune'
+                        '2x kubejs:activated_stargate_rod'
                     )
                     .next()
                     .itemInputs(
                         'kubejs:csg_stellar_access_point',
-                        'kubejs:csg_reinforced_plating',
+                        '6x kubejs:proto_solarus_rune',
                         '2x kubejs:activated_stargate_rod'
                     )
             )
