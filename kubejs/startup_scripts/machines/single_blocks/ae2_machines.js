@@ -13,6 +13,6 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .create('me_assembler', 'simple')
         .tiersBetween(GTValues.LV, GTValues.UIV)
         .definition((tier, builder) => {
-            builder.recipeType('me_assembler').workableTieredHullModel('gtceu:block/machines/assembler');
+            builder.recipeType('me_assembler').workableTieredHullModel('gtceu:block/machines/me_assembler');
         });
 });
