@@ -210,6 +210,7 @@ declare namespace internal.kjs {
     interface BlockTypeRegistry {
         _default: BasicBlockJS$Builder;
         basic: BasicBlockJS$Builder;
+        cardinal: BasicBlockJS$Builder;
     }
 
     import BasicMobEffect$Builder = dev.latvian.mods.kubejs.misc.BasicMobEffect$Builder;

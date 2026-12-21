@@ -76,6 +76,7 @@ declare namespace internal.dev.latvian.mods.kubejs.block {
         rightClick(callbackJS: $wrapped<Consumer<BlockRightClickedEventJS>>): TSelf;
         // blockEntity(callback: $wrapped<Consumer<BlockEntityInfo>>): TSelf;
         // pickBlock(pickBlockCallback: $wrapped<Consumer<PickBlockCallbackJS>>): TSelf;
+        modelJson: Object; // texture model for blocks
     }
 
     interface BlockBuilder extends BlockBuilder__Blueprint<BlockBuilder> {}
