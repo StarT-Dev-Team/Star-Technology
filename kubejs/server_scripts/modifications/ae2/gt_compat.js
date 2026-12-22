@@ -11,13 +11,6 @@ ServerEvents.recipes((event) => {
         .EUt(16);
 
     event.recipes.gtceu
-        .macerator(id('fluix_dust'))
-        .itemInputs('ae2:fluix_crystal')
-        .itemOutputs('ae2:fluix_dust')
-        .duration(88)
-        .EUt(2);
-
-    event.recipes.gtceu
         .macerator(id('sky_dust'))
         .itemInputs('ae2:sky_stone_block')
         .itemOutputs('ae2:sky_dust')
