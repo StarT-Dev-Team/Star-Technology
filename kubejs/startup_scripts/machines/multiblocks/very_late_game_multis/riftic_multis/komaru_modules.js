@@ -36,6 +36,22 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT);
 });
 
+global.recipeTypeUI({
+    name: 'riftic_infusion_assembly',
+    size: [136, 101],
+    progress: {
+        pos: [85, 21],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 16, columns: 4 },
+        { type: 'item', index: 16, pos: [116, 49] },
+        { type: 'fluid', index: 0, pos: [4, 79], count: 6 },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [116, 22] }],
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     // === Basic Modules ===
     event

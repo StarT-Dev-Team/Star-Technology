@@ -193,6 +193,35 @@ declare namespace internal.com.gregtechceu.gtceu.api.recipe {
     }
 }
 
+declare namespace internal.com.gregtechceu.gtceu.api.recipe.ui {
+    import ResourceLocation = net.minecraft.resources.ResourceLocation;
+    import IGuiTexture = com.lowdragmc.lowdraglib2.gui.texture.IGuiTexture;
+    import SpriteTexture = com.lowdragmc.lowdraglib2.gui.texture.SpriteTexture;
+    import FillDirection = com.lowdragmc.lowdraglib2.gui.ui.data.FillDirection;
+
+    const CustomRecipeTypeUIs: {
+        register(recipeType: $wrapped<ResourceLocation>, layout: RecipeUILayoutBuilder): void;
+    };
+
+    interface RecipeUILayoutBuilder extends $object<'com.gregtechceu.gtceu.api.recipe.ui.RecipeUILayoutBuilder'> {
+        itemSlot(id: string, x: number, y: number, width: number, height: number, background: IGuiTexture): this;
+        fluidSlot(id: string, x: number, y: number, width: number, height: number, background: IGuiTexture): this;
+        progressBar(
+            x: number,
+            y: number,
+            width: number,
+            height: number,
+            sheet: SpriteTexture,
+            direction: FillDirection
+        ): this;
+        image(x: number, y: number, width: number, height: number, texture: IGuiTexture): this;
+    }
+
+    const RecipeUILayoutBuilder: $class<RecipeUILayoutBuilder> & {
+        new (width: number, height: number): RecipeUILayoutBuilder;
+    };
+}
+
 declare namespace internal.com.gregtechceu.gtceu.api.recipe.category {
     interface GTRecipeCategory extends $object<'com.gregtechceu.gtceu.api.recipe.category.GTRecipeCategory'> {}
 }
@@ -2256,6 +2285,8 @@ declare namespace internal.kjs {
         'com.gregtechceu.gtceu.api.blockentity.MetaMachineBlockEntity': typeof internal.com.gregtechceu.gtceu.api.blockentity.MetaMachineBlockEntity;
         'com.gregtechceu.gtceu.api.blockentity.PipeBlockEntity': typeof internal.com.gregtechceu.gtceu.api.blockentity.PipeBlockEntity;
         'com.gregtechceu.gtceu.api.pipenet.IPipeNode': typeof internal.com.gregtechceu.gtceu.api.pipenet.IPipeNode;
+        'com.gregtechceu.gtceu.api.recipe.ui.CustomRecipeTypeUIs': typeof internal.com.gregtechceu.gtceu.api.recipe.ui.CustomRecipeTypeUIs;
+        'com.gregtechceu.gtceu.api.recipe.ui.RecipeUILayoutBuilder': typeof internal.com.gregtechceu.gtceu.api.recipe.ui.RecipeUILayoutBuilder;
         'com.gregtechceu.gtceu.api.gui.editor.EditableMachineUI': typeof internal.com.gregtechceu.gtceu.api.gui.editor.EditableMachineUI;
         'com.gregtechceu.gtceu.api.gui.texture.UVSpriteTexture': typeof internal.com.gregtechceu.gtceu.api.gui.texture.UVSpriteTexture;
         'com.gregtechceu.gtceu.api.gui.widget.ProgressTextureBar': typeof internal.com.gregtechceu.gtceu.api.gui.widget.ProgressTextureBar;

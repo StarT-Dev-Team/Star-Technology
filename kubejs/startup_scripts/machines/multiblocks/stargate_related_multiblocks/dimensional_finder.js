@@ -1,3 +1,19 @@
+global.recipeTypeUI({
+    name: 'dimensional_finder',
+    size: [114, 44],
+    progress: {
+        pos: [65, 12],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_REPLICATOR,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 13] },
+        { type: 'item', index: 1, pos: [25, 4], count: 2 },
+        { type: 'fluid', index: 0, pos: [25, 22], size: [36, 18] },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [93, 13] }],
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('dimensional_finder', 'multiblock')

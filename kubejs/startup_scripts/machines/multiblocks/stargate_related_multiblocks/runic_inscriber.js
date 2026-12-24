@@ -8,6 +8,21 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .setSound(GTSoundEntries.ASSEMBLER);
 });
 
+global.recipeTypeUI({
+    name: 'runic_inscribe_manipulate',
+    size: [100, 44],
+    progress: {
+        pos: [48, 12],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_REPLICATOR,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 2 },
+        { type: 'fluid', index: 0, pos: [13, 22] },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [79, 13] }],
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('runic_inscribe_manipulate', 'multiblock')

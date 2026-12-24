@@ -8,6 +8,27 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .setSound(GTSoundEntries.REPLICATOR);
 });
 
+global.recipeTypeUI({
+    name: 'draco_infusion',
+    size: [164, 80],
+    progress: {
+        pos: [93, 30],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_FUSION,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [38, 30] },
+        { type: 'item', index: 1, pos: [24, 5] },
+        { type: 'item', index: 2, pos: [52, 5] },
+        { type: 'item', index: 3, pos: [13, 30] },
+        { type: 'item', index: 4, pos: [63, 30] },
+        { type: 'item', index: 5, pos: [24, 55] },
+        { type: 'item', index: 6, pos: [52, 55] },
+        { type: 'fluid', index: 0, pos: [93, 58], size: [53, 12] },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [126, 31] }],
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('draco_infusion', 'multiblock')

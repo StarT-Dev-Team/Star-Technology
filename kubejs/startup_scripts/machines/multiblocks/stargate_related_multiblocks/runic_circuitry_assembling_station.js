@@ -8,6 +8,22 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .setSound(GTSoundEntries.ELECTROLYZER);
 });
 
+global.recipeTypeUI({
+    name: 'runic_circuitry_assembling_station',
+    size: [98, 45],
+    progress: {
+        pos: [49, 22],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_CIRCUIT,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [50, 2] },
+        { type: 'item', index: 1, pos: [22, 6], count: 2, columns: 1 },
+        { type: 'fluid', index: 0, pos: [4, 6], size: [18, 36] },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [77, 15] }],
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('runic_circuitry_assembling_station', 'multiblock')

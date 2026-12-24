@@ -7,6 +7,21 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .setProgressBar(GuiTextures.PROGRESS_BAR_DISTILLATION_TOWER, $FillDirection.LEFT_TO_RIGHT);
 });
 
+global.recipeTypeUI({
+    name: 'molten_destabilizing',
+    size: [160, 102],
+    progress: {
+        pos: [33, 8],
+        size: [60, 80],
+        texture: GuiTextures.PROGRESS_BAR_DISTILLATION_TOWER,
+    },
+    inputs: [{ type: 'fluid', index: 0, pos: [12, 40] }],
+    outputs: [
+        { type: 'item', index: 0, pos: [75, 4], count: 12, columns: 4 },
+        { type: 'fluid', index: 0, pos: [75, 58], count: 8, columns: 4 },
+    ],
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('molten_destabiliser', 'multiblock')
