@@ -8,6 +8,22 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .setSound(GTSoundEntries.REPLICATOR);
 });
 
+global.recipeTypeUI({
+    name: 'kaleidoscopic_fractalizer',
+    size: [124, 62],
+    progress: {
+        pos: [72, 21],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_FUSION,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [6, 4], count: 3 },
+        { type: 'item', index: 3, pos: [6, 40], count: 3 },
+        { type: 'fluid', index: 0, pos: [1, 22], size: [54, 18] },
+    ],
+    outputs: [{ type: 'fluid', index: 0, pos: [104, 4], count: 3, columns: 1 }],
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('kaleidoscopic_fractalizer', 'multiblock')
