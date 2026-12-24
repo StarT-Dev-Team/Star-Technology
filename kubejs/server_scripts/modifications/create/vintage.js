@@ -350,3 +350,15 @@ ServerEvents.recipes((event) => {
             .id(id(`centrifugation/pure_${mainOre}`));
     });
 });
+
+ServerEvents.highPriorityData((event) => {
+    ['aluminum', 'electrum', 'palladium', 'platinum', 'rhodium'].forEach((metal) => {
+        ['rod', 'wire'].forEach((part) => {
+            event.addJson(`vintage:recipes/craft/${metal}_${part}`, {
+                type: 'minecraft:crafting_shaped',
+                result: { item: `vintage:${metal}_${part}` },
+                conditions: [{ type: 'forge:false' }],
+            });
+        });
+    });
+});

@@ -424,3 +424,43 @@ ServerEvents.recipes((event) => {
         .duration(80)
         .EUt(28);
 });
+
+ServerEvents.highPriorityData((event) => {
+    /**
+     * @param {string} mod
+     * @param {string} name
+     * @param {[number, number]} height
+     * @param {[number, number]} leaves
+     * @param {string} fluid
+     * @param {number} amount
+     * @param {boolean} [anyAxis]
+     */
+    const treeExtractor = (mod, name, height, leaves, fluid, amount, anyAxis) => {
+        /* eslint-disable id-match, camelcase */
+        /** @type {{ Name: string, [key: string]: any }} */
+        const trunk = { Name: `${mod}:${name}_log` };
+        if (!anyAxis) trunk.Properties = { axis: 'y' };
+
+        event.addJson(`thermal:recipes/devices/tree_extractor/tree_extractor_${name}`, {
+            type: 'thermal:tree_extractor',
+            trunk: [trunk],
+            leaves: [{ Name: `${mod}:${name}_leaves`, Properties: { persistent: 'false' } }],
+            sapling: `${mod}:${name}_sapling`,
+            min_height: height[0],
+            max_height: height[1],
+            min_leaves: leaves[0],
+            max_leaves: leaves[1],
+            result: { fluid: `thermal:${fluid}`, amount: amount },
+        });
+        /* eslint-enable id-match, camelcase */
+    };
+
+    treeExtractor('minecraft', 'oak', [4, 10], [16, 24], 'resin', 15, true);
+    treeExtractor('minecraft', 'cherry', [4, 8], [16, 24], 'resin', 15, true);
+    treeExtractor('minecraft', 'spruce', [5, 16], [8, 12], 'resin', 25);
+    treeExtractor('minecraft', 'acacia', [5, 10], [8, 12], 'resin', 15);
+    treeExtractor('minecraft', 'birch', [5, 13], [16, 24], 'sap', 10);
+    treeExtractor('minecraft', 'dark_oak', [5, 8], [16, 24], 'sap', 20);
+    treeExtractor('minecraft', 'jungle', [5, 16], [16, 24], 'latex', 15);
+    treeExtractor('thermal', 'rubberwood', [4, 16], [16, 24], 'latex', 30);
+});
