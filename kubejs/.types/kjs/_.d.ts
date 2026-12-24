@@ -395,10 +395,10 @@ declare namespace internal.kjs.jsonio {
     interface JsonIO extends $object<'internal.kjs.jsonio.JsonIO'> {}
 
     const JsonIO: $class<JsonIO> & {
-        read(path: string): string;
-        write(path: string, data: string): void;
-        readJson(path: string): string;
-        writeJson(path: string, data: string): void;
+        read(path: string): Object;
+        write(path: string, data: Object): void;
+        readJson(path: string): Object;
+        writeJson(path: string, data: Object): void;
     };
 }
 

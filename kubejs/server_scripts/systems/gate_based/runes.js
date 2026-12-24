@@ -4,15 +4,16 @@ ServerEvents.recipes((event) => {
     /**
      * @param {string} output
      * @param {string} plate
-     * @param {string} catalyst
+     * @param {string[]} inputs
      * @param {string} fluid
      * @param {number} EU
      * @param {number} duration
      */
-    let rcasRecipe = (output, plate, catalyst, fluid, EU, duration) => {
+    let rcasRecipe = (output, plate, inputs, fluid, EU, duration) => {
         let rcas = event.recipes.gtceu
             .runic_circuitry_assembling_station(id(output))
-            .itemInputs('kubejs:' + plate, catalyst)
+            .itemInputs('kubejs:' + plate)
+            .itemInputs(inputs)
             .itemOutputs('kubejs:' + output)
             .duration(duration)
             .EUt(EU);
@@ -25,7 +26,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'proto_solarus_rune',
         'csg_enscription_plate',
-        '64x gtceu:indium_gallium_phosphide_dust',
+        ['64x gtceu:indium_gallium_phosphide_dust', 'kubejs:fire_infused_shard'],
         'gtceu:nether_star_concentrate 576',
         GTValues.VHA[ZPM],
         600
@@ -33,7 +34,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'proto_energized_rune',
         'csg_enscription_plate',
-        '64x gtceu:indium_gallium_phosphide_dust',
+        ['64x gtceu:indium_gallium_phosphide_dust', 'kubejs:energized_nether_star_shard'],
         'gtceu:nether_star_concentrate 576',
         GTValues.VHA[ZPM],
         600
@@ -41,7 +42,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'proto_lunarus_rune',
         'csg_enscription_plate',
-        '64x gtceu:indium_gallium_phosphide_dust',
+        ['64x gtceu:indium_gallium_phosphide_dust', 'kubejs:ice_infused_shard'],
         'gtceu:nether_star_concentrate 576',
         GTValues.VHA[ZPM],
         600
@@ -49,7 +50,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'csg_dpu',
         'csg_enscription_chip',
-        '8x gtceu:indium_gallium_phosphide_dust',
+        ['8x gtceu:indium_gallium_phosphide_dust'],
         'gtceu:nether_star_concentrate 72',
         GTValues.VHA[ZPM],
         600
@@ -58,7 +59,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'runic_reinforced_plating',
         'asg_enscription_plate',
-        '64x gtceu:silicon_carbide_over_bismuth_tritelluride_dust',
+        ['64x gtceu:silicon_carbide_over_bismuth_tritelluride_dust', '16x gtceu:zirconium_selenide_diiodide_foil'],
         'gtceu:runic_convergence_infusion 5000',
         GTValues.VHA[UEV],
         600
@@ -66,7 +67,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'runic_pathway_plating',
         'asg_enscription_plate',
-        '64x gtceu:silicon_carbide_over_bismuth_tritelluride_dust',
+        ['64x gtceu:silicon_carbide_over_bismuth_tritelluride_dust', '16x gtceu:ancient_runicalium_foil'],
         'gtceu:runic_convergence_infusion 5000',
         GTValues.VHA[UEV],
         600
@@ -74,7 +75,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'runic_stabilization_plating',
         'asg_enscription_plate',
-        '64x gtceu:silicon_carbide_over_bismuth_tritelluride_dust',
+        ['64x gtceu:silicon_carbide_over_bismuth_tritelluride_dust', '16x gtceu:zalloy_foil'],
         'gtceu:runic_convergence_infusion 5000',
         GTValues.VHA[UEV],
         600
@@ -82,7 +83,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'runic_transportation_plating',
         'asg_enscription_plate',
-        '64x gtceu:silicon_carbide_over_bismuth_tritelluride_dust',
+        ['64x gtceu:silicon_carbide_over_bismuth_tritelluride_dust', '16x gtceu:stellarium_foil'],
         'gtceu:runic_convergence_infusion 5000',
         GTValues.VHA[UEV],
         600
@@ -90,7 +91,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'asg_dpu',
         'asg_enscription_chip',
-        '8x gtceu:silicon_carbide_over_bismuth_tritelluride_dust',
+        ['8x gtceu:silicon_carbide_over_bismuth_tritelluride_dust'],
         'gtceu:runic_convergence_infusion 750',
         GTValues.VHA[UEV],
         600
@@ -99,7 +100,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'transcension_engraved_undina_sigil',
         'dsg_enscription_plate',
-        'kubejs:undina_singularity',
+        ['kubejs:undina_singularity'],
         'gtceu:draconic_stabilization_mixture 6250',
         GTValues.VHA[UXV],
         600
@@ -107,7 +108,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'transcension_engraved_sylvestris_sigil',
         'dsg_enscription_plate',
-        'kubejs:sylvestris_singularity',
+        ['kubejs:sylvestris_singularity'],
         'gtceu:draconic_stabilization_mixture 6250',
         GTValues.VHA[UXV],
         600
@@ -115,7 +116,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'transcension_engraved_gnomus_sigil',
         'dsg_enscription_plate',
-        'kubejs:gnomus_singularity',
+        ['kubejs:gnomus_singularity'],
         'gtceu:draconic_stabilization_mixture 6250',
         GTValues.VHA[UXV],
         600
@@ -123,7 +124,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'transcension_engraved_vulcanus_sigil',
         'dsg_enscription_plate',
-        'kubejs:vulcanus_singularity',
+        ['kubejs:vulcanus_singularity'],
         'gtceu:draconic_stabilization_mixture 6250',
         GTValues.VHA[UXV],
         600
@@ -131,7 +132,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'transcension_engraved_illustris_sigil',
         'dsg_enscription_plate',
-        'kubejs:illustris_singularity',
+        ['kubejs:illustris_singularity'],
         'gtceu:draconic_stabilization_mixture 6250',
         GTValues.VHA[UXV],
         600
@@ -139,7 +140,7 @@ ServerEvents.recipes((event) => {
     rcasRecipe(
         'transcension_engraved_tenebrosus_sigil',
         'dsg_enscription_plate',
-        'kubejs:tenebrosus_singularity',
+        ['kubejs:tenebrosus_singularity'],
         'gtceu:draconic_stabilization_mixture 6250',
         GTValues.VHA[UXV],
         600

@@ -101,22 +101,4 @@ ServerEvents.recipes((event) => {
         .duration(120)
         .circuit(3)
         .EUtVA(LV);
-
-    // Maint Decomp
-    event.recipes.gtceu
-        .arc_furnace(id('maint_decomp_fix'))
-        .itemInputs('gtceu:maintenance_hatch')
-        .inputFluids('gtceu:oxygen 569')
-        .itemOutputs('8x gtceu:steel_ingot', 'gtceu:tin_ingot', 'gtceu:small_ash_dust')
-        .duration(569)
-        .EUt(30)
-        .category(GTRecipeCategories.ARC_FURNACE_RECYCLING);
-
-    event.recipes.gtceu
-        .macerator(id('maint_decomp_fix'))
-        .itemInputs('gtceu:maintenance_hatch')
-        .itemOutputs('8x gtceu:steel_dust', 'gtceu:tin_dust', 'gtceu:rubber_dust')
-        .duration(576)
-        .EUt(30)
-        .category(GTRecipeCategories.MACERATOR_RECYCLING);
 });
