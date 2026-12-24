@@ -33,17 +33,6 @@ ServerEvents.recipes((event) => {
         .duration(250)
         .EUt(120);
 
-    [
-        { filter: '#forge:dusts/certus_quartz', replacement: 'gtceu:certus_quartz_dust' },
-        { filter: '#forge:gems/certus_quartz', replacement: 'ae2:certus_quartz_crystal' },
-    ].forEach((type) => {
-        event.replaceInput({ input: type.filter }, type.filter, type.replacement);
-
-        event.replaceOutput({ output: type.filter }, type.filter, type.replacement);
-    });
-
-    event.replaceOutput({ type: 'gtceu:cutter' }, 'ae2:certus_quartz_crystal', '2x ae2:certus_quartz_crystal');
-
     event.recipes.gtceu
         .polarizer(id('charged_certus'))
         .itemInputs('ae2:certus_quartz_crystal')
