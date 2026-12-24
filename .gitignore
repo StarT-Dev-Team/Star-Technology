@@ -43,6 +43,7 @@
 !config/exnihilosequentia-common.toml
 !config/expatternprovider-common.toml
 !config/fluxnetworks-common.toml
+!config/gtceu/multiblock_preview.json
 !config/gtceu.yaml
 !config/modernfix-mixins.properties
 !config/ProjectRed.cfg
