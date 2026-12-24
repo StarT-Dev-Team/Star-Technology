@@ -24,3 +24,24 @@ interface UIBuilderParams {
         texture: IGuiTexture;
     }[];
 }
+
+interface RecipeTypeUISlots {
+    type: 'item' | 'fluid';
+    index: number;
+    pos: [number, number];
+    size?: [number, number];
+    count?: number;
+    columns?: number;
+}
+
+interface RecipeTypeUIParams {
+    name: string;
+    size: [number, number];
+    progress: {
+        pos: [number, number];
+        size: [number, number];
+        texture: SpriteTexture;
+    };
+    inputs: RecipeTypeUISlots[];
+    outputs: RecipeTypeUISlots[];
+}

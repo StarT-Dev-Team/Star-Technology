@@ -1,3 +1,15 @@
+global.recipeTypeUI({
+    name: 'titan_forge',
+    size: [92, 44],
+    progress: {
+        pos: [46, 12],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE,
+    },
+    inputs: [{ type: 'item', index: 0, pos: [4, 4], count: 4, columns: 2 }],
+    outputs: [{ type: 'item', index: 0, pos: [72, 13] }],
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('titan_forge', 'multiblock')

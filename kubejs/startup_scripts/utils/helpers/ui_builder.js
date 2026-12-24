@@ -1,6 +1,8 @@
 // priority: 1000
 
 const $EditableMachineUI = Java.loadClass('com.gregtechceu.gtceu.api.gui.editor.EditableMachineUI');
+const $CustomRecipeTypeUIs = Java.loadClass('com.gregtechceu.gtceu.api.recipe.ui.CustomRecipeTypeUIs');
+const $RecipeUILayoutBuilder = Java.loadClass('com.gregtechceu.gtceu.api.recipe.ui.RecipeUILayoutBuilder');
 const $ProgressTextureBar = Java.loadClass('com.gregtechceu.gtceu.api.gui.widget.ProgressTextureBar');
 const $UIElement = Java.loadClass('com.lowdragmc.lowdraglib2.gui.ui.UIElement');
 const $ItemSlot = Java.loadClass('com.lowdragmc.lowdraglib2.gui.ui.elements.ItemSlot');
@@ -92,4 +94,43 @@ global.uiBuilder = (settings) => {
             });
         }
     );
+};
+
+/** @param {RecipeTypeUIParams} settings */
+global.recipeTypeUI = (settings) => {
+    const { name, size, progress, inputs, outputs } = settings;
+    const layout = new $RecipeUILayoutBuilder(size[0], size[1]);
+
+    /**
+     * @param {RecipeTypeUISlots} slots
+     * @param {string} io
+     */
+    const addSlots = (slots, io) => {
+        const { type, index, pos } = slots;
+        const slotSize = slots.size || [18, 18];
+        const count = slots.count || 1;
+        const columns = slots.columns || count;
+
+        for (let i = 0; i < count; i++) {
+            let id = type + '_' + io + '_' + (index + i);
+            let x = pos[0] + (i % columns) * slotSize[0];
+            let y = pos[1] + Math.floor(i / columns) * slotSize[1];
+
+            if (type === 'item') layout.itemSlot(id, x, y, slotSize[0], slotSize[1], GuiTextures.SLOT);
+            if (type === 'fluid') layout.fluidSlot(id, x, y, slotSize[0], slotSize[1], GuiTextures.FLUID_SLOT);
+        }
+    };
+
+    inputs.forEach((slots) => addSlots(slots, 'in'));
+    outputs.forEach((slots) => addSlots(slots, 'out'));
+    layout.progressBar(
+        progress.pos[0],
+        progress.pos[1],
+        progress.size[0],
+        progress.size[1],
+        progress.texture,
+        $FillDirection.LEFT_TO_RIGHT
+    );
+
+    $CustomRecipeTypeUIs.register('gtceu:' + name, layout);
 };
