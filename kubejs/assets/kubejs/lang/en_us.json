@@ -895,6 +895,9 @@
     "item.kubejs.runic_wave_generator": "Runic Wave Generator",
     "item.kubejs.stainless_steel_firebox_casing": "Stainless Steel Firebox Casing",
 
+    "item.kubejs.reconnaissance_drone": "High-speed Reconnaissance Drone",
+    "item.kubejs.reconnaissance_drone.tooltip": "§7A fast and agile drone capable of finding structures scattered across surfaces",
+  
     "messages.kubejs.first_join": "Hello %s, welcome to the %s version of Star Technology!",
     "messages.kubejs.updated_version": "You have updated from %s to %s.",
     "messages.kubejs.older_version": "a previous version",
