@@ -56,5 +56,10 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
                 })
                 .build()
         )
-        .workableCasingModel('gtceu:block/casings/gcym/stress_proof_casing', 'gtceu:block/multiblock/fusion_reactor');
+        .model(
+            $DimensionalDestabiliserMachine.model(
+                'gtceu:block/casings/gcym/stress_proof_casing',
+                'gtceu:block/multiblock/fusion_reactor'
+            )
+        );
 });
