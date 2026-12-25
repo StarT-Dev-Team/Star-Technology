@@ -87,6 +87,20 @@ declare namespace internal.com.startechnology.start_core.machine.boosting {
     };
 }
 
+declare namespace internal.com.startechnology.start_core.machine.dimensional_destabiliser {
+    import WorkableElectricMultiblockMachine = gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
+    import IMachineBlockEntity = com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
+
+    interface DimensionalDestabiliserMachine extends $object<
+        'com.startechnology.start_core.machine.dimensional_destabiliser.DimensionalDestabiliserMachine',
+        WorkableElectricMultiblockMachine
+    > {}
+
+    const DimensionalDestabiliserMachine: $class<DimensionalDestabiliserMachine> & {
+        new (holder: IMachineBlockEntity): DimensionalDestabiliserMachine;
+    };
+}
+
 declare namespace internal.com.startechnology.start_core.machine.komaru {
     import WorkableElectricMultiblockMachine = gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
     import IMachineBlockEntity = com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
