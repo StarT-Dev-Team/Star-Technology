@@ -762,28 +762,4 @@ ServerEvents.recipes((event) => {
         .itemOutputs('kubejs:draconic_stargate_base_block')
         .duration(1200)
         .EUtVHA(UIV);
-
-    isModLoaded(['sgjourney', 'kubejs_create'], () => {
-        event.recipes.create
-            .mechanical_crafting(
-                'sgjourney:pegasus_stargate {BlockEntityTag:{LocalPointOfOrigin:1b}}',
-                [
-                    /* prettier-ignore-start */
-                    ' CRCRC ',
-                    'RR   RR',
-                    'C     C',
-                    'R     R',
-                    'R     R',
-                    'CR   RC',
-                    ' RCBCR ',
-                    /* prettier-ignore-end*/
-                ],
-                {
-                    R: 'kubejs:draconic_stargate_ring_block',
-                    C: 'kubejs:draconic_stargate_chevron_block',
-                    B: 'kubejs:draconic_stargate_base_block',
-                }
-            )
-            .id('start:shaped/dsg');
-    });
 });

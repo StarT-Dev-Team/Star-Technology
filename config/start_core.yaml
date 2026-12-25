@@ -97,3 +97,20 @@ solar:
   # Default: 0.75
   uhvSolarCellTemperatureScale: 0.75
 
+dimensionLock:
+  # Dimensions that every Stargate reaches.
+  unrestrictedDimensions:
+    - minecraft:overworld
+
+  # Dimensions reached by the Classic Stargate and every Stargate above it.
+  classicStargate:
+    - sgjourney:abydos
+
+  # Dimensions reached by the Ancient Stargate and every Stargate above it.
+  ancientStargate:
+    - minecraft:the_nether
+    - minecraft:the_end
+
+  # Dimensions reached by the Draconic Stargate only.
+  draconicStargate:
+

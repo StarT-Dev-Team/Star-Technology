@@ -13,22 +13,8 @@
     "effects.sand_erosion.message": "§eThe sands of Abydos are eroding you...",
     "effects.uranium_fever.message": "§aUranium Fever §fhas done and got you down...",
 
-    "effects.crystals.gate.abydos": "§7You feel connected to the §eDry Sands§7.",
-    "effects.crystals.gate.nether": "§7You feel connected to the §4Hellish Flames§7.",
-    "effects.crystals.gate.end": "§7You feel connected to the §5Abyssal Void§7.",
-
-    "effects.dimensions.title.abydos": "You lack comprehension of the Ancient Sands.",
-    "effects.dimensions.subtitle.abydos": "Consume an Abydos Coordinate Crystal to enter this area.",
-    "effects.dimensions.title.nether": "You lack comprehension of the Burning Hells.",
-    "effects.dimensions.subtitle.nether": "Consume a Nether Coordinate Crystal to enter this plane.",
-    "effects.dimensions.title.end": "You lack comprehension of the Draconic Void.",
-    "effects.dimensions.subtitle.end": "Consume an End Coordinate Crystal to enter this plane.",
-    "effects.dimensions.title.inaccessible": "Content not available.",
-    "effects.dimensions.subtitle.inaccessible": "How did you even try this?",
-
     "effect.kubejs.reach": "Reach",
 
-    "information.kubejs.coordinate_crystals": "Sneak and right-click with a coordinate crystal in the air to absorb its hidden knowledge.\n\nSneak and right-click with a coordinate crystal on a stargate to gain access to its dimension.",
 
     "item.kubejs.sweetcorn_beer": "Sweetcorn Beer",
     "item.kubejs.sweetcorn_beer.tooltip": "§7A sweet drink that gives you §6Haste",
