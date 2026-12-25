@@ -1571,6 +1571,7 @@ declare namespace internal.com.gregtechceu.gtceu.api.registry.registrate {
     import EditableMachineUI = gui.editor.EditableMachineUI;
     import Boolean = java.lang.Boolean;
     import ItemStack = net.minecraft.world.item.ItemStack;
+    import WorkableElectricMultiblockMachine = gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
 
     interface MachineBuilder__Blueprint<T extends MachineDefinition, TSelf> extends $object<
         'com.gregtechceu.gtceu.api.registry.registrate.MachineBuilder',
@@ -1595,6 +1596,7 @@ declare namespace internal.com.gregtechceu.gtceu.api.registry.registrate {
         appearanceBlock(block: $wrapped<Supplier<Block>>): TSelf;
         regressWhenWaiting(regressWhenWaiting: boolean): TSelf;
         workableCasingModel(baseCasing: $wrapped<ResourceLocation>, workableModel: $wrapped<ResourceLocation>): TSelf;
+        model(model: any): TSelf;
         sidedWorkableCasingModel(
             baseCasing: $wrapped<ResourceLocation>,
             workableModel: $wrapped<ResourceLocation>

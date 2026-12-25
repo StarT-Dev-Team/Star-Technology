@@ -90,6 +90,7 @@ declare namespace internal.com.startechnology.start_core.machine.boosting {
 declare namespace internal.com.startechnology.start_core.machine.dimensional_destabiliser {
     import WorkableElectricMultiblockMachine = gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
     import IMachineBlockEntity = com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
+    import ResourceLocation = net.minecraft.resources.ResourceLocation;
 
     interface DimensionalDestabiliserMachine extends $object<
         'com.startechnology.start_core.machine.dimensional_destabiliser.DimensionalDestabiliserMachine',
@@ -98,6 +99,7 @@ declare namespace internal.com.startechnology.start_core.machine.dimensional_des
 
     const DimensionalDestabiliserMachine: $class<DimensionalDestabiliserMachine> & {
         new (holder: IMachineBlockEntity): DimensionalDestabiliserMachine;
+        model(baseCasing: $wrapped<ResourceLocation>, workableModel: $wrapped<ResourceLocation>): Object;
     };
 }
 
