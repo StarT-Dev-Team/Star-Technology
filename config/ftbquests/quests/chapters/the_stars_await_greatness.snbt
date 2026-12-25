@@ -725,6 +725,7 @@
 				"5D727563B870184E"
 			]
 			description: ["{ftbquests.dsg.ending.description}"]
+			icon: "sgjourney:pegasus_stargate"
 			id: "2BC819D3CE572543"
 			rewards: [{
 				count: 5
@@ -734,19 +735,26 @@
 			}]
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "15A9D09278B990E4"
-				item: {
-					Count: 1
-					id: "sgjourney:pegasus_stargate"
-					tag: {
-						BlockEntityTag: {
-							generation_step: 2b
-						}
-					}
+			tasks: [
+				{
+					id: "15A9D09278B990E4"
+					item: "kubejs:draconic_stargate_base_block"
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 9L
+					id: "58B4585D47B13655"
+					item: { Count: 9, id: "kubejs:draconic_stargate_chevron_block" }
+					type: "item"
+				}
+				{
+					count: 14L
+					id: "12075917AF489582"
+					item: { Count: 14, id: "kubejs:draconic_stargate_ring_block" }
+					type: "item"
+				}
+			]
+			title: "{block.sgjourney.pegasus_stargate}"
 			x: 0.0d
 			y: -6.5d
 		}

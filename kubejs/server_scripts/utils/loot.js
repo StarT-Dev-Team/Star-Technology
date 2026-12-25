@@ -31,7 +31,6 @@ LootJS.modifiers((event) => {
             { loot: 'sgjourney:naquadah_pickaxe', chance: 0.1 },
             { loot: 'sgjourney:naquadah_axe', chance: 0.1 },
             { loot: 'sgjourney:naquadah_shovel', chance: 0.1 },
-            { loot: 'sgjourney:naquadah_alloy', chance: 0.1 },
             { loot: '2x gtceu:naquadah_alloy_ingot', chance: 0.05 },
             { loot: '3x gtceu:naquadah_alloy_ingot', chance: 0.02 },
         ];

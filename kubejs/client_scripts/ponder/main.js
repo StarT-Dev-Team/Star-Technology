@@ -11,6 +11,16 @@
                 'sgjourney:classic_stargate_ring_block',
                 'sgjourney:crystal_interface',
                 'sgjourney:classic_dhd',
+                'sgjourney:milky_way_stargate',
+                'kubejs:ancient_stargate_base_block',
+                'kubejs:ancient_stargate_chevron_block',
+                'kubejs:ancient_stargate_ring_block',
+                'sgjourney:milky_way_dhd',
+                'sgjourney:pegasus_stargate',
+                'kubejs:draconic_stargate_base_block',
+                'kubejs:draconic_stargate_chevron_block',
+                'kubejs:draconic_stargate_ring_block',
+                'sgjourney:pegasus_dhd',
             ],
         };
     });

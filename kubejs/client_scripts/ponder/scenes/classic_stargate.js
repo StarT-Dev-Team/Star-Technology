@@ -13,6 +13,7 @@
 
     let $BlockStateProperties = Java.loadClass('net.minecraft.world.level.block.state.properties.BlockStateProperties');
     let $Boolean = Java.loadClass('java.lang.Boolean');
+    let $Conversion = Java.loadClass(/** @type {any} */ ('net.povstalec.sgjourney.common.misc.Conversion'));
     let $TileFluxPoint = Java.loadClass(/** @type {any} */ ('sonar.fluxnetworks.common.device.TileFluxPoint'));
 
     defineScene('classic_stargate', (scene, util) => {
@@ -111,7 +112,7 @@
                         )
                     );
                     scene.world().modifyBlockEntity(pos, $ClassicStargateEntity, (be) => {
-                        /** @type {any} */ (be).symbolInfo().setSymbols('sgjourney:terra');
+                        /** @type {any} */ (be).symbolInfo().setSymbols($Conversion.stringToSymbols('sgjourney:terra'));
                     });
                 },
             },
@@ -124,7 +125,7 @@
             .overlay()
             .showText(80)
             .text(
-                'To dial and enter the Stargate you need a §dAbydos §dInscribed §dCoordinate §dCrystal§r. Sneak and right-click it while looking at the air to absorb its knowledge.'
+                'To dial the Stargate you need a §dAbydos §dInscribed §dCoordinate §dCrystal§r. Its tooltip shows the address.'
             );
 
         scene.idle(100);
@@ -133,16 +134,8 @@
             .overlay()
             .showText(80)
             .text(
-                'Then right-click the base block of the stargate with the crystal be allowed to enter the dimension.'
+                'The §eClassic Stargate§r only reaches §dAbydos§r. Every Stargate after it also reaches new dimensions, and there is no other way in.'
             );
-
-        scene
-            .overlay()
-            .showControls(util.vector().blockSurface([4, 1, 4], Direction.UP), PonderPointing.DOWN, 80)
-            .withItem(
-                Item.of('start_core:coordinate_crystal', '{dimension:"sgjourney:abydos",engraved:1b,is_dimension:1b}')
-            )
-            .rightClick();
 
         scene.idle(100);
 
@@ -289,7 +282,7 @@
             .overlay()
             .showText(120)
             .text(
-                'Right-click the §eDHD§r and start dialing in the address you got when you absorbed the crystal knowledge.'
+                "Right-click the §eDHD§r and dial the address from the crystal's tooltip. Then press the button in the center."
             );
 
         scene.idle(20);
@@ -304,7 +297,9 @@
         let $AbstractStargateEntity = Java.loadClass(
             /** @type {any} */ ('net.povstalec.sgjourney.common.block_entities.stargate.AbstractStargateEntity')
         );
-        let $Address = Java.loadClass(/** @type {any} */ ('net.povstalec.sgjourney.common.sgjourney.Address'));
+        let $Address = Java.loadClass(
+            /** @type {any} */ ('net.povstalec.sgjourney.common.sgjourney.Address$Immutable')
+        );
 
         scene.world().modifyBlockEntity(
             csg.controller,
@@ -372,12 +367,13 @@
                         /** @type {any} */ ('net.povstalec.sgjourney.common.sgjourney.StargateConnection$State')
                     );
                     be.setConnectionState($State.OUTGOING_CONNECTION);
+                    be.resetAnimationTicks();
                 })
                 .onTick((scene) => {
                     /** @type {any} */
                     let be = scene.world.getBlockEntity(csg.controller);
-                    be.setTickCount(tickCount);
-                    be.setKawooshTickCount(Math.min(40, Math.max(0, tickCount - 60)));
+                    be.increaseAnimationTicks();
+                    be.setKawooshTime(Math.min(40, Math.max(0, tickCount - 60)));
                     tickCount += 1;
                 })
         );
@@ -408,7 +404,7 @@
                         $AbstractStargateEntity,
                         /** @param {any} be */
                         (be) => {
-                            be.symbolInfo().setSymbols('sgjourney:terra');
+                            be.symbolInfo().setSymbols($Conversion.stringToSymbols('sgjourney:terra'));
                         }
                     );
                 },
