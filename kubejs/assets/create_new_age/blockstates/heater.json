@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "blaze=low": {
+      "model": "create_new_age:block/heat/heater/heater_on_2"
+    }
+  }
+}

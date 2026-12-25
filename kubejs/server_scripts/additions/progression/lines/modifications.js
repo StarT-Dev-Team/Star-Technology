@@ -10,17 +10,8 @@ ServerEvents.recipes((event) => {
         'gtceu:large_chemical_reactor/indium_concentrate_separation_4x',
         // Ilmenite
         'gtceu:electric_blast_furnace/rutile_from_ilmenite',
-        // Vinyl Chloride
-        'gtceu:chemical_reactor/vinyl_chloride_from_ethane',
-        'gtceu:large_chemical_reactor/vinyl_chloride_from_ethane',
         // RE
         'gtceu:centrifuge/rare_earth_separation',
-        // Styrene
-        'gtceu:chemical_reactor/styrene_from_benzene',
-        'gtceu:large_chemical_reactor/styrene_from_benzene',
-        // Maint Steel Dupe Fix
-        'gtceu:arc_furnace/arc_maintenance_hatch',
-        'gtceu:macerator/macerate_maintenance_hatch',
     ];
 
     idRemoval.forEach((RecipeId) => {
@@ -55,16 +46,7 @@ ServerEvents.recipes((event) => {
         .duration(1600)
         .EUt(480);
 
-    //Recipe conflict fix: ethane+chlorine
-    event.recipes.gtceu
-        .chemical_reactor(id('vinyl_chloride_from_ethane_fix')) //Autogens LCR var
-        .inputFluids('gtceu:chlorine 4000', 'gtceu:ethane 1000')
-        .outputFluids('gtceu:vinyl_chloride 1000', 'gtceu:hydrochloric_acid 3000')
-        .duration(160)
-        .EUt(30)
-        .circuit(2);
-
-    // === Rare Earth Centrifuging Fix ===
+    // === Rare Earth Centrifuging Change ===
     event.recipes.gtceu
         .centrifuge(id('rare_earth_separation_fix'))
         .itemInputs('1x gtceu:rare_earth_dust')
@@ -92,31 +74,4 @@ ServerEvents.recipes((event) => {
         .outputFluids('gtceu:carbon_acid 1000')
         .duration(100)
         .EUtVHA(IV);
-
-    // Styrene from Benzene fix
-    event.recipes.gtceu
-        .chemical_reactor(id('styrene_from_benzene_fix'))
-        .inputFluids('gtceu:ethylene 1000', 'gtceu:benzene 1000')
-        .outputFluids('gtceu:hydrogen 2000', 'gtceu:styrene 1000')
-        .duration(120)
-        .circuit(3)
-        .EUtVA(LV);
-
-    // Maint Decomp
-    event.recipes.gtceu
-        .arc_furnace(id('maint_decomp_fix'))
-        .itemInputs('gtceu:maintenance_hatch')
-        .inputFluids('gtceu:oxygen 569')
-        .itemOutputs('8x gtceu:steel_ingot', 'gtceu:tin_ingot', 'gtceu:small_ash_dust')
-        .duration(569)
-        .EUt(30)
-        .category(GTRecipeCategories.ARC_FURNACE_RECYCLING);
-
-    event.recipes.gtceu
-        .macerator(id('maint_decomp_fix'))
-        .itemInputs('gtceu:maintenance_hatch')
-        .itemOutputs('8x gtceu:steel_dust', 'gtceu:tin_dust', 'gtceu:rubber_dust')
-        .duration(576)
-        .EUt(30)
-        .category(GTRecipeCategories.MACERATOR_RECYCLING);
 });

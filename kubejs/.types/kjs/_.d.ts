@@ -44,7 +44,12 @@ declare namespace internal.kjs {
 
     // TODO: move ClickEventAction
     type ClickEventAction =
-        'open_url' | 'open_file' | 'run_command' | 'suggest_command' | 'change_page' | 'copy_to_clipboard';
+        | 'open_url'
+        | 'open_file'
+        | 'run_command'
+        | 'suggest_command'
+        | 'change_page'
+        | 'copy_to_clipboard';
 
     type ComponentJsonAttributes = {
         color?: $wrapped<dev.latvian.mods.rhino.mod.util.color.Color>;
@@ -139,11 +144,14 @@ declare namespace internal.kjs {
         // typeWrappers.registerSimple(Set.class, ListJS::ofSet);
         'net.minecraft.world.item.ItemStack': net.minecraft.resources.ResourceLocation | RegExp | string;
         'net.minecraft.world.item.crafting.Ingredient':
-            IngredientWrapperBase | (IngredientWrapperBase | net.minecraft.world.item.crafting.Ingredient)[];
+            | IngredientWrapperBase
+            | (IngredientWrapperBase | net.minecraft.world.item.crafting.Ingredient)[];
         'dev.latvian.mods.kubejs.recipe.InputReplacement':
-            dev.latvian.mods.kubejs.item.InputItem | TypeWrappers['dev.latvian.mods.kubejs.item.InputItem'];
+            | dev.latvian.mods.kubejs.item.InputItem
+            | TypeWrappers['dev.latvian.mods.kubejs.item.InputItem'];
         'dev.latvian.mods.kubejs.recipe.OutputReplacement':
-            dev.latvian.mods.kubejs.item.OutputItem | TypeWrappers['dev.latvian.mods.kubejs.item.OutputItem'];
+            | dev.latvian.mods.kubejs.item.OutputItem
+            | TypeWrappers['dev.latvian.mods.kubejs.item.OutputItem'];
         'dev.latvian.mods.kubejs.item.InputItem':
             | net.minecraft.world.item.ItemStack
             | net.minecraft.world.item.crafting.Ingredient
@@ -210,6 +218,7 @@ declare namespace internal.kjs {
     interface BlockTypeRegistry {
         _default: BasicBlockJS$Builder;
         basic: BasicBlockJS$Builder;
+        cardinal: BasicBlockJS$Builder;
     }
 
     import BasicMobEffect$Builder = dev.latvian.mods.kubejs.misc.BasicMobEffect$Builder;
@@ -339,11 +348,13 @@ declare namespace internal.kjs.kubejs {
     import RecipesEventJS = dev.latvian.mods.kubejs.recipe.RecipesEventJS;
     import TagEventJS = dev.latvian.mods.kubejs.server.tag.TagEventJS;
     import CommandRegistryEventJS = dev.latvian.mods.kubejs.command.CommandRegistryEventJS;
+    import DataPackEventJS = dev.latvian.mods.kubejs.script.data.DataPackEventJS;
 
     interface ServerEvents {
         recipes(callback: (event: RecipesEventJS) => void): void;
         tags(key: 'item' | 'block' | 'fluid', callback: (event: TagEventJS) => void): void;
         commandRegistry(callback: (event: CommandRegistryEventJS) => void): void;
+        highPriorityData(callback: (event: DataPackEventJS) => void): void;
     }
 
     import BlockModificationEventJS = dev.latvian.mods.kubejs.block.BlockModificationEventJS;
@@ -394,10 +405,10 @@ declare namespace internal.kjs.jsonio {
     interface JsonIO extends $object<'internal.kjs.jsonio.JsonIO'> {}
 
     const JsonIO: $class<JsonIO> & {
-        read(path: string): string;
-        write(path: string, data: string): void;
-        readJson(path: string): string;
-        writeJson(path: string, data: string): void;
+        read(path: string): Object;
+        write(path: string, data: Object): void;
+        readJson(path: string): Object;
+        writeJson(path: string, data: Object): void;
     };
 }
 

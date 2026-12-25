@@ -87,6 +87,22 @@ declare namespace internal.com.startechnology.start_core.machine.boosting {
     };
 }
 
+declare namespace internal.com.startechnology.start_core.machine.dimensional_destabiliser {
+    import WorkableElectricMultiblockMachine = gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
+    import IMachineBlockEntity = com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
+    import ResourceLocation = net.minecraft.resources.ResourceLocation;
+
+    interface DimensionalDestabiliserMachine extends $object<
+        'com.startechnology.start_core.machine.dimensional_destabiliser.DimensionalDestabiliserMachine',
+        WorkableElectricMultiblockMachine
+    > {}
+
+    const DimensionalDestabiliserMachine: $class<DimensionalDestabiliserMachine> & {
+        new (holder: IMachineBlockEntity): DimensionalDestabiliserMachine;
+        model(baseCasing: $wrapped<ResourceLocation>, workableModel: $wrapped<ResourceLocation>): Object;
+    };
+}
+
 declare namespace internal.com.startechnology.start_core.machine.komaru {
     import WorkableElectricMultiblockMachine = gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
     import IMachineBlockEntity = com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
@@ -279,6 +295,7 @@ declare namespace internal.kjs {
         'com.startechnology.start_core.machine.vacuum_pump.StarTVacuumPumpPredicates': typeof internal.com.startechnology.start_core.machine.vacuum_pump.StarTVacuumPumpPredicates;
         'com.startechnology.start_core.machine.steam.StarTSteamParallelMultiblockMachine': typeof internal.com.startechnology.start_core.machine.steam.StarTSteamParallelMultiblockMachine;
         'com.startechnology.start_core.machine.boosting.BoostedPlasmaTurbine': typeof internal.com.startechnology.start_core.machine.boosting.BoostedPlasmaTurbine;
+        'com.startechnology.start_core.machine.dimensional_destabiliser.DimensionalDestabiliserMachine': typeof internal.com.startechnology.start_core.machine.dimensional_destabiliser.DimensionalDestabiliserMachine;
         'com.startechnology.start_core.machine.threading.StarTThreadingCapableMachine': typeof internal.com.startechnology.start_core.machine.threading.StarTThreadingCapableMachine;
         'com.startechnology.start_core.machine.komaru.StarTKomaruFrameMachine': typeof internal.com.startechnology.start_core.machine.komaru.StarTKomaruFrameMachine;
         'com.startechnology.start_core.machine.draconic_infusion.StarTDraconicInfusionMachine': typeof internal.com.startechnology.start_core.machine.draconic_infusion.StarTDraconicInfusionMachine;

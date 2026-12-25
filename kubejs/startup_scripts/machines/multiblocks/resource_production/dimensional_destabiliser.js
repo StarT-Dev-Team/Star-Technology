@@ -12,6 +12,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .create('dimensional_destabiliser', 'multiblock')
         .rotationState(RotationState.NON_Y_AXIS)
         .recipeType('dimensional_destabiliser')
+        .machine((holder) => new $DimensionalDestabiliserMachine(holder))
         .recipeModifiers([
             $StarTRecipeModifiers.THROUGHPUT_BOOSTING,
             GTRecipeModifiers.OC_NON_PERFECT,
@@ -25,9 +26,9 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
                 ' BBBBBDBBBBB |     CCC     |     CCC     |     CCC     |      E      |      E      |      E      |      E      |      E      |             |             |             |             |             ',
                 ' BBBBBEBBBBB |      E      |      E      |      E      |      E      |             |             |             |      E      |      E      |      E      |             |             |             ',
                 'BBBBBBBBBBBBB|             |             |             |             |             |             |             |             |             |      E      |      E      |      E      |      E      ',
-                'BBBBBFFFBBBBB|  C       C  |  C       C  |  C       C  |             |      G      |     GGG     |      G      |             |             |             |             |             |             ',
-                'BBDEBFDFBEDBB| CCE     ECC | CCE     ECC | CCE  G  ECC | CEE  G  EEC | CE  GGG  EC |  E  GAG  E  |  E  GGG  E  |  EE  G  EE  |   E  G  E   |   EE   EE   |    E   E    |    E   E    |    E   E    ',
-                'BBBBBFFFBBBBB|  C       C  |  C       C  |  C       C  |             |      G      |     GGG     |      G      |             |             |             |             |             |             ',
+                'BBBBBFFFBBBBB|  C       C  |  C       C  |  C       C  |             |             |             |             |             |             |             |             |             |             ',
+                'BBDEBFDFBEDBB| CCE     ECC | CCE     ECC | CCE     ECC | CEE     EEC | CE       EC |  E       E  |  E       E  |  EE     EE  |   E     E   |   EE   EE   |    E   E    |    E   E    |    E   E    ',
+                'BBBBBFFFBBBBB|  C       C  |  C       C  |  C       C  |             |             |             |             |             |             |             |             |             |             ',
                 'BBBBBBBBBBBBB|             |             |             |             |             |             |             |             |             |      E      |      E      |      E      |      E      ',
                 ' BBBBBEBBBBB |      E      |      E      |      E      |      E      |             |             |             |      E      |      E      |      E      |             |             |             ',
                 ' BBBBBDBBBBB |     CCC     |     CCC     |     CCC     |      E      |      E      |      E      |      E      |      E      |             |             |             |             |             ',
@@ -55,5 +56,10 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
                 })
                 .build()
         )
-        .workableCasingModel('gtceu:block/casings/gcym/stress_proof_casing', 'gtceu:block/multiblock/fusion_reactor');
+        .model(
+            $DimensionalDestabiliserMachine.model(
+                'gtceu:block/casings/gcym/stress_proof_casing',
+                'gtceu:block/multiblock/fusion_reactor'
+            )
+        );
 });

@@ -119,6 +119,12 @@ const $LayeredWorkableElectricMultiblockMachine = Java.loadClass(
 //.machine((holder) => new $LayeredWorkableElectricMultiblockMachine(holder))
 //Layered Input Supported Machine
 
+const $DimensionalDestabiliserMachine = Java.loadClass(
+    'com.startechnology.start_core.machine.dimensional_destabiliser.DimensionalDestabiliserMachine'
+);
+//.machine((holder) => new $DimensionalDestabiliserMachine(holder))
+//Layered Input Supported Machine
+
 // Formatting Util
 const $FormattingUtil = Java.loadClass('com.gregtechceu.gtceu.utils.FormattingUtil');
 

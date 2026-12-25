@@ -85,20 +85,6 @@ ServerEvents.recipes((event) => {
             )
             .EUt(euT)
             .addMaterialInfo(true, true);
-
-        event.recipes.gtceu
-            .research_station(`1_x_${researched.replace(':', '_')}`)
-            .itemInputs(dataItem)
-            .itemInputs(researched)
-            .itemOutputs(
-                Item.of(
-                    `${dataItem}`,
-                    `{assembly_line_research:{research_id:"1x_${researched.replace(':', '_')}",research_type:"gtceu:${machineType}"}}`
-                )
-            )
-            .CWUt(cwuT)
-            .totalCWU(totalCWU)
-            .EUt(euT);
     };
 });
 

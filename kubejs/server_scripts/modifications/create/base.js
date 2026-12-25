@@ -35,9 +35,12 @@ ServerEvents.recipes((event) => {
         });
     });
 
-    event
-        .shapeless('2x create:andesite_alloy', ['2x minecraft:iron_nugget', '2x exnihilosequentia:andesite_pebble'])
-        .id(id('shapeless/andesite_alloy_pebble'));
+    isModLoaded('exnihilosequentia', () => {
+        event
+            .shapeless('2x create:andesite_alloy', ['2x minecraft:iron_nugget', '2x exnihilosequentia:andesite_pebble'])
+            .id(id('shapeless/andesite_alloy_pebble'));
+    });
+
     event
         .shapeless('16x create:andesite_alloy', ['4x minecraft:andesite', '5x minecraft:iron_nugget'])
         .id(id('shapeless/andesite_alloy_block'));

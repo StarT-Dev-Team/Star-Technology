@@ -1,11 +1,12 @@
 minecraft:overworld
 sgjourney:athos
-sgjourney:cavum_tenebrae
-sgjourney:abydos
 sgjourney:rima
-sgjourney:lantea
+sgjourney:cavum_tenebrae
 sgjourney:unitas
 minecraft:the_end
-minecraft:the_nether
 sgjourney:chulak
+sgjourney:destiny
+sgjourney:lantea
+minecraft:the_nether
+sgjourney:abydos
 ae2:spatial_storage

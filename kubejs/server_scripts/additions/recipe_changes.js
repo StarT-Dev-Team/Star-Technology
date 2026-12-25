@@ -4,31 +4,7 @@ ServerEvents.recipes((event) => {
     const id = global.id;
     const isModLoaded = global.withModsLoaded;
 
-    event.replaceInput(
-        { id: 'gtceu:macerator/macerate_nether_star_lens' },
-        '#forge:lenses/white',
-        'gtceu:nether_star_lens'
-    );
-
-    isModLoaded('ae2', () => {
-        event.replaceOutput({ type: 'gtceu:cutter' }, 'ae2:certus_quartz_crystal', '2x ae2:certus_quartz_crystal');
-
-        //certus fixes
-        [
-            { name: 'exquisite_certus_quartz_gem', dustCount: 4 },
-            { name: 'flawless_certus_quartz_gem', dustCount: 2 },
-        ].forEach((item) => {
-            event.remove({ input: `gtceu:${item.name}`, type: 'gtceu:macerator' });
-
-            event.recipes.gtceu
-                .macerator(id(`macerate_${item.name}`))
-                .itemInputs(`gtceu:${item.name}`)
-                .itemOutputs(`${item.dustCount}x gtceu:certus_quartz_dust`)
-                .duration(item.dustCount * 20)
-                .EUt(2)
-                .category(GTRecipeCategories.MACERATOR_RECYCLING);
-        });
-    });
+    event.remove({ id: 'gtceu:lathe/lathe_fluix_plate_to_lens' });
 
     isModLoaded('thermal', () => {
         event.recipes.gtceu
@@ -69,44 +45,6 @@ ServerEvents.recipes((event) => {
             )
             .duration(16)
             .EUt(7);
-    });
-
-    //Added Tools
-    const plungerMats = [
-        'rubber',
-        'polyethylene',
-        'polytetrafluoroethylene',
-        'silicone_rubber',
-        'styrene_butadiene_rubber',
-        'polybenzimidazole',
-    ];
-    const malletMats = ['perfluoroelastomer_rubber'];
-
-    //Mallet + Plunger
-    plungerMats.forEach((material) => {
-        event
-            .shaped(Item.of(`gtceu:${material}_plunger`), ['WPP', ' SP', 'S F'], {
-                W: '#forge:tools/wire_cutters',
-                F: '#forge:tools/files',
-                P: `gtceu:${material}_plate`,
-                S: '#forge:rods',
-            })
-            .id(`start:shaped/${material}_plunger`);
-    });
-
-    malletMats.forEach((material) => {
-        event
-            .shaped(Item.of(`gtceu:${material}_mallet`), ['II ', 'IIS', 'II '], {
-                I: `gtceu:${material}_ingot`,
-                S: 'minecraft:stick',
-            })
-            .id(`start:shaped/${material}_mallet`);
-    });
-
-    ['iron', 'steel', 'neodymium', 'samarium', 'zapolgium', 'pure_netherite', 'holmium'].forEach((Magnetic) => {
-        event.remove({
-            id: `gtceu:alloy_smelter/alloy_smelt_magnetic_${Magnetic}_dust_to_block`,
-        });
     });
 
     // Mycelium Leather
@@ -232,23 +170,6 @@ ServerEvents.recipes((event) => {
         .duration(45)
         .EUt(8);
 
-    //Treated Wood Fixes/Additions
-    event.remove({ id: 'gtceu:macerator/macerate_treated_wood_chest_boat' });
-    event.recipes.gtceu
-        .macerator(id('treated_wood_chest_boat'))
-        .itemInputs('gtceu:treated_wood_chest_boat')
-        .itemOutputs('5x gtceu:treated_wood_dust', '8x gtceu:wood_dust')
-        .duration(1274)
-        .EUt(2);
-
-    event.remove({ id: 'gtceu:macerator/macerate_treated_wood_planks' });
-    event.recipes.gtceu
-        .macerator(id('treated_wood_planks'))
-        .itemInputs('gtceu:treated_wood_planks')
-        .itemOutputs('gtceu:treated_wood_dust')
-        .duration(98)
-        .EUt(2);
-
     isModLoaded('kubejs_create', () =>
         event.recipes.create
             .filling('gtceu:treated_wood_planks', [Fluid.of('gtceu:creosote', 125), '#minecraft:planks'])
@@ -352,15 +273,6 @@ ServerEvents.recipes((event) => {
         .outputFluids('gtceu:enriched_naquadah_solution 3000')
         .duration(800)
         .EUtVHA(IV);
-
-    event.remove({ id: /gtceu:.*\/hypochlorous_acid/ });
-    event.recipes.gtceu
-        .chemical_reactor(id('hypochlorous_acid'))
-        .inputFluids('minecraft:water 1000', 'gtceu:chlorine 2000')
-        .outputFluids('gtceu:hypochlorous_acid 1000', 'gtceu:hydrochloric_acid 1000')
-        .duration(120)
-        .EUt(30)
-        .circuit(1);
 
     event.remove({ id: 'gtceu:shaped/lv_cutter' });
     event.recipes.gtceu

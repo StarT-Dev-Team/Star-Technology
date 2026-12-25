@@ -100,6 +100,7 @@ ServerEvents.tags('item', (event) => {
 
     isModLoaded('ae2', () => {
         event.removeAll('ae2:p2p_attunements/fe_p2p_tunnel');
+        event.remove('forge:dusts/certus_quartz', 'gtceu:certus_quartz_dust');
     });
 });
 

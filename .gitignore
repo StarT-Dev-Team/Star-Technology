@@ -21,8 +21,8 @@
 # Keep directories
 !config/ae2/
 !config/almostunified/
-!config/crash_asistant/config.toml
-!config/crash_asistant/modlist.json
+!config/crash_assistant/config.toml
+!config/crash_assistant/modlist.json
 !config/defaultworldtype/
 !config/fancymenu/**
 !config/ftbquests/**
@@ -43,9 +43,12 @@
 !config/exnihilosequentia-common.toml
 !config/expatternprovider-common.toml
 !config/fluxnetworks-common.toml
+!config/gtceu/multiblock_preview.json
 !config/gtceu.yaml
+!config/modernfix-mixins.properties
 !config/ProjectRed.cfg
 !config/sgjourney-common.toml
+!config/spark/config.json
 !config/start_core.yaml
 !config/thermal-common.toml
 !config/toms_storage-common.toml
