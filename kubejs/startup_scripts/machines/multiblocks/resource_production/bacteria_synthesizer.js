@@ -3,8 +3,23 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .create('bacteria_synthesizer')
         .category('resource_production')
         .setMaxIOSize(2, 0, 6, 1)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ASSEMBLER, FillDirection.LEFT_TO_RIGHT)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ASSEMBLER, $FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.CHEMICAL);
+});
+
+global.recipeTypeUI({
+    name: 'bacteria_synthesizer',
+    size: [143, 44],
+    progress: {
+        pos: [88, 12],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ASSEMBLER,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 2, columns: 1 },
+        { type: 'fluid', index: 0, pos: [22, 4], count: 6, columns: 3 },
+    ],
+    outputs: [{ type: 'fluid', index: 0, pos: [122, 13] }],
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {

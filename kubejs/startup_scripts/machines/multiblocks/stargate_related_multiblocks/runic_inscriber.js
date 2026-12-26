@@ -4,8 +4,23 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .category('gate_construction')
         .setEUIO('in')
         .setMaxIOSize(2, 1, 1, 0)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_REPLICATOR, FillDirection.LEFT_TO_RIGHT)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_REPLICATOR, $FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.ASSEMBLER);
+});
+
+global.recipeTypeUI({
+    name: 'runic_inscribe_manipulate',
+    size: [100, 44],
+    progress: {
+        pos: [48, 12],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_REPLICATOR,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 2 },
+        { type: 'fluid', index: 0, pos: [13, 22] },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [79, 13] }],
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {

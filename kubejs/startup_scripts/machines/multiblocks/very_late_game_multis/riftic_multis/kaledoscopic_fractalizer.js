@@ -4,8 +4,24 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .category('komaru')
         .setEUIO('in')
         .setMaxIOSize(6, 0, 1, 3)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_FUSION, FillDirection.LEFT_TO_RIGHT)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_FUSION, $FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.REPLICATOR);
+});
+
+global.recipeTypeUI({
+    name: 'kaleidoscopic_fractalizer',
+    size: [124, 62],
+    progress: {
+        pos: [72, 21],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_FUSION,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [6, 4], count: 3 },
+        { type: 'item', index: 3, pos: [6, 40], count: 3 },
+        { type: 'fluid', index: 0, pos: [1, 22], size: [54, 18] },
+    ],
+    outputs: [{ type: 'fluid', index: 0, pos: [104, 4], count: 3, columns: 1 }],
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {

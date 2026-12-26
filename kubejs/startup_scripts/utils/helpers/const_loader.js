@@ -142,6 +142,9 @@ const $TooltipHelper = Java.loadClass('com.gregtechceu.gtceu.client.util.Tooltip
 const $StarTMaterials = Java.loadClass('com.startechnology.start_core.materials.StarTMaterials');
 const $StarTElements = Java.loadClass('com.startechnology.start_core.elements.StarTElements');
 
+const $FillDirection = Java.loadClass('com.lowdragmc.lowdraglib2.gui.ui.data.FillDirection');
+const $GuiTextureGroup = Java.loadClass('com.lowdragmc.lowdraglib2.gui.texture.GuiTextureGroup');
+
 const $HeatChamberMachine = Java.loadClass('com.startechnology.start_core.machine.heat_chamber.HeatChamberMachine');
 
 const $DimensionalFinderMachine = Java.loadClass(
