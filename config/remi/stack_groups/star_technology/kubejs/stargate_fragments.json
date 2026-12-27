@@ -1,0 +1,13 @@
+{
+    "id": "start:stargate_fragments",
+    "name": "Fragments",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:abyss_fragment",
+        "item:kubejs:inferno_fragment",
+        "item:kubejs:primordial_fragment",
+        "item:kubejs:prismalic_fragment",
+        "item:kubejs:riftic_fragment"
+    ]
+}

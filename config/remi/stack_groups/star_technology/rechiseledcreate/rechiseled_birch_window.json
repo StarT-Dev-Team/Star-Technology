@@ -1,0 +1,24 @@
+{
+    "id": "start:rechiseled_birch_window",
+    "name": "Rechiseled Birch Window",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:birch_window_bars",
+        "item:rechiseledcreate:birch_window_bars_connecting",
+        "item:rechiseledcreate:birch_window_diagonal",
+        "item:rechiseledcreate:birch_window_diagonal_connecting",
+        "item:rechiseledcreate:birch_window_large",
+        "item:rechiseledcreate:birch_window_large_connecting",
+        "item:rechiseledcreate:birch_window_panes",
+        "item:rechiseledcreate:birch_window_panes_connecting",
+        "item:rechiseledcreate:birch_window_rounded",
+        "item:rechiseledcreate:birch_window_rounded_connecting",
+        "item:rechiseledcreate:birch_window_slim",
+        "item:rechiseledcreate:birch_window_slim_connecting",
+        "item:rechiseledcreate:birch_window_swirling",
+        "item:rechiseledcreate:birch_window_swirling_connecting",
+        "item:rechiseledcreate:birch_window_tiles",
+        "item:rechiseledcreate:birch_window_tiles_connecting"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "id": "start:stargate_blocks",
+    "name": "Stargate Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ancient_stargate_base_block",
+        "item:kubejs:ancient_stargate_chevron_block",
+        "item:kubejs:ancient_stargate_ring_block",
+        "item:kubejs:draconic_stargate_base_block",
+        "item:kubejs:draconic_stargate_chevron_block",
+        "item:kubejs:draconic_stargate_ring_block",
+        "item:sgjourney:classic_stargate_base_block",
+        "item:sgjourney:classic_stargate_chevron_block",
+        "item:sgjourney:classic_stargate_ring_block"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:gt_hazmat_armor",
+    "name": "Hazmat Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:hazmat_boots",
+        "item:gtceu:hazmat_chestpiece",
+        "item:gtceu:hazmat_headpiece",
+        "item:gtceu:hazmat_leggings"
+    ]
+}

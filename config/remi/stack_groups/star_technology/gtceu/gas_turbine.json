@@ -1,0 +1,11 @@
+{
+    "id": "start:gas_turbine",
+    "name": "Gas Turbines",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:hv_gas_turbine",
+        "item:gtceu:lv_gas_turbine",
+        "item:gtceu:mv_gas_turbine"
+    ]
+}

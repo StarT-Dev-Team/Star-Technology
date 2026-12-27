@@ -1,0 +1,11 @@
+{
+    "id": "start:miner",
+    "name": "Miners",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:hv_miner",
+        "item:gtceu:lv_miner",
+        "item:gtceu:mv_miner"
+    ]
+}

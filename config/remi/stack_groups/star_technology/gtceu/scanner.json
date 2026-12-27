@@ -1,0 +1,19 @@
+{
+    "id": "start:scanner",
+    "name": "Scanners",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_scanner",
+        "item:gtceu:hv_scanner",
+        "item:gtceu:iv_scanner",
+        "item:gtceu:luv_scanner",
+        "item:gtceu:lv_scanner",
+        "item:gtceu:mv_scanner",
+        "item:gtceu:uev_scanner",
+        "item:gtceu:uhv_scanner",
+        "item:gtceu:uiv_scanner",
+        "item:gtceu:uv_scanner",
+        "item:gtceu:zpm_scanner"
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": "start:liquid_dyes",
+    "name": "Liquid Dyes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:black_dye",
+        "fluid:gtceu:blue_dye",
+        "fluid:gtceu:brown_dye",
+        "fluid:gtceu:cyan_dye",
+        "fluid:gtceu:gray_dye",
+        "fluid:gtceu:green_dye",
+        "fluid:gtceu:light_blue_dye",
+        "fluid:gtceu:light_gray_dye",
+        "fluid:gtceu:lime_dye",
+        "fluid:gtceu:magenta_dye",
+        "fluid:gtceu:orange_dye",
+        "fluid:gtceu:pink_dye",
+        "fluid:gtceu:purple_dye",
+        "fluid:gtceu:red_dye",
+        "fluid:gtceu:white_dye",
+        "fluid:gtceu:yellow_dye"
+    ]
+}

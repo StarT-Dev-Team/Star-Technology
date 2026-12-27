@@ -1,0 +1,32 @@
+{
+    "id": "start:hammer",
+    "name": "Hammers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_hammer",
+        "item:gtceu:blue_steel_hammer",
+        "item:gtceu:bronze_hammer",
+        "item:gtceu:cobalt_brass_hammer",
+        "item:gtceu:damascus_steel_hammer",
+        "item:gtceu:diamond_hammer",
+        "item:gtceu:duranium_hammer",
+        "item:gtceu:hsse_hammer",
+        "item:gtceu:invar_hammer",
+        "item:gtceu:iron_hammer",
+        "item:gtceu:naquadah_alloy_hammer",
+        "item:gtceu:netherite_hammer",
+        "item:gtceu:neutronium_hammer",
+        "item:gtceu:red_steel_hammer",
+        "item:gtceu:rose_gold_hammer",
+        "item:gtceu:stainless_steel_hammer",
+        "item:gtceu:steel_hammer",
+        "item:gtceu:sterling_silver_hammer",
+        "item:gtceu:titanium_hammer",
+        "item:gtceu:tungsten_carbide_hammer",
+        "item:gtceu:tungsten_steel_hammer",
+        "item:gtceu:ultimet_hammer",
+        "item:gtceu:vanadium_steel_hammer",
+        "item:gtceu:wrought_iron_hammer"
+    ]
+}

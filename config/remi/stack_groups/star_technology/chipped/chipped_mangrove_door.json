@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_mangrove_door",
+    "name": "Chipped Mangrove Door",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:mangrove_door"
+    ],
+    "exclusions": [
+        "item:minecraft:mangrove_door"
+    ]
+}

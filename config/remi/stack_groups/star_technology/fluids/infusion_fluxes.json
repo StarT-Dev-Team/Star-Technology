@@ -1,0 +1,20 @@
+{
+    "id": "start:infusion_fluxes",
+    "name": "Infusion Fluxes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:alternating_phase_electron_infusion_flux",
+        "fluid:gtceu:brilliant_muon_infusion_flux",
+        "fluid:gtceu:ethereal_tau_infusion_flux",
+        "fluid:gtceu:glowing_muon_infusion_flux",
+        "fluid:gtceu:heavy_tau_infusion_flux",
+        "fluid:gtceu:light_tau_infusion_flux",
+        "fluid:gtceu:mono_phase_electron_infusion_flux",
+        "fluid:gtceu:radiant_muon_infusion_flux",
+        "fluid:gtceu:shining_muon_infusion_flux",
+        "fluid:gtceu:superheavy_tau_infusion_flux",
+        "fluid:gtceu:superlight_tau_infusion_flux",
+        "fluid:gtceu:twinkling_muon_infusion_flux"
+    ]
+}

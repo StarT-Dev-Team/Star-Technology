@@ -1,0 +1,11 @@
+{
+    "id": "start:electronic_circuits",
+    "name": "Electronic Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basic_electronic_circuit",
+        "item:gtceu:good_electronic_circuit",
+        "item:gtceu:nand_chip"
+    ]
+}

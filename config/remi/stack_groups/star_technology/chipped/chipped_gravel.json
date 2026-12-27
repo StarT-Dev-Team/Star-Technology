@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_gravel",
+    "name": "Chipped Gravel",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:gravel"
+    ],
+    "exclusions": [
+        "item:minecraft:gravel"
+    ]
+}

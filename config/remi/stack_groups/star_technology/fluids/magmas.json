@@ -1,0 +1,17 @@
+{
+    "id": "start:magmas",
+    "name": "Magmas",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:abydos_naquadite_dense_magma",
+        "fluid:gtceu:abydos_reactive_dense_magma",
+        "fluid:gtceu:abydos_refractory_dense_magma",
+        "fluid:gtceu:adamantamite_nether_magma",
+        "fluid:gtceu:debris_rich_nether_magma",
+        "fluid:gtceu:estaltadyne_nether_magma",
+        "fluid:gtceu:highly_unstable_nether_magma",
+        "fluid:gtceu:mystical_nether_magma",
+        "fluid:gtceu:mythrillic_nether_magma"
+    ]
+}

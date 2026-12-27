@@ -1,0 +1,21 @@
+{
+    "id": "start:heating_coils",
+    "name": "Heating Coils",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:cupronickel_coil_block",
+        "item:gtceu:hssg_coil_block",
+        "item:gtceu:kanthal_coil_block",
+        "item:gtceu:molybdenum_disilicide_coil_block",
+        "item:gtceu:naquadah_coil_block",
+        "item:gtceu:nichrome_coil_block",
+        "item:gtceu:rtm_alloy_coil_block",
+        "item:gtceu:trinium_coil_block",
+        "item:gtceu:tritanium_coil_block",
+        "item:kubejs:abyssal_alloy_coil_block",
+        "item:kubejs:magmada_alloy_coil_block",
+        "item:kubejs:rhenotax_coil",
+        "item:kubejs:zalloy_coil_block"
+    ]
+}

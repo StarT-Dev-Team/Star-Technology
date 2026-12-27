@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_jungle_leaves",
+    "name": "Chipped Jungle Leaves",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:jungle_leaves"
+    ],
+    "exclusions": [
+        "item:minecraft:jungle_leaves"
+    ]
+}

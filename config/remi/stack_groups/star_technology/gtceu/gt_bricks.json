@@ -1,0 +1,17 @@
+{
+    "id": "start:gt_bricks",
+    "name": "GregTech Bricks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:brick_wooden_form",
+        "item:gtceu:coke_oven_brick",
+        "item:gtceu:coke_oven_bricks",
+        "item:gtceu:compressed_clay",
+        "item:gtceu:compressed_coke_clay",
+        "item:gtceu:compressed_fireclay",
+        "item:gtceu:empty_wooden_form",
+        "item:gtceu:firebrick",
+        "item:gtceu:firebricks"
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "id": "start:solar_cell",
+    "name": "Solar Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_solar_cell",
+        "item:start_core:iv_solar_cell",
+        "item:start_core:luv_solar_cell",
+        "item:start_core:uhv_solar_cell",
+        "item:start_core:uv_solar_cell",
+        "item:start_core:zpm_solar_cell"
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "id": "start:smd_components",
+    "name": "SMD Components",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:advanced_smd_capacitor",
+        "item:gtceu:advanced_smd_diode",
+        "item:gtceu:advanced_smd_inductor",
+        "item:gtceu:advanced_smd_resistor",
+        "item:gtceu:advanced_smd_transistor",
+        "item:gtceu:capacitor",
+        "item:gtceu:diode",
+        "item:gtceu:inductor",
+        "item:gtceu:resistor",
+        "item:gtceu:smd_capacitor",
+        "item:gtceu:smd_diode",
+        "item:gtceu:smd_inductor",
+        "item:gtceu:smd_resistor",
+        "item:gtceu:smd_transistor",
+        "item:gtceu:transistor",
+        "item:kubejs:draconic_qmd_capacitor",
+        "item:kubejs:draconic_qmd_diode",
+        "item:kubejs:draconic_qmd_inductor",
+        "item:kubejs:draconic_qmd_resistor",
+        "item:kubejs:draconic_qmd_transistor",
+        "item:kubejs:living_smd_capacitor",
+        "item:kubejs:living_smd_diode",
+        "item:kubejs:living_smd_inductor",
+        "item:kubejs:living_smd_resistor",
+        "item:kubejs:living_smd_transistor"
+    ]
+}

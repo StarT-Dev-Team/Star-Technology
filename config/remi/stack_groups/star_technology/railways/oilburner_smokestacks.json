@@ -1,0 +1,18 @@
+{
+    "id": "start:oilburner_smokestacks",
+    "name": "Oilburner Smokestacks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:railways:smokestack_oilburner",
+        "item:railways:smokestack_oilburner_brass",
+        "item:railways:smokestack_oilburner_brass_cap_copper",
+        "item:railways:smokestack_oilburner_brass_cap_steel",
+        "item:railways:smokestack_oilburner_copper",
+        "item:railways:smokestack_oilburner_copper_cap_brass",
+        "item:railways:smokestack_oilburner_copper_cap_steel",
+        "item:railways:smokestack_oilburner_iron_cap_brass",
+        "item:railways:smokestack_oilburner_iron_cap_copper",
+        "item:railways:smokestack_oilburner_iron_cap_steel"
+    ]
+}

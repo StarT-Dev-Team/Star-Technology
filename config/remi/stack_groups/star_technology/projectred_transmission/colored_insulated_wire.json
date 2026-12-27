@@ -1,0 +1,24 @@
+{
+    "id": "start:colored_insulated_wire",
+    "name": "Colored Insulated Wires",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:projectred_transmission:black_insulated_wire",
+        "item:projectred_transmission:blue_insulated_wire",
+        "item:projectred_transmission:brown_insulated_wire",
+        "item:projectred_transmission:cyan_insulated_wire",
+        "item:projectred_transmission:gray_insulated_wire",
+        "item:projectred_transmission:green_insulated_wire",
+        "item:projectred_transmission:light_blue_insulated_wire",
+        "item:projectred_transmission:light_gray_insulated_wire",
+        "item:projectred_transmission:lime_insulated_wire",
+        "item:projectred_transmission:magenta_insulated_wire",
+        "item:projectred_transmission:orange_insulated_wire",
+        "item:projectred_transmission:pink_insulated_wire",
+        "item:projectred_transmission:purple_insulated_wire",
+        "item:projectred_transmission:red_insulated_wire",
+        "item:projectred_transmission:white_insulated_wire",
+        "item:projectred_transmission:yellow_insulated_wire"
+    ]
+}

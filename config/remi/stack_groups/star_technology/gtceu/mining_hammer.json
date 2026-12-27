@@ -1,0 +1,32 @@
+{
+    "id": "start:mining_hammer",
+    "name": "Mining Hammers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_mining_hammer",
+        "item:gtceu:blue_steel_mining_hammer",
+        "item:gtceu:bronze_mining_hammer",
+        "item:gtceu:cobalt_brass_mining_hammer",
+        "item:gtceu:damascus_steel_mining_hammer",
+        "item:gtceu:diamond_mining_hammer",
+        "item:gtceu:duranium_mining_hammer",
+        "item:gtceu:hsse_mining_hammer",
+        "item:gtceu:invar_mining_hammer",
+        "item:gtceu:iron_mining_hammer",
+        "item:gtceu:naquadah_alloy_mining_hammer",
+        "item:gtceu:netherite_mining_hammer",
+        "item:gtceu:neutronium_mining_hammer",
+        "item:gtceu:red_steel_mining_hammer",
+        "item:gtceu:rose_gold_mining_hammer",
+        "item:gtceu:stainless_steel_mining_hammer",
+        "item:gtceu:steel_mining_hammer",
+        "item:gtceu:sterling_silver_mining_hammer",
+        "item:gtceu:titanium_mining_hammer",
+        "item:gtceu:tungsten_carbide_mining_hammer",
+        "item:gtceu:tungsten_steel_mining_hammer",
+        "item:gtceu:ultimet_mining_hammer",
+        "item:gtceu:vanadium_steel_mining_hammer",
+        "item:gtceu:wrought_iron_mining_hammer"
+    ]
+}

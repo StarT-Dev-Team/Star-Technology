@@ -1,0 +1,31 @@
+{
+    "id": "start:hazard_signs",
+    "name": "Hazard Signs",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:acid_hazard_sign_block",
+        "item:gtceu:antimatter_hazard_sign_block",
+        "item:gtceu:bio_hazard_sign_block",
+        "item:gtceu:boss_hazard_sign_block",
+        "item:gtceu:causality_hazard_sign_block",
+        "item:gtceu:explosion_hazard_sign_block",
+        "item:gtceu:fire_hazard_sign_block",
+        "item:gtceu:frost_hazard_sign_block",
+        "item:gtceu:generic_hazard_sign_block",
+        "item:gtceu:gregification_hazard_sign_block",
+        "item:gtceu:high_pressure_hazard_sign_block",
+        "item:gtceu:high_temperature_hazard_sign_block",
+        "item:gtceu:high_voltage_hazard_sign_block",
+        "item:gtceu:laser_hazard_sign_block",
+        "item:gtceu:magic_hazard_sign_block",
+        "item:gtceu:magnetic_hazard_sign_block",
+        "item:gtceu:mob_infestation_hazard_sign_block",
+        "item:gtceu:mob_spawner_hazard_sign_block",
+        "item:gtceu:noise_hazard_sign_block",
+        "item:gtceu:radioactive_hazard_sign_block",
+        "item:gtceu:spatial_storage_hazard_sign_block",
+        "item:gtceu:turret_hazard_sign_block",
+        "item:gtceu:void_hazard_sign_block"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:thermal_injector_kits",
+    "name": "Multi-cycle Injectors Kits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ev_mci_kit",
+        "item:kubejs:hv_mci_kit",
+        "item:kubejs:lv_mci_kit",
+        "item:kubejs:mv_mci_kit"
+    ]
+}

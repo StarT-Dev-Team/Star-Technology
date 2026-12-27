@@ -1,0 +1,7 @@
+{
+    "id": "start:dust_blocks",
+    "name": "Dust Blocks",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_dust_block"
+}

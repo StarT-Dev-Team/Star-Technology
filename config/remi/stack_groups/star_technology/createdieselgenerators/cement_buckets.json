@@ -1,0 +1,24 @@
+{
+    "id": "start:cement_buckets",
+    "name": "Cement Buckets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:createdieselgenerators:black_cement_bucket",
+        "item:createdieselgenerators:blue_cement_bucket",
+        "item:createdieselgenerators:brown_cement_bucket",
+        "item:createdieselgenerators:cyan_cement_bucket",
+        "item:createdieselgenerators:gray_cement_bucket",
+        "item:createdieselgenerators:green_cement_bucket",
+        "item:createdieselgenerators:light_blue_cement_bucket",
+        "item:createdieselgenerators:light_gray_cement_bucket",
+        "item:createdieselgenerators:lime_cement_bucket",
+        "item:createdieselgenerators:magenta_cement_bucket",
+        "item:createdieselgenerators:orange_cement_bucket",
+        "item:createdieselgenerators:pink_cement_bucket",
+        "item:createdieselgenerators:purple_cement_bucket",
+        "item:createdieselgenerators:red_cement_bucket",
+        "item:createdieselgenerators:white_cement_bucket",
+        "item:createdieselgenerators:yellow_cement_bucket"
+    ]
+}

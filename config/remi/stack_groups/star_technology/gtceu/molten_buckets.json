@@ -1,0 +1,7 @@
+{
+    "id": "start:molten_buckets",
+    "name": "Molten Buckets",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:molten_.+(?<!_plasma)_bucket"
+}

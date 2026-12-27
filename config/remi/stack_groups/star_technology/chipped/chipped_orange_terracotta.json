@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_orange_terracotta",
+    "name": "Chipped Orange Terracotta",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:orange_terracotta"
+    ],
+    "exclusions": [
+        "item:minecraft:orange_terracotta"
+    ]
+}

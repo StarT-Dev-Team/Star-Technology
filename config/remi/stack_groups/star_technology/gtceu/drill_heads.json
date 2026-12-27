@@ -1,0 +1,7 @@
+{
+    "id": "start:drill_heads",
+    "name": "Drill Heads",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_drill_head"
+}

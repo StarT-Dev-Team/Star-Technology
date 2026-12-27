@@ -1,0 +1,16 @@
+{
+    "id": "start:mallet",
+    "name": "Mallets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:perfluoroelastomer_rubber_mallet",
+        "item:gtceu:polybenzimidazole_mallet",
+        "item:gtceu:polyethylene_mallet",
+        "item:gtceu:polytetrafluoroethylene_mallet",
+        "item:gtceu:rubber_mallet",
+        "item:gtceu:silicone_rubber_mallet",
+        "item:gtceu:styrene_butadiene_rubber_mallet",
+        "item:gtceu:wood_mallet"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "id": "start:immortal_aluminum",
+    "name": "Immortal Aluminum",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:immortal_aluminum_blue",
+        "item:xycraft_world:immortal_aluminum_dark",
+        "item:xycraft_world:immortal_aluminum_green",
+        "item:xycraft_world:immortal_aluminum_light",
+        "item:xycraft_world:immortal_aluminum_red"
+    ]
+}

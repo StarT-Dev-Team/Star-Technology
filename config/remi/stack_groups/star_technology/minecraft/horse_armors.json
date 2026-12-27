@@ -1,0 +1,12 @@
+{
+    "id": "start:horse_armors",
+    "name": "Horse Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:minecraft:diamond_horse_armor",
+        "item:minecraft:golden_horse_armor",
+        "item:minecraft:iron_horse_armor",
+        "item:minecraft:leather_horse_armor"
+    ]
+}

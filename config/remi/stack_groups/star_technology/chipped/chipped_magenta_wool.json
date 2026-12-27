@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_magenta_wool",
+    "name": "Chipped Magenta Wool",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:magenta_wool"
+    ],
+    "exclusions": [
+        "item:minecraft:magenta_wool"
+    ]
+}

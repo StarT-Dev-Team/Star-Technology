@@ -1,0 +1,23 @@
+{
+    "id": "start:steam_cracked_fluids",
+    "name": "Steam-Cracked Fluids",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:lightly_steam_cracked_gas",
+        "fluid:gtceu:lightly_steam_cracked_heavy_fuel",
+        "fluid:gtceu:lightly_steam_cracked_light_fuel",
+        "fluid:gtceu:lightly_steam_cracked_naphtha",
+        "fluid:gtceu:severely_steam_cracked_gas",
+        "fluid:gtceu:severely_steam_cracked_heavy_fuel",
+        "fluid:gtceu:severely_steam_cracked_light_fuel",
+        "fluid:gtceu:severely_steam_cracked_naphtha",
+        "fluid:gtceu:steam_cracked_butadiene",
+        "fluid:gtceu:steam_cracked_butane",
+        "fluid:gtceu:steam_cracked_butene",
+        "fluid:gtceu:steam_cracked_ethane",
+        "fluid:gtceu:steam_cracked_ethylene",
+        "fluid:gtceu:steam_cracked_propane",
+        "fluid:gtceu:steam_cracked_propene"
+    ]
+}

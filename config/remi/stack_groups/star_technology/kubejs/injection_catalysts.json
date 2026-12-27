@@ -1,0 +1,13 @@
+{
+    "id": "start:injection_catalysts",
+    "name": "Injection Catalysts",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:blank_injection_catalyst",
+        "item:kubejs:damaged_injection_catalyst",
+        "item:kubejs:electron_injection_catalyst",
+        "item:kubejs:muon_injection_catalyst",
+        "item:kubejs:tau_injection_catalyst"
+    ]
+}

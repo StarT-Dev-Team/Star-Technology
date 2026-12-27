@@ -1,0 +1,18 @@
+{
+    "id": "start:coagulated_dusts",
+    "name": "Coagulated Dusts",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:coagulated_barite_dust",
+        "item:start_core:coagulated_beryllium_dust",
+        "item:start_core:coagulated_bornite_dust",
+        "item:start_core:coagulated_cassiterite_dust",
+        "item:start_core:coagulated_chalcopyrite_dust",
+        "item:start_core:coagulated_ender_air_dust",
+        "item:start_core:coagulated_nether_air_dust",
+        "item:start_core:coagulated_pollucite_dust",
+        "item:start_core:coagulated_tantalite_dust",
+        "item:start_core:coagulated_zavaritskite_dust"
+    ]
+}

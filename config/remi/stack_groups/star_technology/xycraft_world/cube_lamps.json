@@ -1,0 +1,24 @@
+{
+    "id": "start:cube_lamps",
+    "name": "Cube Lamps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:lamp_cube_black",
+        "item:xycraft_world:lamp_cube_blue",
+        "item:xycraft_world:lamp_cube_brown",
+        "item:xycraft_world:lamp_cube_cyan",
+        "item:xycraft_world:lamp_cube_gray",
+        "item:xycraft_world:lamp_cube_green",
+        "item:xycraft_world:lamp_cube_light_blue",
+        "item:xycraft_world:lamp_cube_light_gray",
+        "item:xycraft_world:lamp_cube_lime",
+        "item:xycraft_world:lamp_cube_magenta",
+        "item:xycraft_world:lamp_cube_orange",
+        "item:xycraft_world:lamp_cube_pink",
+        "item:xycraft_world:lamp_cube_purple",
+        "item:xycraft_world:lamp_cube_red",
+        "item:xycraft_world:lamp_cube_white",
+        "item:xycraft_world:lamp_cube_yellow"
+    ]
+}

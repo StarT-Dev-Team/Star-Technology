@@ -1,0 +1,12 @@
+{
+    "id": "start:curving_heads",
+    "name": "Curving Heads",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:vintage:concave_curving_head",
+        "item:vintage:convex_curving_head",
+        "item:vintage:v_shaped_curving_head",
+        "item:vintage:w_shaped_curving_head"
+    ]
+}

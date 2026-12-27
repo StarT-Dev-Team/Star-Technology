@@ -1,0 +1,12 @@
+{
+    "id": "start:osseous_skulls",
+    "name": "Osseous Skulls",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:architects_palette:lit_osseous_skull",
+        "item:architects_palette:lit_withered_osseous_skull",
+        "item:architects_palette:osseous_skull",
+        "item:architects_palette:withered_osseous_skull"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "id": "start:bender",
+    "name": "Benders",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_bender",
+        "item:gtceu:hv_bender",
+        "item:gtceu:iv_bender",
+        "item:gtceu:luv_bender",
+        "item:gtceu:lv_bender",
+        "item:gtceu:mv_bender",
+        "item:gtceu:uev_bender",
+        "item:gtceu:uhv_bender",
+        "item:gtceu:uiv_bender",
+        "item:gtceu:uv_bender",
+        "item:gtceu:zpm_bender"
+    ]
+}

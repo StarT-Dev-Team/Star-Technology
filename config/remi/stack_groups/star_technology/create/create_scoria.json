@@ -1,0 +1,27 @@
+{
+    "id": "start:create_scoria",
+    "name": "Scoria Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cut_scoria",
+        "item:create:cut_scoria_brick_slab",
+        "item:create:cut_scoria_brick_stairs",
+        "item:create:cut_scoria_brick_wall",
+        "item:create:cut_scoria_bricks",
+        "item:create:cut_scoria_slab",
+        "item:create:cut_scoria_stairs",
+        "item:create:cut_scoria_wall",
+        "item:create:layered_scoria",
+        "item:create:polished_cut_scoria",
+        "item:create:polished_cut_scoria_slab",
+        "item:create:polished_cut_scoria_stairs",
+        "item:create:polished_cut_scoria_wall",
+        "item:create:scoria",
+        "item:create:scoria_pillar",
+        "item:create:small_scoria_brick_slab",
+        "item:create:small_scoria_brick_stairs",
+        "item:create:small_scoria_brick_wall",
+        "item:create:small_scoria_bricks"
+    ]
+}

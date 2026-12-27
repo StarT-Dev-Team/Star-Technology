@@ -1,0 +1,32 @@
+{
+    "id": "start:wrench",
+    "name": "Wrenches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_wrench",
+        "item:gtceu:blue_steel_wrench",
+        "item:gtceu:bronze_wrench",
+        "item:gtceu:cobalt_brass_wrench",
+        "item:gtceu:damascus_steel_wrench",
+        "item:gtceu:diamond_wrench",
+        "item:gtceu:duranium_wrench",
+        "item:gtceu:hsse_wrench",
+        "item:gtceu:invar_wrench",
+        "item:gtceu:iron_wrench",
+        "item:gtceu:naquadah_alloy_wrench",
+        "item:gtceu:netherite_wrench",
+        "item:gtceu:neutronium_wrench",
+        "item:gtceu:red_steel_wrench",
+        "item:gtceu:rose_gold_wrench",
+        "item:gtceu:stainless_steel_wrench",
+        "item:gtceu:steel_wrench",
+        "item:gtceu:sterling_silver_wrench",
+        "item:gtceu:titanium_wrench",
+        "item:gtceu:tungsten_carbide_wrench",
+        "item:gtceu:tungsten_steel_wrench",
+        "item:gtceu:ultimet_wrench",
+        "item:gtceu:vanadium_steel_wrench",
+        "item:gtceu:wrought_iron_wrench"
+    ]
+}

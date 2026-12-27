@@ -1,0 +1,24 @@
+{
+    "id": "start:gt_large_metal_sheet",
+    "name": "GregTech Large Metal Sheets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:black_large_metal_sheet",
+        "item:gtceu:blue_large_metal_sheet",
+        "item:gtceu:brown_large_metal_sheet",
+        "item:gtceu:cyan_large_metal_sheet",
+        "item:gtceu:gray_large_metal_sheet",
+        "item:gtceu:green_large_metal_sheet",
+        "item:gtceu:light_blue_large_metal_sheet",
+        "item:gtceu:light_gray_large_metal_sheet",
+        "item:gtceu:lime_large_metal_sheet",
+        "item:gtceu:magenta_large_metal_sheet",
+        "item:gtceu:orange_large_metal_sheet",
+        "item:gtceu:pink_large_metal_sheet",
+        "item:gtceu:purple_large_metal_sheet",
+        "item:gtceu:red_large_metal_sheet",
+        "item:gtceu:white_large_metal_sheet",
+        "item:gtceu:yellow_large_metal_sheet"
+    ]
+}

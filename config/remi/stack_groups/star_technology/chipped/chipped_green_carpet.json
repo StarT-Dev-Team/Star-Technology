@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_green_carpet",
+    "name": "Chipped Green Carpet",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:green_carpet"
+    ],
+    "exclusions": [
+        "item:minecraft:green_carpet"
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "id": "start:pebbles",
+    "name": "Pebbles",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:exnihilosequentia:andesite_pebble",
+        "item:exnihilosequentia:basalt_pebble",
+        "item:exnihilosequentia:blackstone_pebble",
+        "item:exnihilosequentia:calcite_pebble",
+        "item:exnihilosequentia:deepslate_pebble",
+        "item:exnihilosequentia:diorite_pebble",
+        "item:exnihilosequentia:dripstone_pebble",
+        "item:exnihilosequentia:end_stone_pebble",
+        "item:exnihilosequentia:granite_pebble",
+        "item:exnihilosequentia:netherrack_pebble",
+        "item:exnihilosequentia:stone_pebble",
+        "item:exnihilosequentia:tuff_pebble"
+    ]
+}

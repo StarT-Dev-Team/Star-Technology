@@ -1,0 +1,15 @@
+{
+    "id": "start:colossal_chest_cores",
+    "name": "Colossal Chest Cores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:colossalchests:colossal_chest_copper",
+        "item:colossalchests:colossal_chest_diamond",
+        "item:colossalchests:colossal_chest_gold",
+        "item:colossalchests:colossal_chest_iron",
+        "item:colossalchests:colossal_chest_obsidian",
+        "item:colossalchests:colossal_chest_silver",
+        "item:colossalchests:colossal_chest_wood"
+    ]
+}

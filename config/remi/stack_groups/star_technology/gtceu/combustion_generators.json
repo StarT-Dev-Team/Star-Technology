@@ -1,0 +1,11 @@
+{
+    "id": "start:combustion_generators",
+    "name": "Combustion Generators",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:hv_combustion",
+        "item:gtceu:lv_combustion",
+        "item:gtceu:mv_combustion"
+    ]
+}

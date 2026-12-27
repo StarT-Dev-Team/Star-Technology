@@ -1,0 +1,22 @@
+{
+    "id": "start:conveyor_module",
+    "name": "Conveyor Modules",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_conveyor_module",
+        "item:gtceu:hv_conveyor_module",
+        "item:gtceu:iv_conveyor_module",
+        "item:gtceu:luv_conveyor_module",
+        "item:gtceu:lv_conveyor_module",
+        "item:gtceu:mv_conveyor_module",
+        "item:gtceu:opv_conveyor_module",
+        "item:gtceu:uev_conveyor_module",
+        "item:gtceu:uhv_conveyor_module",
+        "item:gtceu:uiv_conveyor_module",
+        "item:gtceu:ulv_conveyor_module",
+        "item:gtceu:uv_conveyor_module",
+        "item:gtceu:uxv_conveyor_module",
+        "item:gtceu:zpm_conveyor_module"
+    ]
+}

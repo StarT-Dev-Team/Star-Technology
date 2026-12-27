@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_waxed_exposed_copper_block",
+    "name": "Chipped Waxed Exposed Copper Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:waxed_exposed_copper_block"
+    ],
+    "exclusions": [
+        "item:minecraft:waxed_exposed_copper"
+    ]
+}

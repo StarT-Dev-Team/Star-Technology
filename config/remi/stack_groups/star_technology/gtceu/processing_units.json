@@ -1,0 +1,12 @@
+{
+    "id": "start:processing_units",
+    "name": "Processing Units",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:neuro_processing_unit",
+        "item:kubejs:abyssal_processing_unit",
+        "item:kubejs:draconic_processing_unit",
+        "item:kubejs:runic_convergence_processing_unit"
+    ]
+}

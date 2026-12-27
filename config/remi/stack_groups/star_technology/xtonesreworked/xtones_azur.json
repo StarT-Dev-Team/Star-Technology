@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_azur",
+    "name": "Azur Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:azur_block_0",
+        "item:xtonesreworked:azur_block_1",
+        "item:xtonesreworked:azur_block_10",
+        "item:xtonesreworked:azur_block_11",
+        "item:xtonesreworked:azur_block_12",
+        "item:xtonesreworked:azur_block_13",
+        "item:xtonesreworked:azur_block_14",
+        "item:xtonesreworked:azur_block_15",
+        "item:xtonesreworked:azur_block_2",
+        "item:xtonesreworked:azur_block_3",
+        "item:xtonesreworked:azur_block_4",
+        "item:xtonesreworked:azur_block_5",
+        "item:xtonesreworked:azur_block_6",
+        "item:xtonesreworked:azur_block_7",
+        "item:xtonesreworked:azur_block_8",
+        "item:xtonesreworked:azur_block_9"
+    ]
+}

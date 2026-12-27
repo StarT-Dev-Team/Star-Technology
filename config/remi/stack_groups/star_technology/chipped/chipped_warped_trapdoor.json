@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_warped_trapdoor",
+    "name": "Chipped Warped Trapdoor",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:warped_trapdoor"
+    ],
+    "exclusions": [
+        "item:minecraft:warped_trapdoor"
+    ]
+}

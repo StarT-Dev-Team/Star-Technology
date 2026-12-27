@@ -1,0 +1,12 @@
+{
+    "id": "start:mushroom_spores",
+    "name": "Mushroom Spores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:glowstone_mushroom_spores",
+        "item:thermal:gunpowder_mushroom_spores",
+        "item:thermal:redstone_mushroom_spores",
+        "item:thermal:slime_mushroom_spores"
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": "start:rgb_glass_viewers",
+    "name": "RGB Glass Viewers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:glass_viewer_rgb_black",
+        "item:xycraft_world:glass_viewer_rgb_blue",
+        "item:xycraft_world:glass_viewer_rgb_brown",
+        "item:xycraft_world:glass_viewer_rgb_cyan",
+        "item:xycraft_world:glass_viewer_rgb_gray",
+        "item:xycraft_world:glass_viewer_rgb_green",
+        "item:xycraft_world:glass_viewer_rgb_light_blue",
+        "item:xycraft_world:glass_viewer_rgb_light_gray",
+        "item:xycraft_world:glass_viewer_rgb_lime",
+        "item:xycraft_world:glass_viewer_rgb_magenta",
+        "item:xycraft_world:glass_viewer_rgb_orange",
+        "item:xycraft_world:glass_viewer_rgb_pink",
+        "item:xycraft_world:glass_viewer_rgb_purple",
+        "item:xycraft_world:glass_viewer_rgb_red",
+        "item:xycraft_world:glass_viewer_rgb_white",
+        "item:xycraft_world:glass_viewer_rgb_yellow"
+    ]
+}

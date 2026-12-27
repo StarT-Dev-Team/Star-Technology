@@ -1,0 +1,24 @@
+{
+    "id": "start:chisel_llama_wool",
+    "name": "Chisel Llama Wool",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:wool_llama_black",
+        "item:chisel_chipped_integration:wool_llama_blue",
+        "item:chisel_chipped_integration:wool_llama_brown",
+        "item:chisel_chipped_integration:wool_llama_cyan",
+        "item:chisel_chipped_integration:wool_llama_gray",
+        "item:chisel_chipped_integration:wool_llama_green",
+        "item:chisel_chipped_integration:wool_llama_light_blue",
+        "item:chisel_chipped_integration:wool_llama_light_gray",
+        "item:chisel_chipped_integration:wool_llama_lime",
+        "item:chisel_chipped_integration:wool_llama_magenta",
+        "item:chisel_chipped_integration:wool_llama_orange",
+        "item:chisel_chipped_integration:wool_llama_pink",
+        "item:chisel_chipped_integration:wool_llama_purple",
+        "item:chisel_chipped_integration:wool_llama_red",
+        "item:chisel_chipped_integration:wool_llama_white",
+        "item:chisel_chipped_integration:wool_llama_yellow"
+    ]
+}

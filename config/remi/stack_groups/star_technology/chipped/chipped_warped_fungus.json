@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_warped_fungus",
+    "name": "Chipped Warped Fungus",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:warped_fungus"
+    ],
+    "exclusions": [
+        "item:minecraft:warped_fungus"
+    ]
+}

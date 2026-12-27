@@ -1,0 +1,19 @@
+{
+    "id": "start:fruit_concentrates",
+    "name": "Fruit Concentrates",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:start_core:basalz_fruit_concentrate",
+        "fluid:start_core:bastnasite_fruit_concentrate",
+        "fluid:start_core:bauxite_fruit_concentrate",
+        "fluid:start_core:blaze_fruit_concentrate",
+        "fluid:start_core:blitz_fruit_concentrate",
+        "fluid:start_core:blizz_fruit_concentrate",
+        "fluid:start_core:cooperite_fruit_concentrate",
+        "fluid:start_core:ilmenite_fruit_concentrate",
+        "fluid:start_core:molybdenite_fruit_concentrate",
+        "fluid:start_core:pitchblende_fruit_concentrate",
+        "fluid:start_core:tungstate_fruit_concentrate"
+    ]
+}

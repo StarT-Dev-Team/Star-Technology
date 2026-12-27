@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_coal_block",
+    "name": "Chipped Coal Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:coal_block"
+    ],
+    "exclusions": [
+        "item:minecraft:coal_block"
+    ]
+}

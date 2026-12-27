@@ -1,0 +1,23 @@
+{
+    "id": "start:energy_output_hatch",
+    "name": "Energy Output Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_energy_output_hatch",
+        "item:gtceu:hv_energy_output_hatch",
+        "item:gtceu:iv_energy_output_hatch",
+        "item:gtceu:luv_energy_output_hatch",
+        "item:gtceu:lv_energy_output_hatch",
+        "item:gtceu:max_energy_output_hatch",
+        "item:gtceu:mv_energy_output_hatch",
+        "item:gtceu:opv_energy_output_hatch",
+        "item:gtceu:uev_energy_output_hatch",
+        "item:gtceu:uhv_energy_output_hatch",
+        "item:gtceu:uiv_energy_output_hatch",
+        "item:gtceu:ulv_energy_output_hatch",
+        "item:gtceu:uv_energy_output_hatch",
+        "item:gtceu:uxv_energy_output_hatch",
+        "item:gtceu:zpm_energy_output_hatch"
+    ]
+}

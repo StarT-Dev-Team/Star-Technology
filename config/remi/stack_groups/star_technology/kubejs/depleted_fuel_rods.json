@@ -1,0 +1,23 @@
+{
+    "id": "start:depleted_fuel_rods",
+    "name": "Depleted Fuel Rods",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:depleted_amr_fuel_rod",
+        "item:kubejs:depleted_caf_fuel_rod",
+        "item:kubejs:depleted_crm_fuel_rod",
+        "item:kubejs:depleted_etu_fuel_rod",
+        "item:kubejs:depleted_heu_fuel_rod",
+        "item:kubejs:depleted_leu233_fuel_rod",
+        "item:kubejs:depleted_leu238_fuel_rod",
+        "item:kubejs:depleted_mox238_fuel_rod",
+        "item:kubejs:depleted_mox239_fuel_rod",
+        "item:kubejs:depleted_mox241_fuel_rod",
+        "item:kubejs:depleted_nep_fuel_rod",
+        "item:kubejs:depleted_nqe_fuel_rod",
+        "item:kubejs:depleted_plu_fuel_rod",
+        "item:kubejs:depleted_thr_fuel_rod",
+        "item:kubejs:depleted_tpu_fuel_rod"
+    ]
+}

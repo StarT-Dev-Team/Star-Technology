@@ -1,0 +1,24 @@
+{
+    "id": "start:rechiseled_acacia_window",
+    "name": "Rechiseled Acacia Window",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:acacia_window_covered",
+        "item:rechiseledcreate:acacia_window_covered_connecting",
+        "item:rechiseledcreate:acacia_window_diagonal",
+        "item:rechiseledcreate:acacia_window_diagonal_connecting",
+        "item:rechiseledcreate:acacia_window_large",
+        "item:rechiseledcreate:acacia_window_large_connecting",
+        "item:rechiseledcreate:acacia_window_panes",
+        "item:rechiseledcreate:acacia_window_panes_connecting",
+        "item:rechiseledcreate:acacia_window_rounded",
+        "item:rechiseledcreate:acacia_window_rounded_connecting",
+        "item:rechiseledcreate:acacia_window_slim",
+        "item:rechiseledcreate:acacia_window_slim_connecting",
+        "item:rechiseledcreate:acacia_window_swirling",
+        "item:rechiseledcreate:acacia_window_swirling_connecting",
+        "item:rechiseledcreate:acacia_window_tiles",
+        "item:rechiseledcreate:acacia_window_tiles_connecting"
+    ]
+}

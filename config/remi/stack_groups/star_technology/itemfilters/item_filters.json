@@ -1,0 +1,23 @@
+{
+    "id": "start:item_filters",
+    "name": "Item Filters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:itemfilters:always_false",
+        "item:itemfilters:always_true",
+        "item:itemfilters:and",
+        "item:itemfilters:block",
+        "item:itemfilters:custom",
+        "item:itemfilters:damage",
+        "item:itemfilters:id_regex",
+        "item:itemfilters:max_count",
+        "item:itemfilters:mod",
+        "item:itemfilters:not",
+        "item:itemfilters:or",
+        "item:itemfilters:strong_nbt",
+        "item:itemfilters:tag",
+        "item:itemfilters:weak_nbt",
+        "item:itemfilters:xor"
+    ]
+}

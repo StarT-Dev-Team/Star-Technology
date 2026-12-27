@@ -1,0 +1,19 @@
+{
+    "id": "start:circuit_assembler",
+    "name": "Circuit Assemblers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_circuit_assembler",
+        "item:gtceu:hv_circuit_assembler",
+        "item:gtceu:iv_circuit_assembler",
+        "item:gtceu:luv_circuit_assembler",
+        "item:gtceu:lv_circuit_assembler",
+        "item:gtceu:mv_circuit_assembler",
+        "item:gtceu:uev_circuit_assembler",
+        "item:gtceu:uhv_circuit_assembler",
+        "item:gtceu:uiv_circuit_assembler",
+        "item:gtceu:uv_circuit_assembler",
+        "item:gtceu:zpm_circuit_assembler"
+    ]
+}

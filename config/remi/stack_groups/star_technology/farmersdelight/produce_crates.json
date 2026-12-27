@@ -1,0 +1,14 @@
+{
+    "id": "start:produce_crates",
+    "name": "Produce Crates",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:farmersdelight:beetroot_crate",
+        "item:farmersdelight:cabbage_crate",
+        "item:farmersdelight:carrot_crate",
+        "item:farmersdelight:onion_crate",
+        "item:farmersdelight:potato_crate",
+        "item:farmersdelight:tomato_crate"
+    ]
+}

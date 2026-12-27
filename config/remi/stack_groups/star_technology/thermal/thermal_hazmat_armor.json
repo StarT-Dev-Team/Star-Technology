@@ -1,0 +1,12 @@
+{
+    "id": "start:thermal_hazmat_armor",
+    "name": "Hazmat Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:hazmat_boots",
+        "item:thermal:hazmat_chestplate",
+        "item:thermal:hazmat_helmet",
+        "item:thermal:hazmat_leggings"
+    ]
+}

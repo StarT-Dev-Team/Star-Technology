@@ -1,0 +1,12 @@
+{
+    "id": "start:precision_drive_mechanism",
+    "name": "Precision Drive Mechanisms",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ruined_precision_drive_mechanism",
+        "item:kubejs:uev_precision_drive_mechanism",
+        "item:kubejs:uhv_precision_drive_mechanism",
+        "item:kubejs:uiv_precision_drive_mechanism"
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": "start:colored_fallout_light",
+    "name": "Colored Fallout Lights",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:projectred_illumination:black_fallout_light",
+        "item:projectred_illumination:blue_fallout_light",
+        "item:projectred_illumination:brown_fallout_light",
+        "item:projectred_illumination:cyan_fallout_light",
+        "item:projectred_illumination:gray_fallout_light",
+        "item:projectred_illumination:green_fallout_light",
+        "item:projectred_illumination:light_blue_fallout_light",
+        "item:projectred_illumination:light_gray_fallout_light",
+        "item:projectred_illumination:lime_fallout_light",
+        "item:projectred_illumination:magenta_fallout_light",
+        "item:projectred_illumination:orange_fallout_light",
+        "item:projectred_illumination:pink_fallout_light",
+        "item:projectred_illumination:purple_fallout_light",
+        "item:projectred_illumination:red_fallout_light",
+        "item:projectred_illumination:white_fallout_light",
+        "item:projectred_illumination:yellow_fallout_light"
+    ]
+}

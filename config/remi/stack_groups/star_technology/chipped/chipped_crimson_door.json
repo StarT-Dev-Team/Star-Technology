@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_crimson_door",
+    "name": "Chipped Crimson Door",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:crimson_door"
+    ],
+    "exclusions": [
+        "item:minecraft:crimson_door"
+    ]
+}

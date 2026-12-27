@@ -1,0 +1,22 @@
+{
+    "id": "start:chisel_emerald_blocks",
+    "name": "Chisel Emerald Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:gem_emerald_bismuth",
+        "item:chisel_chipped_integration:gem_emerald_cell",
+        "item:chisel_chipped_integration:gem_emerald_circular",
+        "item:chisel_chipped_integration:gem_emerald_cobble",
+        "item:chisel_chipped_integration:gem_emerald_gold_encrusted",
+        "item:chisel_chipped_integration:gem_emerald_masonry",
+        "item:chisel_chipped_integration:gem_emerald_ornate",
+        "item:chisel_chipped_integration:gem_emerald_ornate_tiles",
+        "item:chisel_chipped_integration:gem_emerald_panel",
+        "item:chisel_chipped_integration:gem_emerald_prism",
+        "item:chisel_chipped_integration:gem_emerald_smooth",
+        "item:chisel_chipped_integration:gem_emerald_tile",
+        "item:chisel_chipped_integration:gem_emerald_tiles",
+        "item:chisel_chipped_integration:gem_emerald_zelda"
+    ]
+}

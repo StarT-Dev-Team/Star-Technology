@@ -1,0 +1,16 @@
+{
+    "id": "start:hpca_components",
+    "name": "HPCA Components",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:hpca_active_cooler_component",
+        "item:gtceu:hpca_advanced_computation_component",
+        "item:gtceu:hpca_bridge_component",
+        "item:gtceu:hpca_computation_component",
+        "item:gtceu:hpca_empty_component",
+        "item:gtceu:hpca_heat_sink_component",
+        "item:start_core:hpca_nanofluidic_heat_sink_component",
+        "item:start_core:hpca_optimized_computation_component"
+    ]
+}

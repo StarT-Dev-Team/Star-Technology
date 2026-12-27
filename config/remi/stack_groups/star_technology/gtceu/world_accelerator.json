@@ -1,0 +1,16 @@
+{
+    "id": "start:world_accelerator",
+    "name": "World Accelerators",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_world_accelerator",
+        "item:gtceu:hv_world_accelerator",
+        "item:gtceu:iv_world_accelerator",
+        "item:gtceu:luv_world_accelerator",
+        "item:gtceu:lv_world_accelerator",
+        "item:gtceu:mv_world_accelerator",
+        "item:gtceu:uv_world_accelerator",
+        "item:gtceu:zpm_world_accelerator"
+    ]
+}

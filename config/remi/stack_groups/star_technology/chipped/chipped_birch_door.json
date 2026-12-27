@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_birch_door",
+    "name": "Chipped Birch Door",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:birch_door"
+    ],
+    "exclusions": [
+        "item:minecraft:birch_door"
+    ]
+}

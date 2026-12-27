@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_zyth",
+    "name": "Zyth Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:zyth_block_0",
+        "item:xtonesreworked:zyth_block_1",
+        "item:xtonesreworked:zyth_block_10",
+        "item:xtonesreworked:zyth_block_11",
+        "item:xtonesreworked:zyth_block_12",
+        "item:xtonesreworked:zyth_block_13",
+        "item:xtonesreworked:zyth_block_14",
+        "item:xtonesreworked:zyth_block_15",
+        "item:xtonesreworked:zyth_block_2",
+        "item:xtonesreworked:zyth_block_3",
+        "item:xtonesreworked:zyth_block_4",
+        "item:xtonesreworked:zyth_block_5",
+        "item:xtonesreworked:zyth_block_6",
+        "item:xtonesreworked:zyth_block_7",
+        "item:xtonesreworked:zyth_block_8",
+        "item:xtonesreworked:zyth_block_9"
+    ]
+}

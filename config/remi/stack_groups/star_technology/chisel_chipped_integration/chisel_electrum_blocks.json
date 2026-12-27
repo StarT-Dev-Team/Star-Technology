@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_electrum_blocks",
+    "name": "Chisel Electrum Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_electrum_bolted",
+        "item:chisel_chipped_integration:metal_electrum_caution",
+        "item:chisel_chipped_integration:metal_electrum_egregious",
+        "item:chisel_chipped_integration:metal_electrum_industrial_relic",
+        "item:chisel_chipped_integration:metal_electrum_scaffold",
+        "item:chisel_chipped_integration:metal_electrum_shipping_crate",
+        "item:chisel_chipped_integration:metal_electrum_thermal"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:air_scrubber",
+    "name": "Air Scrubbers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_air_scrubber",
+        "item:gtceu:hv_air_scrubber",
+        "item:gtceu:lv_air_scrubber",
+        "item:gtceu:mv_air_scrubber"
+    ]
+}

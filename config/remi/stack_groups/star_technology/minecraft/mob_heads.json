@@ -1,0 +1,15 @@
+{
+    "id": "start:mob_heads",
+    "name": "Mob Heads",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:minecraft:creeper_head",
+        "item:minecraft:dragon_head",
+        "item:minecraft:piglin_head",
+        "item:minecraft:player_head",
+        "item:minecraft:skeleton_skull",
+        "item:minecraft:wither_skeleton_skull",
+        "item:minecraft:zombie_head"
+    ]
+}

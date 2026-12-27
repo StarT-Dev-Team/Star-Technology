@@ -1,0 +1,18 @@
+{
+    "id": "start:fruit_pulp_dusts",
+    "name": "Fruit Pulp Dusts",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:coal_fruit_pulp_dust",
+        "item:start_core:debris_fruit_pulp_dust",
+        "item:start_core:gold_fruit_pulp_dust",
+        "item:start_core:naquadah_fruit_pulp_dust",
+        "item:start_core:pentlandite_fruit_pulp_dust",
+        "item:start_core:realgar_fruit_pulp_dust",
+        "item:start_core:ruby_fruit_pulp_dust",
+        "item:start_core:sapphire_fruit_pulp_dust",
+        "item:start_core:silver_fruit_pulp_dust",
+        "item:start_core:sodalite_fruit_pulp_dust"
+    ]
+}

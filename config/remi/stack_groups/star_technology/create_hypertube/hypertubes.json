@@ -1,0 +1,13 @@
+{
+    "id": "start:hypertubes",
+    "name": "Hypertubes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create_hypertube:hypertube",
+        "item:create_hypertube:hypertube_accelerator",
+        "item:create_hypertube:hypertube_entrance",
+        "item:create_hypertube:hypertube_funnel",
+        "item:create_hypertube:hypertube_junction"
+    ]
+}

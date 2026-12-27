@@ -1,0 +1,11 @@
+{
+    "id": "start:create_diesel_fuel_buckets",
+    "name": "Diesel Generators Fuel Buckets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:createdieselgenerators:biodiesel_bucket",
+        "item:createdieselgenerators:ethanol_bucket",
+        "item:createdieselgenerators:plant_oil_bucket"
+    ]
+}

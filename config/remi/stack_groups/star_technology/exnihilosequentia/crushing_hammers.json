@@ -1,0 +1,15 @@
+{
+    "id": "start:crushing_hammers",
+    "name": "Crushing Hammers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:exnihilosequentia:andesite_hammer",
+        "item:exnihilosequentia:diamond_hammer",
+        "item:exnihilosequentia:diorite_hammer",
+        "item:exnihilosequentia:granite_hammer",
+        "item:exnihilosequentia:iron_hammer",
+        "item:exnihilosequentia:stone_hammer",
+        "item:exnihilosequentia:wooden_hammer"
+    ]
+}

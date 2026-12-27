@@ -1,0 +1,19 @@
+{
+    "id": "start:polarizer",
+    "name": "Polarizers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_polarizer",
+        "item:gtceu:hv_polarizer",
+        "item:gtceu:iv_polarizer",
+        "item:gtceu:luv_polarizer",
+        "item:gtceu:lv_polarizer",
+        "item:gtceu:mv_polarizer",
+        "item:gtceu:uev_polarizer",
+        "item:gtceu:uhv_polarizer",
+        "item:gtceu:uiv_polarizer",
+        "item:gtceu:uv_polarizer",
+        "item:gtceu:zpm_polarizer"
+    ]
+}

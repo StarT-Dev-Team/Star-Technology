@@ -1,0 +1,12 @@
+{
+    "id": "start:alloy_blast_smelters",
+    "name": "Alloy Blast Smelters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:alloy_blast_smelter",
+        "item:gtceu:mega_abs",
+        "item:gtceu:super_abs",
+        "item:gtceu:ultimate_abs"
+    ]
+}

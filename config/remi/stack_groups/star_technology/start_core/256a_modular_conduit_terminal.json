@@ -1,0 +1,19 @@
+{
+    "id": "start:256a_modular_conduit_terminal",
+    "name": "256A Modular Conduit Terminals",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_256a_modular_conduit_terminal",
+        "item:start_core:iv_256a_modular_conduit_terminal",
+        "item:start_core:luv_256a_modular_conduit_terminal",
+        "item:start_core:max_256a_modular_conduit_terminal",
+        "item:start_core:opv_256a_modular_conduit_terminal",
+        "item:start_core:uev_256a_modular_conduit_terminal",
+        "item:start_core:uhv_256a_modular_conduit_terminal",
+        "item:start_core:uiv_256a_modular_conduit_terminal",
+        "item:start_core:uv_256a_modular_conduit_terminal",
+        "item:start_core:uxv_256a_modular_conduit_terminal",
+        "item:start_core:zpm_256a_modular_conduit_terminal"
+    ]
+}

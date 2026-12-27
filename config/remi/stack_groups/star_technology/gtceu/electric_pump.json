@@ -1,0 +1,22 @@
+{
+    "id": "start:electric_pump",
+    "name": "Electric Pumps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_electric_pump",
+        "item:gtceu:hv_electric_pump",
+        "item:gtceu:iv_electric_pump",
+        "item:gtceu:luv_electric_pump",
+        "item:gtceu:lv_electric_pump",
+        "item:gtceu:mv_electric_pump",
+        "item:gtceu:opv_electric_pump",
+        "item:gtceu:uev_electric_pump",
+        "item:gtceu:uhv_electric_pump",
+        "item:gtceu:uiv_electric_pump",
+        "item:gtceu:ulv_electric_pump",
+        "item:gtceu:uv_electric_pump",
+        "item:gtceu:uxv_electric_pump",
+        "item:gtceu:zpm_electric_pump"
+    ]
+}

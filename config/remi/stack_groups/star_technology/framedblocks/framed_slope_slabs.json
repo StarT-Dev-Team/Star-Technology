@@ -1,0 +1,25 @@
+{
+    "id": "start:framed_slope_slabs",
+    "name": "Framed Slope Slabs",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_compound_slope_slab",
+        "item:framedblocks:framed_double_slope_slab",
+        "item:framedblocks:framed_elevated_double_slope_slab",
+        "item:framedblocks:framed_elevated_slope_slab",
+        "item:framedblocks:framed_flat_double_slope_slab_corner",
+        "item:framedblocks:framed_flat_elev_double_slope_slab_corner",
+        "item:framedblocks:framed_flat_elev_inner_double_slope_slab_corner",
+        "item:framedblocks:framed_flat_elev_inner_slope_slab_corner",
+        "item:framedblocks:framed_flat_elev_slope_slab_corner",
+        "item:framedblocks:framed_flat_inner_slope_slab_corner",
+        "item:framedblocks:framed_flat_inv_double_slope_slab_corner",
+        "item:framedblocks:framed_flat_slope_slab_corner",
+        "item:framedblocks:framed_flat_stacked_inner_slope_slab_corner",
+        "item:framedblocks:framed_flat_stacked_slope_slab_corner",
+        "item:framedblocks:framed_inv_double_slope_slab",
+        "item:framedblocks:framed_slope_slab",
+        "item:framedblocks:framed_stacked_slope_slab"
+    ]
+}

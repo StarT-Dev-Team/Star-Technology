@@ -1,0 +1,15 @@
+{
+    "id": "start:parallel_hatch",
+    "name": "Parallel Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:iv_parallel_hatch",
+        "item:gtceu:luv_parallel_hatch",
+        "item:gtceu:uv_parallel_hatch",
+        "item:gtceu:zpm_parallel_hatch",
+        "item:start_core:uev_parallel_hatch",
+        "item:start_core:uhv_parallel_hatch",
+        "item:start_core:uiv_parallel_hatch"
+    ]
+}

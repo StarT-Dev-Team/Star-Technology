@@ -1,0 +1,18 @@
+{
+    "id": "start:thermal_devices",
+    "name": "Thermal Devices",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:device_collector",
+        "item:thermal:device_composter",
+        "item:thermal:device_fisher",
+        "item:thermal:device_hive_extractor",
+        "item:thermal:device_nullifier",
+        "item:thermal:device_potion_diffuser",
+        "item:thermal:device_rock_gen",
+        "item:thermal:device_soil_infuser",
+        "item:thermal:device_tree_extractor",
+        "item:thermal:device_water_gen"
+    ]
+}

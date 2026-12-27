@@ -1,0 +1,10 @@
+{
+    "id": "start:komaru_filaments",
+    "name": "K.O.M.A.R.U Filaments",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:komaru_filament_t1",
+        "item:kubejs:komaru_filament_t2"
+    ]
+}

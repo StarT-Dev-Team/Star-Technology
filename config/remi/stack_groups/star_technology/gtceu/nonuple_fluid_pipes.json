@@ -1,0 +1,7 @@
+{
+    "id": "start:nonuple_fluid_pipes",
+    "name": "Nonuple Fluid Pipes",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_nonuple_fluid_pipe"
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_verdant_froglight",
+    "name": "Chipped Verdant Froglight",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:verdant_froglight"
+    ],
+    "exclusions": [
+        "item:minecraft:verdant_froglight"
+    ]
+}

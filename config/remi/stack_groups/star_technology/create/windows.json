@@ -1,0 +1,22 @@
+{
+    "id": "start:windows",
+    "name": "Windows",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:acacia_window",
+        "item:create:bamboo_window",
+        "item:create:birch_window",
+        "item:create:cherry_window",
+        "item:create:crimson_window",
+        "item:create:dark_oak_window",
+        "item:create:industrial_iron_window",
+        "item:create:jungle_window",
+        "item:create:mangrove_window",
+        "item:create:oak_window",
+        "item:create:ornate_iron_window",
+        "item:create:spruce_window",
+        "item:create:warped_window",
+        "item:create:weathered_iron_window"
+    ]
+}

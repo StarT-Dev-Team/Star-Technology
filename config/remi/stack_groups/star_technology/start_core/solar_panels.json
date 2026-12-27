@@ -1,0 +1,13 @@
+{
+    "id": "start:solar_panels",
+    "name": "Solar Panels",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_solar_panel",
+        "item:start_core:iv_solar_panel",
+        "item:start_core:luv_solar_panel",
+        "item:start_core:uhv_solar_array",
+        "item:start_core:uv_solar_array"
+    ]
+}

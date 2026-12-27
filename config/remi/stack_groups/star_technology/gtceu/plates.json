@@ -1,0 +1,7 @@
+{
+    "id": "start:plates",
+    "name": "Plates",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:(?!(dense|double)_).+(?<!_(pressure|ultradense))_plate"
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:item_collector",
+    "name": "Item Collectors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_item_collector",
+        "item:gtceu:hv_item_collector",
+        "item:gtceu:lv_item_collector",
+        "item:gtceu:mv_item_collector"
+    ]
+}

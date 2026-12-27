@@ -1,0 +1,14 @@
+{
+    "id": "start:rechiseled_calcite",
+    "name": "Rechiseled Calcite",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:calcite_cut_polished_connecting",
+        "item:rechiseledcreate:calcite_cut_polished_slab_connecting",
+        "item:rechiseledcreate:calcite_cut_polished_stairs_connecting",
+        "item:rechiseledcreate:calcite_cut_small_brick_connecting",
+        "item:rechiseledcreate:calcite_cut_small_brick_slab_connecting",
+        "item:rechiseledcreate:calcite_cut_small_brick_stairs_connecting"
+    ]
+}

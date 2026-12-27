@@ -1,0 +1,12 @@
+{
+    "id": "start:matter_manipulators",
+    "name": "Matter Manipulators",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:matter_manipulator:matter_manipulator_mki",
+        "item:matter_manipulator:matter_manipulator_mkii",
+        "item:matter_manipulator:matter_manipulator_mkiii",
+        "item:matter_manipulator:prototype_matter_manipulator"
+    ]
+}

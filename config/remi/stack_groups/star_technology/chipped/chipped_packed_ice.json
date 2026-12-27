@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_packed_ice",
+    "name": "Chipped Packed Ice",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:packed_ice"
+    ],
+    "exclusions": [
+        "item:minecraft:packed_ice"
+    ]
+}

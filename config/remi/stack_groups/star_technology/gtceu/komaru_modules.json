@@ -1,0 +1,13 @@
+{
+    "id": "start:komaru_modules",
+    "name": "K.O.M.A.R.U Modules",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:magmatic_drilling_module",
+        "item:gtceu:riftic_enhancement_module",
+        "item:gtceu:riftic_infusion_assembly_module",
+        "item:gtceu:rimula_extraction_module",
+        "item:gtceu:voidic_refinement_module"
+    ]
+}

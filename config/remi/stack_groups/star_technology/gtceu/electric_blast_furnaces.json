@@ -1,0 +1,12 @@
+{
+    "id": "start:electric_blast_furnaces",
+    "name": "Electric Blast Furnaces",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:electric_blast_furnace",
+        "item:gtceu:mega_blast_furnace",
+        "item:gtceu:super_ebf",
+        "item:gtceu:ultimate_ebf"
+    ]
+}

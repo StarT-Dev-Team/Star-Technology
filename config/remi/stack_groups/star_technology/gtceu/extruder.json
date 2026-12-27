@@ -1,0 +1,19 @@
+{
+    "id": "start:extruder",
+    "name": "Extruders",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_extruder",
+        "item:gtceu:hv_extruder",
+        "item:gtceu:iv_extruder",
+        "item:gtceu:luv_extruder",
+        "item:gtceu:lv_extruder",
+        "item:gtceu:mv_extruder",
+        "item:gtceu:uev_extruder",
+        "item:gtceu:uhv_extruder",
+        "item:gtceu:uiv_extruder",
+        "item:gtceu:uv_extruder",
+        "item:gtceu:zpm_extruder"
+    ]
+}

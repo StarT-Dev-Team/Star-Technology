@@ -1,0 +1,12 @@
+{
+    "id": "start:voiding_covers",
+    "name": "Voiding Covers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:advanced_fluid_voiding_cover",
+        "item:gtceu:advanced_item_voiding_cover",
+        "item:gtceu:fluid_voiding_cover",
+        "item:gtceu:item_voiding_cover"
+    ]
+}

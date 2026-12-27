@@ -1,0 +1,24 @@
+{
+    "id": "start:lumen_paint_balls",
+    "name": "Lumen Paint Balls",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:black_lumen_paint_ball",
+        "item:ae2:blue_lumen_paint_ball",
+        "item:ae2:brown_lumen_paint_ball",
+        "item:ae2:cyan_lumen_paint_ball",
+        "item:ae2:gray_lumen_paint_ball",
+        "item:ae2:green_lumen_paint_ball",
+        "item:ae2:light_blue_lumen_paint_ball",
+        "item:ae2:light_gray_lumen_paint_ball",
+        "item:ae2:lime_lumen_paint_ball",
+        "item:ae2:magenta_lumen_paint_ball",
+        "item:ae2:orange_lumen_paint_ball",
+        "item:ae2:pink_lumen_paint_ball",
+        "item:ae2:purple_lumen_paint_ball",
+        "item:ae2:red_lumen_paint_ball",
+        "item:ae2:white_lumen_paint_ball",
+        "item:ae2:yellow_lumen_paint_ball"
+    ]
+}

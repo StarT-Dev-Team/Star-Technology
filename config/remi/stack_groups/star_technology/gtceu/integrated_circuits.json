@@ -1,0 +1,11 @@
+{
+    "id": "start:integrated_circuits",
+    "name": "Integrated Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:advanced_integrated_circuit",
+        "item:gtceu:basic_integrated_circuit",
+        "item:gtceu:good_integrated_circuit"
+    ]
+}

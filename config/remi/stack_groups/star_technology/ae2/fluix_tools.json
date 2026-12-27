@@ -1,0 +1,13 @@
+{
+    "id": "start:fluix_tools",
+    "name": "Fluix Tools",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:fluix_axe",
+        "item:ae2:fluix_hoe",
+        "item:ae2:fluix_pickaxe",
+        "item:ae2:fluix_shovel",
+        "item:ae2:fluix_sword"
+    ]
+}

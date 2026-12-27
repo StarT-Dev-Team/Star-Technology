@@ -1,0 +1,12 @@
+{
+    "id": "start:trash_cans",
+    "name": "Trash Cans",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:trashcans:energy_trash_can",
+        "item:trashcans:item_trash_can",
+        "item:trashcans:liquid_trash_can",
+        "item:trashcans:ultimate_trash_can"
+    ]
+}

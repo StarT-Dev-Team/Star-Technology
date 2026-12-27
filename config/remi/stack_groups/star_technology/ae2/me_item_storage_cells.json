@@ -1,0 +1,18 @@
+{
+    "id": "start:me_item_storage_cells",
+    "name": "ME Item Storage Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:item_storage_cell_16k",
+        "item:ae2:item_storage_cell_1k",
+        "item:ae2:item_storage_cell_256k",
+        "item:ae2:item_storage_cell_4k",
+        "item:ae2:item_storage_cell_64k",
+        "item:megacells:item_storage_cell_16m",
+        "item:megacells:item_storage_cell_1m",
+        "item:megacells:item_storage_cell_256m",
+        "item:megacells:item_storage_cell_4m",
+        "item:megacells:item_storage_cell_64m"
+    ]
+}

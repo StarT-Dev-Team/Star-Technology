@@ -1,0 +1,32 @@
+{
+    "id": "start:iv_chainsaw",
+    "name": "IV Chainsaws",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:iv_aluminium_chainsaw",
+        "item:gtceu:iv_blue_steel_chainsaw",
+        "item:gtceu:iv_bronze_chainsaw",
+        "item:gtceu:iv_cobalt_brass_chainsaw",
+        "item:gtceu:iv_damascus_steel_chainsaw",
+        "item:gtceu:iv_diamond_chainsaw",
+        "item:gtceu:iv_duranium_chainsaw",
+        "item:gtceu:iv_hsse_chainsaw",
+        "item:gtceu:iv_invar_chainsaw",
+        "item:gtceu:iv_iron_chainsaw",
+        "item:gtceu:iv_naquadah_alloy_chainsaw",
+        "item:gtceu:iv_netherite_chainsaw",
+        "item:gtceu:iv_neutronium_chainsaw",
+        "item:gtceu:iv_red_steel_chainsaw",
+        "item:gtceu:iv_rose_gold_chainsaw",
+        "item:gtceu:iv_stainless_steel_chainsaw",
+        "item:gtceu:iv_steel_chainsaw",
+        "item:gtceu:iv_sterling_silver_chainsaw",
+        "item:gtceu:iv_titanium_chainsaw",
+        "item:gtceu:iv_tungsten_carbide_chainsaw",
+        "item:gtceu:iv_tungsten_steel_chainsaw",
+        "item:gtceu:iv_ultimet_chainsaw",
+        "item:gtceu:iv_vanadium_steel_chainsaw",
+        "item:gtceu:iv_wrought_iron_chainsaw"
+    ]
+}

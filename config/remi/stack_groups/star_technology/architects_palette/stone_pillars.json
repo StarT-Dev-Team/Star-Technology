@@ -1,0 +1,27 @@
+{
+    "id": "start:stone_pillars",
+    "name": "Stone Pillars",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:architects_palette:abyssaline_pillar",
+        "item:architects_palette:calcite_pillar",
+        "item:architects_palette:cerebral_pillar",
+        "item:architects_palette:dripstone_pillar",
+        "item:architects_palette:entwine_pillar",
+        "item:architects_palette:esoterrack_pillar",
+        "item:architects_palette:flint_pillar",
+        "item:architects_palette:gilded_sandstone_pillar",
+        "item:architects_palette:hadaline_pillar",
+        "item:architects_palette:nether_brass_pillar",
+        "item:architects_palette:olivestone_pillar",
+        "item:architects_palette:onyx_pillar",
+        "item:architects_palette:oracle_pillar",
+        "item:architects_palette:osseous_pillar",
+        "item:architects_palette:packed_ice_pillar",
+        "item:architects_palette:sunmetal_pillar",
+        "item:architects_palette:tuff_pillar",
+        "item:architects_palette:wardstone_pillar",
+        "item:architects_palette:withered_osseous_pillar"
+    ]
+}

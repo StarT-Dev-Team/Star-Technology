@@ -1,0 +1,11 @@
+{
+    "id": "start:saturation_cores",
+    "name": "Saturation Cores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:saturation_core_1",
+        "item:kubejs:saturation_core_2",
+        "item:kubejs:saturation_core_3"
+    ]
+}

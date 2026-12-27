@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_bone_block",
+    "name": "Chipped Bone Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:bone_block"
+    ],
+    "exclusions": [
+        "item:minecraft:bone_block"
+    ]
+}

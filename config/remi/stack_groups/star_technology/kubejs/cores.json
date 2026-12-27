@@ -1,0 +1,17 @@
+{
+    "id": "start:cores",
+    "name": "Cores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ascension_core",
+        "item:kubejs:decaying_core",
+        "item:kubejs:draconic_core",
+        "item:kubejs:primus_tempus_core",
+        "item:kubejs:prismafae_illuminatus_core",
+        "item:kubejs:prismalic_helix_core",
+        "item:kubejs:quantum_core",
+        "item:kubejs:spatium_ruptura_core",
+        "item:kubejs:voidic_core"
+    ]
+}

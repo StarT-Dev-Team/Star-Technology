@@ -1,0 +1,14 @@
+{
+    "id": "start:fusion_reactor",
+    "name": "Fusion Reactors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:luv_fusion_reactor",
+        "item:start_core:uev_fusion_reactor",
+        "item:start_core:uhv_fusion_reactor",
+        "item:start_core:uiv_fusion_reactor",
+        "item:start_core:uv_fusion_reactor",
+        "item:start_core:zpm_fusion_reactor"
+    ]
+}

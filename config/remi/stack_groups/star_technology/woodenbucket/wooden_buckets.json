@@ -1,0 +1,9 @@
+{
+    "id": "start:wooden_buckets",
+    "name": "Wooden Buckets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:woodenbucket:wooden_bucket"
+    ]
+}

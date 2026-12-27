@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_copper_blocks",
+    "name": "Chisel Copper Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_copper_bolted",
+        "item:chisel_chipped_integration:metal_copper_caution",
+        "item:chisel_chipped_integration:metal_copper_egregious",
+        "item:chisel_chipped_integration:metal_copper_industrial_relic",
+        "item:chisel_chipped_integration:metal_copper_scaffold",
+        "item:chisel_chipped_integration:metal_copper_shipping_crate",
+        "item:chisel_chipped_integration:metal_copper_thermal"
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "id": "start:create_diorite",
+    "name": "Diorite Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cut_diorite",
+        "item:create:cut_diorite_brick_slab",
+        "item:create:cut_diorite_brick_stairs",
+        "item:create:cut_diorite_brick_wall",
+        "item:create:cut_diorite_bricks",
+        "item:create:cut_diorite_slab",
+        "item:create:cut_diorite_stairs",
+        "item:create:cut_diorite_wall",
+        "item:create:diorite_pillar",
+        "item:create:layered_diorite",
+        "item:create:polished_cut_diorite",
+        "item:create:polished_cut_diorite_slab",
+        "item:create:polished_cut_diorite_stairs",
+        "item:create:polished_cut_diorite_wall",
+        "item:create:small_diorite_brick_slab",
+        "item:create:small_diorite_brick_stairs",
+        "item:create:small_diorite_brick_wall",
+        "item:create:small_diorite_bricks"
+    ]
+}

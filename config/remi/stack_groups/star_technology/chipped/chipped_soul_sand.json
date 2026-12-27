@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_soul_sand",
+    "name": "Chipped Soul Sand",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:soul_sand"
+    ],
+    "exclusions": [
+        "item:minecraft:soul_sand"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "id": "start:framed_doors_and_gates",
+    "name": "Framed Doors and Gates",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_door",
+        "item:framedblocks:framed_fence_gate",
+        "item:framedblocks:framed_gate",
+        "item:framedblocks:framed_iron_door",
+        "item:framedblocks:framed_iron_gate",
+        "item:framedblocks:framed_iron_trapdoor",
+        "item:framedblocks:framed_trapdoor"
+    ]
+}

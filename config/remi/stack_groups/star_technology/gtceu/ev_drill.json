@@ -1,0 +1,32 @@
+{
+    "id": "start:ev_drill",
+    "name": "EV Drills",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_aluminium_drill",
+        "item:gtceu:ev_blue_steel_drill",
+        "item:gtceu:ev_bronze_drill",
+        "item:gtceu:ev_cobalt_brass_drill",
+        "item:gtceu:ev_damascus_steel_drill",
+        "item:gtceu:ev_diamond_drill",
+        "item:gtceu:ev_duranium_drill",
+        "item:gtceu:ev_hsse_drill",
+        "item:gtceu:ev_invar_drill",
+        "item:gtceu:ev_iron_drill",
+        "item:gtceu:ev_naquadah_alloy_drill",
+        "item:gtceu:ev_netherite_drill",
+        "item:gtceu:ev_neutronium_drill",
+        "item:gtceu:ev_red_steel_drill",
+        "item:gtceu:ev_rose_gold_drill",
+        "item:gtceu:ev_stainless_steel_drill",
+        "item:gtceu:ev_steel_drill",
+        "item:gtceu:ev_sterling_silver_drill",
+        "item:gtceu:ev_titanium_drill",
+        "item:gtceu:ev_tungsten_carbide_drill",
+        "item:gtceu:ev_tungsten_steel_drill",
+        "item:gtceu:ev_ultimet_drill",
+        "item:gtceu:ev_vanadium_steel_drill",
+        "item:gtceu:ev_wrought_iron_drill"
+    ]
+}

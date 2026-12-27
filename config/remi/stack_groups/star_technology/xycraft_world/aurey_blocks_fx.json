@@ -1,0 +1,24 @@
+{
+    "id": "start:aurey_blocks_fx",
+    "name": "FX Aurey Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:aurey_block_fx_black",
+        "item:xycraft_world:aurey_block_fx_blue",
+        "item:xycraft_world:aurey_block_fx_brown",
+        "item:xycraft_world:aurey_block_fx_cyan",
+        "item:xycraft_world:aurey_block_fx_gray",
+        "item:xycraft_world:aurey_block_fx_green",
+        "item:xycraft_world:aurey_block_fx_light_blue",
+        "item:xycraft_world:aurey_block_fx_light_gray",
+        "item:xycraft_world:aurey_block_fx_lime",
+        "item:xycraft_world:aurey_block_fx_magenta",
+        "item:xycraft_world:aurey_block_fx_orange",
+        "item:xycraft_world:aurey_block_fx_pink",
+        "item:xycraft_world:aurey_block_fx_purple",
+        "item:xycraft_world:aurey_block_fx_red",
+        "item:xycraft_world:aurey_block_fx_white",
+        "item:xycraft_world:aurey_block_fx_yellow"
+    ]
+}

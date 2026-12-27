@@ -1,0 +1,10 @@
+{
+    "id": "start:me_drives",
+    "name": "ME Drives",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:drive",
+        "item:expatternprovider:ex_drive"
+    ]
+}

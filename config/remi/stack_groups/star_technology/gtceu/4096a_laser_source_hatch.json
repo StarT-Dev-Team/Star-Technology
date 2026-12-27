@@ -1,0 +1,17 @@
+{
+    "id": "start:4096a_laser_source_hatch",
+    "name": "4096A Laser Source Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:iv_4096a_laser_source_hatch",
+        "item:gtceu:luv_4096a_laser_source_hatch",
+        "item:gtceu:opv_4096a_laser_source_hatch",
+        "item:gtceu:uev_4096a_laser_source_hatch",
+        "item:gtceu:uhv_4096a_laser_source_hatch",
+        "item:gtceu:uiv_4096a_laser_source_hatch",
+        "item:gtceu:uv_4096a_laser_source_hatch",
+        "item:gtceu:uxv_4096a_laser_source_hatch",
+        "item:gtceu:zpm_4096a_laser_source_hatch"
+    ]
+}

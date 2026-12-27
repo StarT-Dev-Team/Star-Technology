@@ -1,0 +1,12 @@
+{
+    "id": "start:fluid_drilling_rig",
+    "name": "Fluid Drilling Rigs",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_fluid_drilling_rig",
+        "item:gtceu:hv_fluid_drilling_rig",
+        "item:gtceu:mv_fluid_drilling_rig",
+        "item:start_core:zpm_fluid_drilling_rig"
+    ]
+}

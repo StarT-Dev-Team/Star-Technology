@@ -1,0 +1,19 @@
+{
+    "id": "start:64a_modular_conduit_terminal",
+    "name": "64A Modular Conduit Terminals",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_64a_modular_conduit_terminal",
+        "item:start_core:iv_64a_modular_conduit_terminal",
+        "item:start_core:luv_64a_modular_conduit_terminal",
+        "item:start_core:max_64a_modular_conduit_terminal",
+        "item:start_core:opv_64a_modular_conduit_terminal",
+        "item:start_core:uev_64a_modular_conduit_terminal",
+        "item:start_core:uhv_64a_modular_conduit_terminal",
+        "item:start_core:uiv_64a_modular_conduit_terminal",
+        "item:start_core:uv_64a_modular_conduit_terminal",
+        "item:start_core:uxv_64a_modular_conduit_terminal",
+        "item:start_core:zpm_64a_modular_conduit_terminal"
+    ]
+}

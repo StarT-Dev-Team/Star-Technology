@@ -1,0 +1,18 @@
+{
+    "id": "start:output_hatch",
+    "name": "Output Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_output_hatch",
+        "item:gtceu:hv_output_hatch",
+        "item:gtceu:iv_output_hatch",
+        "item:gtceu:luv_output_hatch",
+        "item:gtceu:lv_output_hatch",
+        "item:gtceu:mv_output_hatch",
+        "item:gtceu:uhv_output_hatch",
+        "item:gtceu:ulv_output_hatch",
+        "item:gtceu:uv_output_hatch",
+        "item:gtceu:zpm_output_hatch"
+    ]
+}

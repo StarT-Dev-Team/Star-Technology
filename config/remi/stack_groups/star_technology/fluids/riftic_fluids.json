@@ -1,0 +1,19 @@
+{
+    "id": "start:riftic_fluids",
+    "name": "Riftic Fluids",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:abyssal_rift_slurry",
+        "fluid:gtceu:ascension_rift_slurry",
+        "fluid:gtceu:condensed_rimula",
+        "fluid:gtceu:destabilized_rift_source",
+        "fluid:gtceu:highly_unstable_rift_source",
+        "fluid:gtceu:riftic_concentrate",
+        "fluid:gtceu:riftion",
+        "fluid:gtceu:riftion_extract",
+        "fluid:gtceu:rimula_s_foundation",
+        "fluid:gtceu:rimula_t_foundation",
+        "fluid:gtceu:true_rimula_foundation"
+    ]
+}

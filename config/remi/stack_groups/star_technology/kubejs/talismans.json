@@ -1,0 +1,11 @@
+{
+    "id": "start:talismans",
+    "name": "Talismans",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:abydos_talisman",
+        "item:kubejs:end_talisman",
+        "item:kubejs:nether_talisman"
+    ]
+}

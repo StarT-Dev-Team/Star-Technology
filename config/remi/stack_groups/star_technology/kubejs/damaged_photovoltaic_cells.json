@@ -1,0 +1,14 @@
+{
+    "id": "start:damaged_photovoltaic_cells",
+    "name": "Damaged Photovoltaic Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:damaged_ev_photovoltaic_cell",
+        "item:kubejs:damaged_iv_photovoltaic_cell",
+        "item:kubejs:damaged_luv_photovoltaic_cell",
+        "item:kubejs:damaged_uhv_photovoltaic_cell",
+        "item:kubejs:damaged_uv_photovoltaic_cell",
+        "item:kubejs:damaged_zpm_photovoltaic_cell"
+    ]
+}

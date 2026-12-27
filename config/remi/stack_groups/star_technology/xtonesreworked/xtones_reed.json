@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_reed",
+    "name": "Reed Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:reed_block_0",
+        "item:xtonesreworked:reed_block_1",
+        "item:xtonesreworked:reed_block_10",
+        "item:xtonesreworked:reed_block_11",
+        "item:xtonesreworked:reed_block_12",
+        "item:xtonesreworked:reed_block_13",
+        "item:xtonesreworked:reed_block_14",
+        "item:xtonesreworked:reed_block_15",
+        "item:xtonesreworked:reed_block_2",
+        "item:xtonesreworked:reed_block_3",
+        "item:xtonesreworked:reed_block_4",
+        "item:xtonesreworked:reed_block_5",
+        "item:xtonesreworked:reed_block_6",
+        "item:xtonesreworked:reed_block_7",
+        "item:xtonesreworked:reed_block_8",
+        "item:xtonesreworked:reed_block_9"
+    ]
+}

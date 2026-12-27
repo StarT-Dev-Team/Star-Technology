@@ -1,0 +1,7 @@
+{
+    "id": "start:hot_ingots",
+    "name": "Hot Ingots",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:hot_.+_ingot"
+}

@@ -1,0 +1,27 @@
+{
+    "id": "start:create_ochrum",
+    "name": "Ochrum Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cut_ochrum",
+        "item:create:cut_ochrum_brick_slab",
+        "item:create:cut_ochrum_brick_stairs",
+        "item:create:cut_ochrum_brick_wall",
+        "item:create:cut_ochrum_bricks",
+        "item:create:cut_ochrum_slab",
+        "item:create:cut_ochrum_stairs",
+        "item:create:cut_ochrum_wall",
+        "item:create:layered_ochrum",
+        "item:create:ochrum",
+        "item:create:ochrum_pillar",
+        "item:create:polished_cut_ochrum",
+        "item:create:polished_cut_ochrum_slab",
+        "item:create:polished_cut_ochrum_stairs",
+        "item:create:polished_cut_ochrum_wall",
+        "item:create:small_ochrum_brick_slab",
+        "item:create:small_ochrum_brick_stairs",
+        "item:create:small_ochrum_brick_wall",
+        "item:create:small_ochrum_bricks"
+    ]
+}

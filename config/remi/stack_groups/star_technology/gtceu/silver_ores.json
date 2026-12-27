@@ -1,0 +1,19 @@
+{
+    "id": "start:silver_ores",
+    "name": "Silver Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_silver_ore",
+        "item:gtceu:blackstone_silver_ore",
+        "item:gtceu:endstone_silver_ore",
+        "item:gtceu:gravel_silver_ore",
+        "item:gtceu:marble_silver_ore",
+        "item:gtceu:netherrack_silver_ore",
+        "item:gtceu:red_granite_silver_ore",
+        "item:gtceu:red_sand_silver_ore",
+        "item:gtceu:sand_silver_ore",
+        "item:gtceu:tuff_silver_ore",
+        "item:thermal:deepslate_silver_ore"
+    ]
+}

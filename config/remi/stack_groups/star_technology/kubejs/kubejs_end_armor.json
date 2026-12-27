@@ -1,0 +1,12 @@
+{
+    "id": "start:kubejs_end_armor",
+    "name": "End Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:end_boots",
+        "item:kubejs:end_chestplate",
+        "item:kubejs:end_helmet",
+        "item:kubejs:end_leggings"
+    ]
+}

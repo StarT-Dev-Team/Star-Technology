@@ -1,0 +1,19 @@
+{
+    "id": "start:apatite_ores",
+    "name": "Apatite Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_apatite_ore",
+        "item:gtceu:blackstone_apatite_ore",
+        "item:gtceu:endstone_apatite_ore",
+        "item:gtceu:gravel_apatite_ore",
+        "item:gtceu:marble_apatite_ore",
+        "item:gtceu:netherrack_apatite_ore",
+        "item:gtceu:red_granite_apatite_ore",
+        "item:gtceu:red_sand_apatite_ore",
+        "item:gtceu:sand_apatite_ore",
+        "item:gtceu:tuff_apatite_ore",
+        "item:thermal:deepslate_apatite_ore"
+    ]
+}

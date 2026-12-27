@@ -1,0 +1,18 @@
+{
+    "id": "start:coalburner_smokestacks",
+    "name": "Coalburner Smokestacks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:railways:smokestack_coalburner",
+        "item:railways:smokestack_coalburner_brass",
+        "item:railways:smokestack_coalburner_brass_cap_copper",
+        "item:railways:smokestack_coalburner_brass_cap_steel",
+        "item:railways:smokestack_coalburner_copper",
+        "item:railways:smokestack_coalburner_copper_cap_brass",
+        "item:railways:smokestack_coalburner_copper_cap_steel",
+        "item:railways:smokestack_coalburner_iron_cap_brass",
+        "item:railways:smokestack_coalburner_iron_cap_copper",
+        "item:railways:smokestack_coalburner_iron_cap_steel"
+    ]
+}

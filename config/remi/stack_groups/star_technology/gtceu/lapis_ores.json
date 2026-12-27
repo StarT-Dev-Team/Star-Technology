@@ -1,0 +1,22 @@
+{
+    "id": "start:lapis_ores",
+    "name": "Lapis Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_lapis_ore",
+        "item:gtceu:blackstone_lapis_ore",
+        "item:gtceu:deepslate_lapis_ore",
+        "item:gtceu:endstone_lapis_ore",
+        "item:gtceu:gravel_lapis_ore",
+        "item:gtceu:lapis_ore",
+        "item:gtceu:marble_lapis_ore",
+        "item:gtceu:netherrack_lapis_ore",
+        "item:gtceu:red_granite_lapis_ore",
+        "item:gtceu:red_sand_lapis_ore",
+        "item:gtceu:sand_lapis_ore",
+        "item:gtceu:tuff_lapis_ore",
+        "item:minecraft:deepslate_lapis_ore",
+        "item:minecraft:lapis_ore"
+    ]
+}

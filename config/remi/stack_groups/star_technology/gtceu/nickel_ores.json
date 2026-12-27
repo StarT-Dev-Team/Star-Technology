@@ -1,0 +1,19 @@
+{
+    "id": "start:nickel_ores",
+    "name": "Nickel Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_nickel_ore",
+        "item:gtceu:blackstone_nickel_ore",
+        "item:gtceu:endstone_nickel_ore",
+        "item:gtceu:gravel_nickel_ore",
+        "item:gtceu:marble_nickel_ore",
+        "item:gtceu:netherrack_nickel_ore",
+        "item:gtceu:red_granite_nickel_ore",
+        "item:gtceu:red_sand_nickel_ore",
+        "item:gtceu:sand_nickel_ore",
+        "item:gtceu:tuff_nickel_ore",
+        "item:thermal:deepslate_nickel_ore"
+    ]
+}

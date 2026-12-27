@@ -1,0 +1,24 @@
+{
+    "id": "start:lantern_lamps",
+    "name": "Lantern Lamps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:lamp_lantern_black",
+        "item:xycraft_world:lamp_lantern_blue",
+        "item:xycraft_world:lamp_lantern_brown",
+        "item:xycraft_world:lamp_lantern_cyan",
+        "item:xycraft_world:lamp_lantern_gray",
+        "item:xycraft_world:lamp_lantern_green",
+        "item:xycraft_world:lamp_lantern_light_blue",
+        "item:xycraft_world:lamp_lantern_light_gray",
+        "item:xycraft_world:lamp_lantern_lime",
+        "item:xycraft_world:lamp_lantern_magenta",
+        "item:xycraft_world:lamp_lantern_orange",
+        "item:xycraft_world:lamp_lantern_pink",
+        "item:xycraft_world:lamp_lantern_purple",
+        "item:xycraft_world:lamp_lantern_red",
+        "item:xycraft_world:lamp_lantern_white",
+        "item:xycraft_world:lamp_lantern_yellow"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_emerald_block",
+    "name": "Chipped Emerald Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:emerald_block"
+    ],
+    "exclusions": [
+        "item:minecraft:emerald_block"
+    ]
+}

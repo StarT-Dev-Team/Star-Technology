@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_platinum_blocks",
+    "name": "Chisel Platinum Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_platinum_bolted",
+        "item:chisel_chipped_integration:metal_platinum_caution",
+        "item:chisel_chipped_integration:metal_platinum_egregious",
+        "item:chisel_chipped_integration:metal_platinum_industrial_relic",
+        "item:chisel_chipped_integration:metal_platinum_scaffold",
+        "item:chisel_chipped_integration:metal_platinum_shipping_crate",
+        "item:chisel_chipped_integration:metal_platinum_thermal"
+    ]
+}

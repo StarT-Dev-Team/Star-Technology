@@ -1,0 +1,18 @@
+{
+    "id": "start:1a_energy_converter",
+    "name": "1A Energy Converters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_1a_energy_converter",
+        "item:gtceu:hv_1a_energy_converter",
+        "item:gtceu:iv_1a_energy_converter",
+        "item:gtceu:luv_1a_energy_converter",
+        "item:gtceu:lv_1a_energy_converter",
+        "item:gtceu:mv_1a_energy_converter",
+        "item:gtceu:uev_1a_energy_converter",
+        "item:gtceu:uhv_1a_energy_converter",
+        "item:gtceu:uv_1a_energy_converter",
+        "item:gtceu:zpm_1a_energy_converter"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "id": "start:screws",
+    "name": "Screws",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_screw"
+}

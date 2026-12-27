@@ -1,0 +1,12 @@
+{
+    "id": "start:thermal_upgrade_kits",
+    "name": "Upgrade Kits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ev_upgrade_kit",
+        "item:kubejs:hv_upgrade_kit",
+        "item:kubejs:lv_upgrade_kit",
+        "item:kubejs:mv_upgrade_kit"
+    ]
+}

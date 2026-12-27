@@ -1,0 +1,29 @@
+{
+    "id": "start:start_fluids",
+    "name": "Star Core Fluids",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:start_core:bituminimonas_combustilis",
+        "fluid:start_core:blazing_phlogiston",
+        "fluid:start_core:carbanogasibacter_volatilis",
+        "fluid:start_core:cinderbrew_solvent",
+        "fluid:start_core:corefire_nectar",
+        "fluid:start_core:emberheart_nectar",
+        "fluid:start_core:extremely_hot_steam",
+        "fluid:start_core:fermentibacter_solvis",
+        "fluid:start_core:flamewake_solvent",
+        "fluid:start_core:hellfire_essence",
+        "fluid:start_core:hot_steam",
+        "fluid:start_core:igniferous_elixir",
+        "fluid:start_core:infernal_tar",
+        "fluid:start_core:infernum_elixir",
+        "fluid:start_core:mineral_rich_bio_waste",
+        "fluid:start_core:mystical_air",
+        "fluid:start_core:octanivorax_sorbitolens",
+        "fluid:start_core:petrospirillum_solvans",
+        "fluid:start_core:poor_mineral_rich_bio_waste",
+        "fluid:start_core:warm_steam",
+        "fluid:start_core:xylopseudomonas_creosotica"
+    ]
+}

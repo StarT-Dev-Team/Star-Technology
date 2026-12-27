@@ -1,0 +1,25 @@
+{
+    "id": "start:canvas_signs",
+    "name": "Canvas Signs",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:farmersdelight:black_canvas_sign",
+        "item:farmersdelight:blue_canvas_sign",
+        "item:farmersdelight:brown_canvas_sign",
+        "item:farmersdelight:canvas_sign",
+        "item:farmersdelight:cyan_canvas_sign",
+        "item:farmersdelight:gray_canvas_sign",
+        "item:farmersdelight:green_canvas_sign",
+        "item:farmersdelight:light_blue_canvas_sign",
+        "item:farmersdelight:light_gray_canvas_sign",
+        "item:farmersdelight:lime_canvas_sign",
+        "item:farmersdelight:magenta_canvas_sign",
+        "item:farmersdelight:orange_canvas_sign",
+        "item:farmersdelight:pink_canvas_sign",
+        "item:farmersdelight:purple_canvas_sign",
+        "item:farmersdelight:red_canvas_sign",
+        "item:farmersdelight:white_canvas_sign",
+        "item:farmersdelight:yellow_canvas_sign"
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "id": "start:microblocks",
+    "name": "Microblocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:cb_microblock:microblock"
+    ]
+}

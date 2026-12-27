@@ -1,0 +1,19 @@
+{
+    "id": "start:rich_mixture_buckets",
+    "name": "Rich Mixture Buckets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:basalz-rich_mixture_bucket",
+        "item:start_core:bastnasite-rich_mixture_bucket",
+        "item:start_core:bauxite-rich_mixture_bucket",
+        "item:start_core:blaze-rich_mixture_bucket",
+        "item:start_core:blitz-rich_mixture_bucket",
+        "item:start_core:blizz-rich_mixture_bucket",
+        "item:start_core:cooperite-rich_mixture_bucket",
+        "item:start_core:ilmenite-rich_mixture_bucket",
+        "item:start_core:molybdenite-rich_mixture_bucket",
+        "item:start_core:pitchblende-rich_mixture_bucket",
+        "item:start_core:tungstate-rich_mixture_bucket"
+    ]
+}

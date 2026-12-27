@@ -1,0 +1,7 @@
+{
+    "id": "start:tiny_dusts",
+    "name": "Tiny Dusts",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:tiny_.+_dust"
+}

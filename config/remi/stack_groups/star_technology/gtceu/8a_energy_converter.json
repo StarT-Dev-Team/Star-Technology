@@ -1,0 +1,18 @@
+{
+    "id": "start:8a_energy_converter",
+    "name": "8A Energy Converters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_8a_energy_converter",
+        "item:gtceu:hv_8a_energy_converter",
+        "item:gtceu:iv_8a_energy_converter",
+        "item:gtceu:luv_8a_energy_converter",
+        "item:gtceu:lv_8a_energy_converter",
+        "item:gtceu:mv_8a_energy_converter",
+        "item:gtceu:uev_8a_energy_converter",
+        "item:gtceu:uhv_8a_energy_converter",
+        "item:gtceu:uv_8a_energy_converter",
+        "item:gtceu:zpm_8a_energy_converter"
+    ]
+}

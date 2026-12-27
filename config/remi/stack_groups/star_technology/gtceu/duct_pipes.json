@@ -1,0 +1,12 @@
+{
+    "id": "start:duct_pipes",
+    "name": "Duct Pipes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:huge_duct_pipe",
+        "item:gtceu:large_duct_pipe",
+        "item:gtceu:normal_duct_pipe",
+        "item:gtceu:small_duct_pipe"
+    ]
+}

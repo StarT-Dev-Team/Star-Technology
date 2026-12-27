@@ -1,0 +1,32 @@
+{
+    "id": "start:spade",
+    "name": "Spades",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_spade",
+        "item:gtceu:blue_steel_spade",
+        "item:gtceu:bronze_spade",
+        "item:gtceu:cobalt_brass_spade",
+        "item:gtceu:damascus_steel_spade",
+        "item:gtceu:diamond_spade",
+        "item:gtceu:duranium_spade",
+        "item:gtceu:hsse_spade",
+        "item:gtceu:invar_spade",
+        "item:gtceu:iron_spade",
+        "item:gtceu:naquadah_alloy_spade",
+        "item:gtceu:netherite_spade",
+        "item:gtceu:neutronium_spade",
+        "item:gtceu:red_steel_spade",
+        "item:gtceu:rose_gold_spade",
+        "item:gtceu:stainless_steel_spade",
+        "item:gtceu:steel_spade",
+        "item:gtceu:sterling_silver_spade",
+        "item:gtceu:titanium_spade",
+        "item:gtceu:tungsten_carbide_spade",
+        "item:gtceu:tungsten_steel_spade",
+        "item:gtceu:ultimet_spade",
+        "item:gtceu:vanadium_steel_spade",
+        "item:gtceu:wrought_iron_spade"
+    ]
+}

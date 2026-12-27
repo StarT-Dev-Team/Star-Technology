@@ -1,0 +1,26 @@
+{
+    "id": "start:charged_pure_fruit_dusts",
+    "name": "Charged Pure Fruit Dusts",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:charged_pure_adamantine_fruit_dust",
+        "item:start_core:charged_pure_ancient_netherite_fruit_dust",
+        "item:start_core:charged_pure_atomic_nether_sludge_fruit_dust",
+        "item:start_core:charged_pure_calamatium_fruit_dust",
+        "item:start_core:charged_pure_celestine_fruit_dust",
+        "item:start_core:charged_pure_crookesite_fruit_dust",
+        "item:start_core:charged_pure_einsteinium_253_fruit_dust",
+        "item:start_core:charged_pure_estalt_fruit_dust",
+        "item:start_core:charged_pure_fermium_fruit_dust",
+        "item:start_core:charged_pure_isovol_fruit_dust",
+        "item:start_core:charged_pure_kitkaite_fruit_dust",
+        "item:start_core:charged_pure_lautarite_fruit_dust",
+        "item:start_core:charged_pure_mythril_fruit_dust",
+        "item:start_core:charged_pure_neptunium_fruit_dust",
+        "item:start_core:charged_pure_plutonium_241_fruit_dust",
+        "item:start_core:charged_pure_titanite_fruit_dust",
+        "item:start_core:charged_pure_xenotime_fruit_dust",
+        "item:start_core:charged_pure_zapolite_fruit_dust"
+    ]
+}

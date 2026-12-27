@@ -1,0 +1,13 @@
+{
+    "id": "start:coral_larvae",
+    "name": "Coral Larvae",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:exnihilosequentia:brain_coral_larva",
+        "item:exnihilosequentia:bubble_coral_larva",
+        "item:exnihilosequentia:fire_coral_larva",
+        "item:exnihilosequentia:horn_coral_larva",
+        "item:exnihilosequentia:tube_coral_larva"
+    ]
+}

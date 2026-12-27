@@ -1,0 +1,13 @@
+{
+    "id": "start:backpacks",
+    "name": "Backpacks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:simplybackpacks:commonbackpack",
+        "item:simplybackpacks:epicbackpack",
+        "item:simplybackpacks:rarebackpack",
+        "item:simplybackpacks:ultimatebackpack",
+        "item:simplybackpacks:uncommonbackpack"
+    ]
+}

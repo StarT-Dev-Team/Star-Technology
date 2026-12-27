@@ -1,0 +1,11 @@
+{
+    "id": "start:bedrock_ore_miner",
+    "name": "Bedrock Ore Miners",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_bedrock_ore_miner",
+        "item:gtceu:hv_bedrock_ore_miner",
+        "item:gtceu:mv_bedrock_ore_miner"
+    ]
+}

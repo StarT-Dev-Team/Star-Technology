@@ -1,0 +1,19 @@
+{
+    "id": "start:arc_furnace",
+    "name": "Arc Furnaces",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_arc_furnace",
+        "item:gtceu:hv_arc_furnace",
+        "item:gtceu:iv_arc_furnace",
+        "item:gtceu:luv_arc_furnace",
+        "item:gtceu:lv_arc_furnace",
+        "item:gtceu:mv_arc_furnace",
+        "item:gtceu:uev_arc_furnace",
+        "item:gtceu:uhv_arc_furnace",
+        "item:gtceu:uiv_arc_furnace",
+        "item:gtceu:uv_arc_furnace",
+        "item:gtceu:zpm_arc_furnace"
+    ]
+}

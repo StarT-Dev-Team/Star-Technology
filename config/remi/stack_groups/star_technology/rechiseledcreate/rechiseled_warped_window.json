@@ -1,0 +1,24 @@
+{
+    "id": "start:rechiseled_warped_window",
+    "name": "Rechiseled Warped Window",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:warped_window_bars",
+        "item:rechiseledcreate:warped_window_bars_connecting",
+        "item:rechiseledcreate:warped_window_covered",
+        "item:rechiseledcreate:warped_window_covered_connecting",
+        "item:rechiseledcreate:warped_window_diagonal",
+        "item:rechiseledcreate:warped_window_diagonal_connecting",
+        "item:rechiseledcreate:warped_window_large",
+        "item:rechiseledcreate:warped_window_large_connecting",
+        "item:rechiseledcreate:warped_window_panes",
+        "item:rechiseledcreate:warped_window_panes_connecting",
+        "item:rechiseledcreate:warped_window_rounded",
+        "item:rechiseledcreate:warped_window_rounded_connecting",
+        "item:rechiseledcreate:warped_window_slim",
+        "item:rechiseledcreate:warped_window_slim_connecting",
+        "item:rechiseledcreate:warped_window_tiles",
+        "item:rechiseledcreate:warped_window_tiles_connecting"
+    ]
+}

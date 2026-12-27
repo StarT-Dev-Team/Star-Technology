@@ -1,0 +1,19 @@
+{
+    "id": "start:wiremill",
+    "name": "Wiremills",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_wiremill",
+        "item:gtceu:hv_wiremill",
+        "item:gtceu:iv_wiremill",
+        "item:gtceu:luv_wiremill",
+        "item:gtceu:lv_wiremill",
+        "item:gtceu:mv_wiremill",
+        "item:gtceu:uev_wiremill",
+        "item:gtceu:uhv_wiremill",
+        "item:gtceu:uiv_wiremill",
+        "item:gtceu:uv_wiremill",
+        "item:gtceu:zpm_wiremill"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_oak_planks",
+    "name": "Chipped Oak Planks",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:oak_planks"
+    ],
+    "exclusions": [
+        "item:minecraft:oak_planks"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "id": "start:rich_mixtures",
+    "name": "Rich Mixtures",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:start_core:basalz-rich_mixture",
+        "fluid:start_core:bastnasite-rich_mixture",
+        "fluid:start_core:bauxite-rich_mixture",
+        "fluid:start_core:blaze-rich_mixture",
+        "fluid:start_core:blitz-rich_mixture",
+        "fluid:start_core:blizz-rich_mixture",
+        "fluid:start_core:cooperite-rich_mixture",
+        "fluid:start_core:ilmenite-rich_mixture",
+        "fluid:start_core:molybdenite-rich_mixture",
+        "fluid:start_core:pitchblende-rich_mixture",
+        "fluid:start_core:tungstate-rich_mixture"
+    ]
+}

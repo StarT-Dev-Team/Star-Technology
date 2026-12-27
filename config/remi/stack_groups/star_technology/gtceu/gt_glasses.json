@@ -1,0 +1,14 @@
+{
+    "id": "start:gt_glasses",
+    "name": "GregTech Glasses",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:cleanroom_glass",
+        "item:gtceu:fusion_glass",
+        "item:gtceu:laminated_glass",
+        "item:gtceu:tempered_glass",
+        "item:kubejs:draco_resilient_fusion_glass",
+        "item:kubejs:reinforced_fusion_glass"
+    ]
+}

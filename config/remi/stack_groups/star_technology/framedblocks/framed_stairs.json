@@ -1,0 +1,23 @@
+{
+    "id": "start:framed_stairs",
+    "name": "Framed Stairs",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_divided_stairs",
+        "item:framedblocks:framed_double_half_stairs",
+        "item:framedblocks:framed_double_stairs",
+        "item:framedblocks:framed_half_stairs",
+        "item:framedblocks:framed_sliced_stairs_panel",
+        "item:framedblocks:framed_sliced_stairs_slab",
+        "item:framedblocks:framed_sloped_stairs",
+        "item:framedblocks:framed_stairs",
+        "item:framedblocks:framed_vertical_divided_stairs",
+        "item:framedblocks:framed_vertical_double_half_stairs",
+        "item:framedblocks:framed_vertical_double_stairs",
+        "item:framedblocks:framed_vertical_half_stairs",
+        "item:framedblocks:framed_vertical_sliced_stairs",
+        "item:framedblocks:framed_vertical_sloped_stairs",
+        "item:framedblocks:framed_vertical_stairs"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:cinder_blocks",
+    "name": "Cinder Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:dustrial_decor:cinder_block",
+        "item:dustrial_decor:cinder_brick_slab",
+        "item:dustrial_decor:cinder_brick_stairs",
+        "item:dustrial_decor:cinder_bricks"
+    ]
+}

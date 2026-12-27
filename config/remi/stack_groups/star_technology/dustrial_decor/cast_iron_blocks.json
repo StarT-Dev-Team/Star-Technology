@@ -1,0 +1,15 @@
+{
+    "id": "start:cast_iron_blocks",
+    "name": "Cast Iron Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:dustrial_decor:cast_iron_balustrade",
+        "item:dustrial_decor:cast_iron_billet",
+        "item:dustrial_decor:cast_iron_block",
+        "item:dustrial_decor:cast_iron_brick_slab",
+        "item:dustrial_decor:cast_iron_brick_stairs",
+        "item:dustrial_decor:cast_iron_bricks",
+        "item:dustrial_decor:cast_iron_pillar"
+    ]
+}

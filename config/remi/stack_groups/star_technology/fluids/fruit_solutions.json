@@ -1,0 +1,18 @@
+{
+    "id": "start:fruit_solutions",
+    "name": "Fruit Solutions",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:start_core:highly_concentrated_barite_fruit_solution",
+        "fluid:start_core:highly_concentrated_beryllium_fruit_solution",
+        "fluid:start_core:highly_concentrated_bornite_fruit_solution",
+        "fluid:start_core:highly_concentrated_cassiterite_fruit_solution",
+        "fluid:start_core:highly_concentrated_chalcopyrite_fruit_solution",
+        "fluid:start_core:highly_concentrated_ender_air_fruit_solution",
+        "fluid:start_core:highly_concentrated_nether_air_fruit_solution",
+        "fluid:start_core:highly_concentrated_pollucite_fruit_solution",
+        "fluid:start_core:highly_concentrated_tantalite_fruit_solution",
+        "fluid:start_core:highly_concentrated_zavaritskite_fruit_solution"
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "id": "start:gt_knives",
+    "name": "Knives",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_knife",
+        "item:gtceu:blue_steel_knife",
+        "item:gtceu:bronze_knife",
+        "item:gtceu:cobalt_brass_knife",
+        "item:gtceu:damascus_steel_knife",
+        "item:gtceu:diamond_knife",
+        "item:gtceu:duranium_knife",
+        "item:gtceu:flint_knife",
+        "item:gtceu:hsse_knife",
+        "item:gtceu:invar_knife",
+        "item:gtceu:iron_knife",
+        "item:gtceu:naquadah_alloy_knife",
+        "item:gtceu:netherite_knife",
+        "item:gtceu:neutronium_knife",
+        "item:gtceu:red_steel_knife",
+        "item:gtceu:rose_gold_knife",
+        "item:gtceu:stainless_steel_knife",
+        "item:gtceu:steel_knife",
+        "item:gtceu:sterling_silver_knife",
+        "item:gtceu:titanium_knife",
+        "item:gtceu:tungsten_carbide_knife",
+        "item:gtceu:tungsten_steel_knife",
+        "item:gtceu:ultimet_knife",
+        "item:gtceu:vanadium_steel_knife",
+        "item:gtceu:wrought_iron_knife"
+    ]
+}

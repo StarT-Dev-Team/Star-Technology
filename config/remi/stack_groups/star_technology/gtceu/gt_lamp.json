@@ -1,0 +1,24 @@
+{
+    "id": "start:gt_lamp",
+    "name": "GregTech Lamps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:black_lamp",
+        "item:gtceu:blue_lamp",
+        "item:gtceu:brown_lamp",
+        "item:gtceu:cyan_lamp",
+        "item:gtceu:gray_lamp",
+        "item:gtceu:green_lamp",
+        "item:gtceu:light_blue_lamp",
+        "item:gtceu:light_gray_lamp",
+        "item:gtceu:lime_lamp",
+        "item:gtceu:magenta_lamp",
+        "item:gtceu:orange_lamp",
+        "item:gtceu:pink_lamp",
+        "item:gtceu:purple_lamp",
+        "item:gtceu:red_lamp",
+        "item:gtceu:white_lamp",
+        "item:gtceu:yellow_lamp"
+    ]
+}

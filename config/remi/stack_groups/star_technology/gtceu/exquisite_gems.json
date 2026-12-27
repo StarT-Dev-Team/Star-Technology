@@ -1,0 +1,7 @@
+{
+    "id": "start:exquisite_gems",
+    "name": "Exquisite Gems",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:exquisite_.+_gem"
+}

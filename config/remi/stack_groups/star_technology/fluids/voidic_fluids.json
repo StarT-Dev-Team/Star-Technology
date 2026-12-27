@@ -1,0 +1,18 @@
+{
+    "id": "start:voidic_fluids",
+    "name": "Voidic Fluids",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:chaos_centric_void",
+        "fluid:gtceu:high_saturation_voidic_excression",
+        "fluid:gtceu:lethargic_voidic_slurry",
+        "fluid:gtceu:low_saturation_voidic_excression",
+        "fluid:gtceu:moderate_saturation_voidic_excression",
+        "fluid:gtceu:order_centric_void",
+        "fluid:gtceu:tempered_voidic_slurry",
+        "fluid:gtceu:vibrant_voidic_slurry",
+        "fluid:gtceu:voidic_nitride",
+        "fluid:gtceu:voidic_waste_residue"
+    ]
+}

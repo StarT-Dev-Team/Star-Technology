@@ -1,0 +1,11 @@
+{
+    "id": "start:dhds",
+    "name": "DHDs",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:sgjourney:classic_dhd",
+        "item:sgjourney:milky_way_dhd",
+        "item:sgjourney:pegasus_dhd"
+    ]
+}

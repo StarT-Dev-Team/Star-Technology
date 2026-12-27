@@ -1,0 +1,24 @@
+{
+    "id": "start:gt_borderless_lamp",
+    "name": "GregTech Borderless Lamps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:black_borderless_lamp",
+        "item:gtceu:blue_borderless_lamp",
+        "item:gtceu:brown_borderless_lamp",
+        "item:gtceu:cyan_borderless_lamp",
+        "item:gtceu:gray_borderless_lamp",
+        "item:gtceu:green_borderless_lamp",
+        "item:gtceu:light_blue_borderless_lamp",
+        "item:gtceu:light_gray_borderless_lamp",
+        "item:gtceu:lime_borderless_lamp",
+        "item:gtceu:magenta_borderless_lamp",
+        "item:gtceu:orange_borderless_lamp",
+        "item:gtceu:pink_borderless_lamp",
+        "item:gtceu:purple_borderless_lamp",
+        "item:gtceu:red_borderless_lamp",
+        "item:gtceu:white_borderless_lamp",
+        "item:gtceu:yellow_borderless_lamp"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "id": "start:quantum_tank",
+    "name": "Quantum Tanks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:iv_quantum_tank",
+        "item:gtceu:luv_quantum_tank",
+        "item:gtceu:opv_quantum_tank",
+        "item:gtceu:uev_quantum_tank",
+        "item:gtceu:uhv_quantum_tank",
+        "item:gtceu:uiv_quantum_tank",
+        "item:gtceu:uv_quantum_tank",
+        "item:gtceu:uxv_quantum_tank",
+        "item:gtceu:zpm_quantum_tank"
+    ]
+}

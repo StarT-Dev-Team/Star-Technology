@@ -1,0 +1,13 @@
+{
+    "id": "start:laserio_filters",
+    "name": "LaserIO Filters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:laserio:filter_basic",
+        "item:laserio:filter_count",
+        "item:laserio:filter_mod",
+        "item:laserio:filter_nbt",
+        "item:laserio:filter_tag"
+    ]
+}

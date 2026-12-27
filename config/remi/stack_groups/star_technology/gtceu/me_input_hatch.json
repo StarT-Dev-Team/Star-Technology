@@ -1,0 +1,19 @@
+{
+    "id": "start:me_input_hatch",
+    "name": "ME Input Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:me_input_hatch",
+        "item:gtceu:me_input_hatch_iv",
+        "item:gtceu:me_input_hatch_luv",
+        "item:gtceu:me_input_hatch_max",
+        "item:gtceu:me_input_hatch_opv",
+        "item:gtceu:me_input_hatch_uev",
+        "item:gtceu:me_input_hatch_uhv",
+        "item:gtceu:me_input_hatch_uiv",
+        "item:gtceu:me_input_hatch_uv",
+        "item:gtceu:me_input_hatch_uxv",
+        "item:gtceu:me_input_hatch_zpm"
+    ]
+}

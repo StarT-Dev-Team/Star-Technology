@@ -1,0 +1,12 @@
+{
+    "id": "start:micropower_router",
+    "name": "Micropower Routers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ruined_micropower_router",
+        "item:kubejs:uev_micropower_router",
+        "item:kubejs:uhv_micropower_router",
+        "item:kubejs:uiv_micropower_router"
+    ]
+}

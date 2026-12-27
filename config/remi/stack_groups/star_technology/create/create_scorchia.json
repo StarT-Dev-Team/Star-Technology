@@ -1,0 +1,27 @@
+{
+    "id": "start:create_scorchia",
+    "name": "Scorchia Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cut_scorchia",
+        "item:create:cut_scorchia_brick_slab",
+        "item:create:cut_scorchia_brick_stairs",
+        "item:create:cut_scorchia_brick_wall",
+        "item:create:cut_scorchia_bricks",
+        "item:create:cut_scorchia_slab",
+        "item:create:cut_scorchia_stairs",
+        "item:create:cut_scorchia_wall",
+        "item:create:layered_scorchia",
+        "item:create:polished_cut_scorchia",
+        "item:create:polished_cut_scorchia_slab",
+        "item:create:polished_cut_scorchia_stairs",
+        "item:create:polished_cut_scorchia_wall",
+        "item:create:scorchia",
+        "item:create:scorchia_pillar",
+        "item:create:small_scorchia_brick_slab",
+        "item:create:small_scorchia_brick_stairs",
+        "item:create:small_scorchia_brick_wall",
+        "item:create:small_scorchia_bricks"
+    ]
+}

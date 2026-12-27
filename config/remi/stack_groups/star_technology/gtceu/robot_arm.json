@@ -1,0 +1,22 @@
+{
+    "id": "start:robot_arm",
+    "name": "Robot Arms",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_robot_arm",
+        "item:gtceu:hv_robot_arm",
+        "item:gtceu:iv_robot_arm",
+        "item:gtceu:luv_robot_arm",
+        "item:gtceu:lv_robot_arm",
+        "item:gtceu:mv_robot_arm",
+        "item:gtceu:opv_robot_arm",
+        "item:gtceu:uev_robot_arm",
+        "item:gtceu:uhv_robot_arm",
+        "item:gtceu:uiv_robot_arm",
+        "item:gtceu:ulv_robot_arm",
+        "item:gtceu:uv_robot_arm",
+        "item:gtceu:uxv_robot_arm",
+        "item:gtceu:zpm_robot_arm"
+    ]
+}

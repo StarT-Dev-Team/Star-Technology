@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_nether_bricks",
+    "name": "Chipped Nether Bricks",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:nether_bricks"
+    ],
+    "exclusions": [
+        "item:minecraft:nether_bricks"
+    ]
+}

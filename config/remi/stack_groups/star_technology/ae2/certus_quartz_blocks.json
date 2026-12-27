@@ -1,0 +1,32 @@
+{
+    "id": "start:certus_quartz_blocks",
+    "name": "Certus Quartz Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:chiseled_quartz_block",
+        "item:ae2:chiseled_quartz_slab",
+        "item:ae2:chiseled_quartz_stairs",
+        "item:ae2:chiseled_quartz_wall",
+        "item:ae2:cut_quartz_block",
+        "item:ae2:cut_quartz_slab",
+        "item:ae2:cut_quartz_stairs",
+        "item:ae2:cut_quartz_wall",
+        "item:ae2:quartz_block",
+        "item:ae2:quartz_brick_slab",
+        "item:ae2:quartz_brick_stairs",
+        "item:ae2:quartz_brick_wall",
+        "item:ae2:quartz_bricks",
+        "item:ae2:quartz_pillar",
+        "item:ae2:quartz_pillar_slab",
+        "item:ae2:quartz_pillar_stairs",
+        "item:ae2:quartz_pillar_wall",
+        "item:ae2:quartz_slab",
+        "item:ae2:quartz_stairs",
+        "item:ae2:quartz_wall",
+        "item:ae2:smooth_quartz_block",
+        "item:ae2:smooth_quartz_slab",
+        "item:ae2:smooth_quartz_stairs",
+        "item:ae2:smooth_quartz_wall"
+    ]
+}

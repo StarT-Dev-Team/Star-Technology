@@ -1,0 +1,13 @@
+{
+    "id": "start:router_filters",
+    "name": "Router Filters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:modularrouters:bulk_item_filter",
+        "item:modularrouters:inspection_filter",
+        "item:modularrouters:mod_filter",
+        "item:modularrouters:regex_filter",
+        "item:modularrouters:tag_filter"
+    ]
+}

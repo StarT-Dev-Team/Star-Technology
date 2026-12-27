@@ -1,0 +1,26 @@
+{
+    "id": "start:create_andesite",
+    "name": "Andesite Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:andesite_pillar",
+        "item:create:cut_andesite",
+        "item:create:cut_andesite_brick_slab",
+        "item:create:cut_andesite_brick_stairs",
+        "item:create:cut_andesite_brick_wall",
+        "item:create:cut_andesite_bricks",
+        "item:create:cut_andesite_slab",
+        "item:create:cut_andesite_stairs",
+        "item:create:cut_andesite_wall",
+        "item:create:layered_andesite",
+        "item:create:polished_cut_andesite",
+        "item:create:polished_cut_andesite_slab",
+        "item:create:polished_cut_andesite_stairs",
+        "item:create:polished_cut_andesite_wall",
+        "item:create:small_andesite_brick_slab",
+        "item:create:small_andesite_brick_stairs",
+        "item:create:small_andesite_brick_wall",
+        "item:create:small_andesite_bricks"
+    ]
+}

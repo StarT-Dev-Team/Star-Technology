@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_gold_blocks",
+    "name": "Chisel Gold Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_gold_bolted",
+        "item:chisel_chipped_integration:metal_gold_caution",
+        "item:chisel_chipped_integration:metal_gold_egregious",
+        "item:chisel_chipped_integration:metal_gold_industrial_relic",
+        "item:chisel_chipped_integration:metal_gold_scaffold",
+        "item:chisel_chipped_integration:metal_gold_shipping_crate",
+        "item:chisel_chipped_integration:metal_gold_thermal"
+    ]
+}

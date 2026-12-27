@@ -1,0 +1,14 @@
+{
+    "id": "start:drink_buckets",
+    "name": "Drink Buckets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:apple_cider_bucket",
+        "item:kubejs:berry_wine_bucket",
+        "item:kubejs:carrot_ale_bucket",
+        "item:kubejs:sake_bucket",
+        "item:kubejs:sweetcorn_beer_bucket",
+        "item:kubejs:wheat_kvass_bucket"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "id": "start:draconic_fluids",
+    "name": "Draconic Fluids",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:breath_hormone_complex",
+        "fluid:gtceu:drac_aurouric_endocrinal_medium",
+        "fluid:gtceu:drac_endocritic_medium",
+        "fluid:gtceu:drac_peptide_amino_residue",
+        "fluid:gtceu:draconic_enrichment_serum",
+        "fluid:gtceu:draconic_hormone_residue",
+        "fluid:gtceu:draconic_stabilization_mixture",
+        "fluid:gtceu:dragon_breath",
+        "fluid:gtceu:growth_hormone_complex",
+        "fluid:gtceu:pure_dragon_breath"
+    ]
+}

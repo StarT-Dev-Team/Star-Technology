@@ -1,0 +1,14 @@
+{
+    "id": "start:riftion_singularities",
+    "name": "Singularities",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:gnomus_singularity",
+        "item:kubejs:illustris_singularity",
+        "item:kubejs:sylvestris_singularity",
+        "item:kubejs:tenebrosus_singularity",
+        "item:kubejs:undina_singularity",
+        "item:kubejs:vulcanus_singularity"
+    ]
+}

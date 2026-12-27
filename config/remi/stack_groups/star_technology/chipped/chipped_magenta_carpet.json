@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_magenta_carpet",
+    "name": "Chipped Magenta Carpet",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:magenta_carpet"
+    ],
+    "exclusions": [
+        "item:minecraft:magenta_carpet"
+    ]
+}

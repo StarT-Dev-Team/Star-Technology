@@ -1,0 +1,12 @@
+{
+    "id": "start:me_processors",
+    "name": "ME Processors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:calculation_processor",
+        "item:ae2:engineering_processor",
+        "item:ae2:logic_processor",
+        "item:megacells:accumulation_processor"
+    ]
+}

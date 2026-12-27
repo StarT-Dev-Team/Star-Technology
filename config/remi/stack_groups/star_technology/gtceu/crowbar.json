@@ -1,0 +1,32 @@
+{
+    "id": "start:crowbar",
+    "name": "Crowbars",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_crowbar",
+        "item:gtceu:blue_steel_crowbar",
+        "item:gtceu:bronze_crowbar",
+        "item:gtceu:cobalt_brass_crowbar",
+        "item:gtceu:damascus_steel_crowbar",
+        "item:gtceu:diamond_crowbar",
+        "item:gtceu:duranium_crowbar",
+        "item:gtceu:hsse_crowbar",
+        "item:gtceu:invar_crowbar",
+        "item:gtceu:iron_crowbar",
+        "item:gtceu:naquadah_alloy_crowbar",
+        "item:gtceu:netherite_crowbar",
+        "item:gtceu:neutronium_crowbar",
+        "item:gtceu:red_steel_crowbar",
+        "item:gtceu:rose_gold_crowbar",
+        "item:gtceu:stainless_steel_crowbar",
+        "item:gtceu:steel_crowbar",
+        "item:gtceu:sterling_silver_crowbar",
+        "item:gtceu:titanium_crowbar",
+        "item:gtceu:tungsten_carbide_crowbar",
+        "item:gtceu:tungsten_steel_crowbar",
+        "item:gtceu:ultimet_crowbar",
+        "item:gtceu:vanadium_steel_crowbar",
+        "item:gtceu:wrought_iron_crowbar"
+    ]
+}

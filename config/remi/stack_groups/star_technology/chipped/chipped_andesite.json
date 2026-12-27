@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_andesite",
+    "name": "Chipped Andesite",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:andesite"
+    ],
+    "exclusions": [
+        "item:minecraft:andesite"
+    ]
+}

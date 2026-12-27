@@ -1,0 +1,23 @@
+{
+    "id": "start:battery_buffer_4x",
+    "name": "Battery Buffers 4x",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_battery_buffer_4x",
+        "item:gtceu:hv_battery_buffer_4x",
+        "item:gtceu:iv_battery_buffer_4x",
+        "item:gtceu:luv_battery_buffer_4x",
+        "item:gtceu:lv_battery_buffer_4x",
+        "item:gtceu:max_battery_buffer_4x",
+        "item:gtceu:mv_battery_buffer_4x",
+        "item:gtceu:opv_battery_buffer_4x",
+        "item:gtceu:uev_battery_buffer_4x",
+        "item:gtceu:uhv_battery_buffer_4x",
+        "item:gtceu:uiv_battery_buffer_4x",
+        "item:gtceu:ulv_battery_buffer_4x",
+        "item:gtceu:uv_battery_buffer_4x",
+        "item:gtceu:uxv_battery_buffer_4x",
+        "item:gtceu:zpm_battery_buffer_4x"
+    ]
+}

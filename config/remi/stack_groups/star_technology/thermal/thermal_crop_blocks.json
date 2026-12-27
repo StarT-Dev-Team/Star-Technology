@@ -1,0 +1,31 @@
+{
+    "id": "start:thermal_crop_blocks",
+    "name": "Crop Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:amaranth_block",
+        "item:thermal:apple_block",
+        "item:thermal:barley_block",
+        "item:thermal:beetroot_block",
+        "item:thermal:bell_pepper_block",
+        "item:thermal:carrot_block",
+        "item:thermal:coffee_block",
+        "item:thermal:corn_block",
+        "item:thermal:eggplant_block",
+        "item:thermal:flax_block",
+        "item:thermal:green_bean_block",
+        "item:thermal:hops_block",
+        "item:thermal:onion_block",
+        "item:thermal:peanut_block",
+        "item:thermal:potato_block",
+        "item:thermal:radish_block",
+        "item:thermal:rice_block",
+        "item:thermal:sadiroot_block",
+        "item:thermal:spinach_block",
+        "item:thermal:strawberry_block",
+        "item:thermal:sugar_cane_block",
+        "item:thermal:tea_block",
+        "item:thermal:tomato_block"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:steam_buckets",
+    "name": "Steam Buckets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:systeams:steam_bucket",
+        "item:systeams:steamier_bucket",
+        "item:systeams:steamiest_bucket",
+        "item:systeams:steamiester_bucket"
+    ]
+}
