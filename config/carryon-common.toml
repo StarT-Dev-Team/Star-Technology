@@ -53,6 +53,10 @@
 	pickupPlayers = true
 	#Whether players in Survival Mode can pick up unbreakable blocks. Creative players always can.
 	pickupUnbreakableBlocks = false
+	#Pickup distance scales with player reach (Forge only)
+	scaleDistance = true
+	#Also blacklist blocks and entities of mods that are known to crash the game, duplicate or delete items when picked up. This list is built into Carry On, so it also applies to existing configs.
+	useBuiltinBlacklist = true
 
 [whitelist]
 	#Whitelist. Read about the format here: https://github.com/Tschipp/CarryOn/wiki/Black---and-Whitelist-Config

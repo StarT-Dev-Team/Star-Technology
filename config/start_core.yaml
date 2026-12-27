@@ -3,6 +3,23 @@ client:
   # Default: true
   komaruRenderer: true
 
+  # Allowed values:
+  # - AUTO
+  # - FULL
+  # - FALLBACK
+  # - OFF
+  riftRenderMode: AUTO
+
+  # Allowed values:
+  # - LOW
+  # - MEDIUM
+  # - HIGH
+  riftDetail: HIGH
+
+  riftMaxInstances: 8
+
+  riftViewDistance: 128
+
 solar:
   # Heat gained per 6 second cycle on EV-LuV solar panels while producing power.
   # Default: 0.2
@@ -117,14 +134,15 @@ dimensionLock:
   unrestrictedDimensions:
     - minecraft:overworld
 
-  # Dimensions reached by the Classic Stargate and every Stargate above it.
+  # Dimensions locked by the Classic Stargate and every Stargate above it.
   classicStargate:
     - sgjourney:abydos
 
-  # Dimensions reached by the Ancient Stargate and every Stargate above it.
+  # Dimensions locked by the Ancient Stargate and every Stargate above it.
   ancientStargate:
     - minecraft:the_nether
     - minecraft:the_end
 
-  # Dimensions reached by the Draconic Stargate only.
+  # Dimensions locked by the Draconic Stargate only.
   draconicStargate:
+
