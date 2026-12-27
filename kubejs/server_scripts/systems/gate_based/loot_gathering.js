@@ -35,7 +35,6 @@ ServerEvents.recipes((event) => {
         .chancedOutput('sgjourney:naquadah_pickaxe', 1000, 500)
         .chancedOutput('sgjourney:naquadah_axe', 1000, 500)
         .chancedOutput('sgjourney:naquadah_shovel', 1000, 500)
-        .chancedOutput('sgjourney:naquadah_alloy', 1000, 500)
         .chancedOutput('2x gtceu:naquadah_alloy_ingot', 1000, 500)
         .chancedOutput('3x gtceu:naquadah_alloy_ingot', 1000, 500)
         .duration(600)

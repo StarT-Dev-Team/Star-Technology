@@ -994,15 +994,25 @@
 			}]
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "3585C40F6B4E6F5A"
-				item: {
-					Count: 1
-					id: "sgjourney:milky_way_stargate"
-					tag: { }
+			tasks: [
+				{
+					id: "3585C40F6B4E6F5A"
+					item: "kubejs:ancient_stargate_base_block"
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 9L
+					id: "3C1F008AEE7C266F"
+					item: { Count: 9, id: "kubejs:ancient_stargate_chevron_block" }
+					type: "item"
+				}
+				{
+					count: 14L
+					id: "784E992A92684761"
+					item: { Count: 14, id: "kubejs:ancient_stargate_ring_block" }
+					type: "item"
+				}
+			]
 			title: "{ftbquests.asg.milky_way_stargate.title}"
 			x: 0.0d
 			y: -7.0d

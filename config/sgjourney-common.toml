@@ -9,18 +9,31 @@
 	["Stargate Journey Common Config"."ZPM Config"]
 
 		["Stargate Journey Common Config"."ZPM Config".server]
-			#The energy that can be extracted from a single level of entropy
-			#Range: 1 ~ 9223372036854775807
-			zpm_energy_per_level_of_entropy = 100000000000
 			#Maximum amount of energy that can be transferred from the ZPM Hub in one tick
 			#Range: 1 ~ 9223372036854775807
 			zpm_hub_max_transfer = 100000000000
-			#If true, it will be possible to power Stargates (and by extension Interfaces) with energy from ZPMs
+			#If true, it will be possible to power Stargates (and by extension Interfaces and DHDs) with energy from ZPMs
 			stargates_use_zero_point_energy = true
 			#If true, it will be possible to power Stargate Journey technology with energy from ZPMs
 			tech_uses_zero_point_energy = true
 			#If true, it will be possible to power technology and cables from other mods with energy from ZPMs
 			other_mods_use_zero_point_energy = false
+			#If true, the ZPM Item will expose an Energy Capability that other mods can use to directly drain energy from it
+			zpm_has_energy_capability = false
+			#The maximum amount of entropy the ZPM can reach before being depleted
+			#Range: > 1
+			zpm_max_entropy = 1000
+			#The energy that can be extracted from a single level of entropy
+			#Range: 1 ~ 9223372036854775807
+			zpm_energy_per_entropy_level = 100000000000
+			#Maximum amount of energy that can be transferred from the ZPM Plug in one tick
+			#Range: 1 ~ 9223372036854775807
+			zpm_plug_max_transfer = 1000000000
+			#Maximum amount of energy that can be transferred from the ZPM Port in one tick
+			#Range: 1 ~ 9223372036854775807
+			zpm_port_max_transfer = 100000000000
+			#If true, DHDs will be able to hold ZPMs and extract energy from them in order to power Stargates
+			dhd_holds_zpm = true
 
 	["Stargate Journey Common Config"."Interface Config"]
 
@@ -28,19 +41,19 @@
 			#The amount of energy a Basic Interface can hold
 			#Range: 1 ~ 9223372036854775807
 			basic_interface_capacity = 100000000
-			#The maximum amount of energy a Basic Interface can transfer at once
+			#The maximum amount of energy a Basic Interface can transfer (in and out) at once
 			#Range: 1 ~ 9223372036854775807
 			basic_interface_max_transfer = 5000000
 			#The amount of energy a Crystal Interface can hold
 			#Range: 1 ~ 9223372036854775807
 			crystal_interface_capacity = 2147483647
-			#The maximum amount of energy a Crystal Interface can transfer at once
+			#The maximum amount of energy a Crystal Interface can transfer (in and out) at once
 			#Range: 1 ~ 9223372036854775807
 			crystal_interface_max_transfer = 2147483647
 			#The amount of energy an Advanced Crystal Interface can hold
 			#Range: 1 ~ 9223372036854775807
 			advanced_crystal_interface_capacity = 1000000000
-			#The maximum amount of energy an Advanced Crystal Interface can transfer at once
+			#The maximum amount of energy an Advanced Crystal Interface can transfer (in and out) at once
 			#Range: 1 ~ 9223372036854775807
 			advanced_crystal_interface_max_transfer = 100000000
 			#The default amount of energy the Interface will try to provide until it stops
@@ -68,7 +81,7 @@
 			kawoosh_disintegrates_items = true
 			#Decides if 8-chevron addresses can be used for dialing within the same galaxy
 			allow_interstellar_8_chevron_addresses = false
-			#Decides if two Stargates from the same Solar System should be able to connect
+			#Decides if two Stargates from the same Solar System should be able to connect when a 9-chevron address is used
 			allow_system_wide_connections = true
 			#Enables the use of redstone for manual Stargate dialing
 			enable_redstone_dialing = true
@@ -146,6 +159,12 @@
 			#The amount of energy cost of keeping the wormhole open each tick for intergalactic connections after exceeding the maximum open time
 			#Range: 0 ~ 9223372036854775807
 			intergalactic_connection_bypass_energy_draw = 5000000000
+			#FAST - Incoming Chevrons take 4 Ticks to lock; MEDIUM - Incoming Chevrons take 8 Ticks to lock; SLOW - Incoming Chevrons take 12 Ticks to lock
+			#Allowed Values: SLOW, MEDIUM, FAST
+			andromeda_chevron_lock_speed = "MEDIUM"
+			#The minimum amount of energy the Stargate needs to have stored for its side of the connection to be considered stable (this type of unstable wormhole is purely a visual indicator of low power)
+			#Range: 0 ~ 9223372036854775807
+			min_stable_wormhole_energy = 10000
 
 	["Stargate Journey Common Config"."Naquadah Generator Config"]
 
@@ -177,29 +196,43 @@
 			#The maximum amount of fuel stored in a single Naquadah Fuel Rod
 			#Range: > 1
 			naquadah_rod_max_fuel = 256
+			#The amount of time in ticks for which the Naquadah Reactor will generate energy from one unit of fuel
+			#Range: 1 ~ 9223372036854775807
+			naquadah_reactor_reaction_time = 100
+			#The amount of FE generated per one tick of reaction by the Naquadah Reactor
+			#Range: 1 ~ 9223372036854775807
+			naquadah_reactor_energy_per_tick = 1000
+			#The amount of energy a Naquadah Reactor can hold
+			#Range: 1 ~ 9223372036854775807
+			naquadah_reactor_capacity = 100000
+			#The maximum amount of energy a Naquadah Reactor can transfer at once
+			#Range: 1 ~ 9223372036854775807
+			naquadah_reactor_max_transfer = 100000
 
 	["Stargate Journey Common Config"."Stargate Network Config"]
 
 		["Stargate Journey Common Config"."Stargate Network Config".server]
-			#Stargate Network will use addresses from datapacks
-			use_datapack_addresses = true
 			#Stargate Network will generate random Solar System for each dimension not registered through a datapack
 			generate_random_solar_systems = true
-			#Stargate Network will randomize addresses based on the world seed
+			#If true, Stargate Network will randomize addresses based on the world seed, otherwise they'll be based on the hash of the Dimension ID
 			random_addresses_from_seed = true
-			#Stargates Network will not consider DHDs when choosing preferred Stargate
+			#Stargates Network will not consider DHDs when choosing a preferred Stargate
 			disable_dhd_preference = false
 			#Stargates Network will prioritize Primary Stargates
 			primary_stargate = false
+			#Stargate Network will randomize addresses, rather than using the addresses from datapacks
+			randomize_addresses = false
+			#Stargates Network will not consider the generation of a Stargate when choosing a preferred Stargate
+			disable_stargate_generation_preference = false
 
 	["Stargate Journey Common Config"."Generation Config"]
 
 		["Stargate Journey Common Config"."Generation Config".server]
 			#X chunk center offset of structures that contain a Stargate
-			#Range: -512 ~ 512
+			#Range: -1874999 ~ 1874999
 			stargate_generation_center_x_chunk_offset = 0
 			#Z chunk center offset of structures that contain a Stargate
-			#Range: -512 ~ 512
+			#Range: -1874999 ~ 1874999
 			stargate_generation_center_z_chunk_offset = 0
 			#X chunk bounds within which a Structure containing a Stargate may generate
 			#Range: 0 ~ 64
@@ -217,6 +250,8 @@
 			common_stargate_generation = false
 			#When false, Stargate Network won't include Common Stargates in the search for ungenerated Stargate Structures
 			common_stargate_search = false
+			#If true, Stargate structures with an obstructed variant will generate as obstructed (in order to prevent cheesing progression for Vanilla/other mods)
+			generate_obstructed_stargates = true
 
 	["Stargate Journey Common Config"."Tech Config"]
 
@@ -249,18 +284,90 @@
 			#The amount of energy the Naquadah Power Cell's Energy Buffer can transfer out at once
 			#Range: 1 ~ 9223372036854775807
 			naquadah_power_cell_max_transfer = 200000
-			#The amount of energy an Energy Crystal can hold
+			#The amount of energy a Small Naquadah Battery can hold
 			#Range: 1 ~ 9223372036854775807
 			small_naquadah_battery_capacity = 5000000
-			#The amount of energy an Advanced Energy Crystal can hold
+			#The amount of energy a Small Naquadah Battery can transfer in one tick
 			#Range: 1 ~ 9223372036854775807
 			small_naquadah_battery_max_transfer = 10000
-			#The amount of energy an Energy Crystal can hold
+			#The amount of energy a Large Naquadah Battery can hold
 			#Range: 1 ~ 9223372036854775807
 			large_naquadah_battery_capacity = 1000000000
-			#The amount of energy an Advanced Energy Crystal can hold
+			#The amount of energy a Large Naquadah Battery can transfer in one tick
 			#Range: 1 ~ 9223372036854775807
 			large_naquadah_battery_max_transfer = 100000
+			#The maximum amount of energy the Naquadah Liquidizer can hold
+			#Range: 1 ~ 9223372036854775807
+			naquadah_liquidizer_energy_capacity = 1000000
+			#The maximum amount of energy the Naquadah Liquidizer can receive in one tick
+			#Range: 1 ~ 9223372036854775807
+			naquadah_liquidizer_max_energy_receive = 100000
+			#The amount of energy the Naquadah Liquidizer depletes per tick when active
+			#Range: 0 ~ 9223372036854775807
+			naquadah_liquidizer_energy_per_tick = 1000
+			#The maximum amount of fluid the input tank of the Naquadah Liquidizer can hold
+			#Range: > 1
+			naquadah_liquidizer_fluid_input_capacity = 4000
+			#The maximum amount of fluid the output tank of the Naquadah Liquidizer can hold
+			#Range: > 1
+			naquadah_liquidizer_fluid_output_capacity = 4000
+			#The maximum amount of fluid the Naquadah Liquidizer can receive in one tick
+			#Range: > 1
+			naquadah_liquidizer_max_fluid_receive = 1000
+			#The maximum amount of fluid that can be extracted from the Naquadah Liquidizer in one tick
+			#Range: > 1
+			naquadah_liquidizer_max_fluid_extract = 1000
+			#The maximum amount of energy the Heavy Naquadah Liquidizer can hold
+			#Range: 1 ~ 9223372036854775807
+			heavy_naquadah_liquidizer_energy_capacity = 1000000
+			#The maximum amount of energy the Heavy Naquadah Liquidizer can receive in one tick
+			#Range: 1 ~ 9223372036854775807
+			heavy_naquadah_liquidizer_max_energy_receive = 100000
+			#The amount of energy the Heavy Naquadah Liquidizer depletes per tick when active
+			#Range: 0 ~ 9223372036854775807
+			heavy_naquadah_liquidizer_energy_per_tick = 1000
+			#The maximum amount of fluid the input tank of the Heavy Naquadah Liquidizer can hold
+			#Range: > 1
+			heavy_naquadah_liquidizer_fluid_input_capacity = 4000
+			#The maximum amount of fluid the output tank of the Heavy Naquadah Liquidizer can hold
+			#Range: > 1
+			heavy_naquadah_liquidizer_fluid_output_capacity = 4000
+			#The maximum amount of fluid the Heavy Naquadah Liquidizer can receive in one tick
+			#Range: > 1
+			heavy_naquadah_liquidizer_max_fluid_receive = 1000
+			#The maximum amount of fluid that can be extracted from the Heavy Naquadah Liquidizer in one tick
+			#Range: > 1
+			heavy_naquadah_liquidizer_max_fluid_extract = 1000
+			#The maximum amount of energy the Crystallizer can hold
+			#Range: 1 ~ 9223372036854775807
+			crystallizer_energy_capacity = 1000000
+			#The maximum amount of energy the Crystallizer can receive in one tick
+			#Range: 1 ~ 9223372036854775807
+			crystallizer_max_energy_receive = 100000
+			#The amount of energy the Crystallizer depletes per tick when active
+			#Range: 0 ~ 9223372036854775807
+			crystallizer_energy_per_tick = 1000
+			#The maximum amount of fluid the input tank of the Crystallizer can hold
+			#Range: > 1
+			crystallizer_fluid_input_capacity = 4000
+			#The maximum amount of fluid the Crystallizer can receive in one tick
+			#Range: > 1
+			crystallizer_max_fluid_receive = 1000
+			#The maximum amount of energy the Advanced Crystallizer can hold
+			#Range: 1 ~ 9223372036854775807
+			advanced_crystallizer_energy_capacity = 1000000
+			#The maximum amount of energy the Advanced Crystallizer can receive in one tick
+			#Range: 1 ~ 9223372036854775807
+			advanced_crystallizer_max_energy_receive = 100000
+			#The amount of energy the Advanced Crystallizer depletes per tick when active
+			#Range: 0 ~ 9223372036854775807
+			advanced_crystallizer_energy_per_tick = 1000
+			#The maximum amount of fluid the input tank of the Advanced Crystallizer can hold
+			#Range: > 1
+			advanced_crystallizer_fluid_input_capacity = 4000
+			#The maximum amount of fluid the Advanced Crystallizer can receive in one tick
+			#Range: > 1
+			advanced_crystallizer_max_fluid_receive = 1000
 
 	["Stargate Journey Common Config"."Genetic Config"]
 
@@ -280,6 +387,14 @@
 			#Percentage of Humans who will inherit the Ancient Gene
 			#Range: 0 ~ 100
 			human_ata_gene_inheritance_chance = 0
+			#A list of Player names who will receive the Ancient Gene when they join the world for the first time (By default contains mod creator + Dpeople who helped with the mod)
+			ancient_players = ["Dev", "Woldericz_junior", "cookta2012", "mistersecret312", "_MaGistR____", "Redangel121"]
+			#A list of Player names who will inherit the Ancient Gene when they join the world for the first time
+			inherited_ancient_gene_players = []
+			#A list of Player names who will be implanted with the artificial Ancient Gene when they join the world for the first time
+			artificial_ancient_gene_players = []
+			#A list of Player names who will not be able to inherit Ancient Gene when they join the world for the first time
+			no_ancient_gene_players = []
 
 	["Stargate Journey Common Config"."Iris Config"]
 
@@ -304,9 +419,6 @@
 			#Durability of the Netherite Iris
 			#Range: > 1
 			netherite_iris_durability = 16384
-			#Durability of the Naquadah Alloy Iris
-			#Range: > 1
-			naquadah_alloy_iris_durability = 8192
 			#Durability of the Trinium Iris
 			#Range: > 1
 			trinium_iris_durability = 16384
@@ -316,6 +428,15 @@
 			#Durability of the Steel Iris
 			#Range: > 1
 			steel_iris_durability = 4096
+			#Durability of the Naquadah Iris
+			#Range: > 1
+			naquadah_iris_durability = 4096
+			#Durability of the Naquadah-Copper Alloy Iris
+			#Range: > 1
+			naquadah_copper_alloy_iris_durability = 8192
+			#Durability of the Naquadah-Iron Alloy Iris
+			#Range: > 1
+			naquadah_iron_alloy_iris_durability = 8192
 
 	["Stargate Journey Common Config"."Transmission Config"]
 
@@ -349,52 +470,88 @@
 			protected_inventory_access = true
 			#If true, protected blocks won't be destroyed during any explosion
 			protected_blocks_ignore_explosions = false
+			#Decides the player permission level required for a player to run the Force Stellar Update command
+			#Range: 0 ~ 4
+			stellar_update_permissions = 2
+			#Decides the player permission level required to modify or break protected Transporters
+			#Range: 0 ~ 4
+			protected_transporter_permissions = 0
+			#Decides the player permission level required to modify or break protected Transporter Controllers
+			#Range: 0 ~ 4
+			protected_transporter_controller_permissions = 0
+			#Decides the player permission level required to modify or break protected ZPM Holders
+			#Range: 0 ~ 4
+			protected_zpm_holder_permissions = 0
+			#Decides the player permission level required to modify or break protected ZPM Plugs
+			#Range: 0 ~ 4
+			protected_zpm_plug_permissions = 0
+			#Decides the player permission level required to modify or break protected ZPM Ports
+			#Range: 0 ~ 4
+			protected_zpm_port_permissions = 0
 
 	["Stargate Journey Common Config"."DHD Config"]
 
 		["Stargate Journey Common Config"."DHD Config".server]
-			#Capacity of the energy buffer inside the DHD
+			#Capacity of the energy buffer inside the Milky Way DHD
 			#Range: 0 ~ 9223372036854775807
 			milky_way_dhd_energy_buffer_capacity = 12800000000
-			#Maximum amount of energy that can be transferred to the DHD in one tick
+			#Maximum amount of energy that can be transferred to the Milky Way DHD in one tick
 			#Range: 0 ~ 9223372036854775807
 			milky_way_dhd_max_energy_receive = 128000000
-			#Maximum amount of energy that can be transferred from the DHD in one tick
+			#Maximum amount of energy that can be transferred from the Milky Way DHD in one tick
 			#Range: 0 ~ 9223372036854775807
 			milky_way_dhd_max_energy_extract = 128000000
-			#Energy depleted by pressing a button on the DHD
+			#Energy depleted by pressing a button on the Milky Way DHD
 			#Range: 0 ~ 9223372036854775807
 			milky_way_dhd_button_press_energy_cost = 0
-			#Capacity of the energy buffer inside the DHD
+			#Capacity of the energy buffer inside the Pegasus DHD
 			#Range: 0 ~ 9223372036854775807
 			pegasus_dhd_energy_buffer_capacity = 51200000000
-			#Maximum amount of energy that can be transferred to the DHD in one tick
+			#Maximum amount of energy that can be transferred to the Pegasus DHD in one tick
 			#Range: 0 ~ 9223372036854775807
 			pegasus_dhd_max_energy_receive = 512000000
-			#Maximum amount of energy that can be transferred from the DHD in one tick
+			#Maximum amount of energy that can be transferred from the Pegasus DHD in one tick
 			#Range: 0 ~ 9223372036854775807
 			pegasus_dhd_max_energy_extract = 512000000
-			#Energy depleted by pressing a button on the DHD
+			#Energy depleted by pressing a button on the Pegasus DHD
 			#Range: 0 ~ 9223372036854775807
 			pegasus_dhd_button_press_energy_cost = 0
-			#Capacity of the energy buffer inside the DHD
+			#Capacity of the energy buffer inside the Classic DHD
 			#Range: 0 ~ 9223372036854775807
 			classic_dhd_energy_buffer_capacity = 3200000000
-			#Maximum amount of energy that can be transferred to the DHD in one tick
+			#Maximum amount of energy that can be transferred to the DClassic HD in one tick
 			#Range: 0 ~ 9223372036854775807
 			classic_dhd_max_energy_receive = 32000000
-			#Maximum amount of energy that can be transferred from the DHD in one tick
+			#Maximum amount of energy that can be transferred from the Classic DHD in one tick
 			#Range: 0 ~ 9223372036854775807
 			classic_dhd_max_energy_extract = 32000000
-			#Energy depleted by pressing a button on the DHD
+			#Energy depleted by pressing a button on the Classic DHD
 			#Range: 0 ~ 9223372036854775807
 			classic_dhd_button_press_energy_cost = 0
-			#The amount by which the Energy Crystal increases a DHD's Energy Target
-			#Range: 1 ~ 9223372036854775807
-			energy_crystal_dhd_energy_target = 50000
-			#The amount by which the AdvancedEnergy Crystal increases a DHD's Energy Target
-			#Range: 1 ~ 9223372036854775807
-			advanced_energy_crystal_dhd_energy_target = 100000
+			#Capacity of the energy buffer inside the Universe DHD
+			#Range: 0 ~ 9223372036854775807
+			universe_dhd_energy_buffer_capacity = 300000
+			#Maximum amount of energy that can be transferred to the Universe DHD in one tick
+			#Range: 0 ~ 9223372036854775807
+			universe_dhd_max_energy_receive = 100000
+			#Maximum amount of energy that can be transferred from the Universe DHD in one tick
+			#Range: 0 ~ 9223372036854775807
+			universe_dhd_max_energy_extract = 10000000
+			#Energy depleted by pressing a button on the Universe DHD
+			#Range: 0 ~ 9223372036854775807
+			universe_dhd_button_press_energy_cost = 5000
+			#Capacity of the energy buffer inside the Andromeda DHD
+			#Range: 0 ~ 9223372036854775807
+			andromeda_dhd_energy_buffer_capacity = 300000
+			#Maximum amount of energy that can be transferred to the Andromeda DHD in one tick
+			#Range: 0 ~ 9223372036854775807
+			andromeda_dhd_max_energy_receive = 100000
+			#Maximum amount of energy that can be transferred from the Andromeda DHD in one tick
+			#Range: 0 ~ 9223372036854775807
+			andromeda_dhd_max_energy_extract = 10000000
+			#Energy depleted by pressing a button on the Andromeda DHD
+			#Range: 0 ~ 9223372036854775807
+			andromeda_dhd_button_press_energy_cost = 5000
 
 	["Stargate Journey Common Config"."Crystal Config"]
 
@@ -405,10 +562,10 @@
 			#The amount of energy an Advanced Energy Crystal can hold
 			#Range: 1 ~ 9223372036854775807
 			advanced_energy_crystal_capacity = 2000000
-			#The amount of energy that can be transfered into and out of an Energy Crystal per tick
+			#The amount of energy that can be transferred into and out of an Energy Crystal per tick
 			#Range: 1 ~ 9223372036854775807
 			energy_crystal_max_transfer = 100000
-			#The amount of energy that can be transfered into and out of an Advanced Energy Crystal per tick
+			#The amount of energy that can be transferred into and out of an Advanced Energy Crystal per tick
 			#Range: 1 ~ 9223372036854775807
 			advanced_energy_crystal_max_transfer = 1000000
 			#The amount of energy a Transfer Crystal can transfer per tick
@@ -417,6 +574,18 @@
 			#The amount of energy an Advanced Transfer Crystal can transfer per tick
 			#Range: 1 ~ 9223372036854775807
 			advanced_transfer_crystal_max_transfer = 5000
+			#The amount by which the Energy Crystal increases the Energy Target
+			#Range: 1 ~ 9223372036854775807
+			energy_crystal_energy_target_increase = 50000
+			#The amount by which the AdvancedEnergy Crystal increases the Energy Target
+			#Range: 1 ~ 9223372036854775807
+			advanced_energy_crystal_energy_target_increase = 100000
+			#The memory capacity of the Memory Crystal
+			#Range: 1 ~ 100
+			memory_crystal_capacity = 10
+			#The memory capacity of the Advanced Memory Crystal
+			#Range: 1 ~ 100
+			advanced_memory_crystal_capacity = 50
 
 	["Stargate Journey Common Config"."Cable Config"]
 
@@ -447,4 +616,41 @@
 			medium_naquadah_cable_transfers_zero_point_energy = true
 			#If true, Large Naquadah Cables will be able to transfer energy from ZPMs
 			large_naquadah_cable_transfers_zero_point_energy = true
+
+	["Stargate Journey Common Config"."Transporter Config"]
+
+		["Stargate Journey Common Config"."Transporter Config".server]
+			#Energy capacity of the Ring Panel
+			#Range: 0 ~ 9223372036854775807
+			goauld_ring_panel_energy_capacity = 200000
+			#Maximum amount of energy that can be transferred to the Ring Panel in one tick
+			#Range: 0 ~ 9223372036854775807
+			goauld_ring_panel_max_energy_receive = 100000
+			#Maximum amount of energy that can be extracted from the Ring Panel in one tick
+			#Range: 0 ~ 9223372036854775807
+			goauld_ring_panel_max_energy_extract = 50000
+			#Energy depleted by pressing a button on the Ring Panel
+			#Range: 0 ~ 9223372036854775807
+			goauld_ring_panel_button_press_energy_cost = 5000
+			#Energy capacity of the Ancient Transport Rings
+			#Range: 0 ~ 9223372036854775807
+			ancient_transport_rings_energy_capacity = 1000000
+			#Maximum amount of energy that can be transferred to the Ancient Transport Rings in one tick
+			#Range: 0 ~ 9223372036854775807
+			ancient_transport_rings_max_energy_receive = 1000000
+			#Energy capacity of the Goa'uld Transport Rings
+			#Range: 0 ~ 9223372036854775807
+			goauld_transport_rings_energy_capacity = 1000000
+			#Maximum amount of energy that can be transferred to the Goa'uld Transport Rings in one tick
+			#Range: 0 ~ 9223372036854775807
+			goauld_transport_rings_max_energy_receive = 1000000
+			#The amount of energy that is used for establishing a transport between two Transporters
+			#Range: 0 ~ 9223372036854775807
+			transporter_transport_energy_cost = 5000
+			#The amount of energy added to total energy cost of transporting per block travelled
+			#Range: 0 ~ 9223372036854775807
+			transporter_transport_distance_energy_cost = 400
+			#The amount of energy added to total energy cost of transporting to another Dimension in the same Address Region
+			#Range: 0 ~ 9223372036854775807
+			transporter_dimension_transport_energy_cost = 50000
 

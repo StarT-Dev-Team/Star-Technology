@@ -76,6 +76,7 @@ sgjourney:stargate/milky_way/pedestal/stargate_pedestal_jungle
 sgjourney:stargate/milky_way/pedestal/stargate_pedestal_mushroom
 sgjourney:stargate/milky_way/pedestal/stargate_pedestal_rima
 sgjourney:stargate/milky_way/pedestal/stargate_pedestal_snow
+sgjourney:stargate/milky_way/pedestal/stargate_pedestal_tollan
 sgjourney:stargate/milky_way/pedestal/stargate_pedestal_unitas
 sgjourney:stargate/milky_way/temple/abydos_pyramid
 sgjourney:stargate/milky_way/temple/great_pyramid
