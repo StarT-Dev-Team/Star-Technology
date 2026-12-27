@@ -451,6 +451,13 @@ client:
   # Default: true
   toolCraftingSounds: true
 
+  # Show durations as hours, minutes and seconds, like "1m 30s", and large energy numbers with k, M, G, like "1.5M".
+  # If off, durations show as seconds only, like "90s", and numbers only get thousands separators.
+  # Used for machine progress, Large Boiler heat-up time, Power Substation fill/drain time, the energy bar and chargers.
+  # Some of these texts are built on the server, so set this there too.
+  # Default: true
+  compactFormatting: true
+
   # The default color to overlay onto machines.
   # #FFFFFF is no coloring (default).
   # #D2DCFF is the classic blue from GT5.
@@ -637,6 +644,30 @@ compat:
     # The energy consumption of ME Hatch/Bus.
     # Default: 4.0AE/t
     meHatchEnergyUsage: 1.0
+
+    # If circuit pasting from pattern providers is enabled for pasting directly on the singleblock machines
+    # Default: true
+    pastingOnSingleblock: true
+
+    # If circuit pasting from pattern providers is enabled for pasting via a subnet on the singleblock machines
+    # Default: true
+    subnetPastingOnSingleblock: true
+
+    # If circuit pasting from pattern providers is enabled for pasting directly on the multiblock hatches
+    # Default: true
+    pastingOnHatch: true
+
+    # If circuit pasting from pattern providers is enabled for pasting via a subnet on the multiblock hatches
+    # Default: true
+    subnetPastingOnHatch: true
+
+    # If circuit pasting from pattern providers is enabled for pasting via the controller on the multiblock hatches
+    # Default: false
+    pastingOnController: false
+
+    # The maximum depth of subnets that can be pasted, 0 means no recursive pasting and -1 means unlimited recursion depth.
+    # Default: 3
+    recursiveSubnetDepthPastingAllowed: 3
 
   # Config options regarding GTCEu compatibility with minimap mods
   minimap:

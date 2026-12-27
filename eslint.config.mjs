@@ -118,6 +118,7 @@ export default [
                 $StarTDraconicInfusionMachine: 'readonly',
                 $VacuumChemicalReactorMachine: 'readonly',
                 $StarTPartAbility: 'readonly',
+                $DimensionalDestabiliserMachine: 'readonly',
                 $KomaruFrameMachine: 'readonly',
                 $StarTVacuumPumpPredicates: 'readonly',
                 $StarTThreadingCapableMachine: 'readonly',
@@ -168,7 +169,7 @@ export default [
                 T: 'writable',
                 PACK_VERSION: 'writable',
                 VERSION_SLUG: 'writable',
-                UPDATE_HISTORY: 'writable'
+                UPDATE_HISTORY: 'writable',
             },
         },
         rules: {
