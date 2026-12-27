@@ -94,8 +94,6 @@ ServerEvents.recipes((event) => {
                 G: '#forge:glass',
             })
             .id('start:shaped/fluid_cell_frame');
-
-        event.smelting('minecraft:slime_ball', 'thermal:slime_mushroom_spores').id('start:smelting/slitake');
     });
 
     event.remove({ id: 'minecraft:brick' });

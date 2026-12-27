@@ -112,37 +112,37 @@ ServerEvents.recipes((event) => {
                 quaternary: 'alunite',
             }, // check
             // mystical agriculture
-            {
-                material: 'salt',
-                secondary: 'rock_salt',
-                tertiary: 'rock_salt',
-                quaternary: 'borax',
-            },
-            {
-                material: 'amethyst',
-                secondary: 'amethyst',
-                tertiary: 'amethyst',
-                quaternary: 'amethyst',
-            },
-            {
-                material: 'sulfur',
-                secondary: 'sulfur',
-                tertiary: 'sulfur',
-                quaternary: 'sulfur',
-            },
+            // {
+            //     material: 'salt',
+            //     secondary: 'rock_salt',
+            //     tertiary: 'rock_salt',
+            //     quaternary: 'borax',
+            // },
+            // {
+            //     material: 'amethyst',
+            //     secondary: 'amethyst',
+            //     tertiary: 'amethyst',
+            //     quaternary: 'amethyst',
+            // },
+            // {
+            //     material: 'sulfur',
+            //     secondary: 'sulfur',
+            //     tertiary: 'sulfur',
+            //     quaternary: 'sulfur',
+            // },
             // { material: 'redstone', secondary: 'cinnabar', tertiary: 'rare_earth', quaternary: 'ruby' }, // not gonna rewrite entire thing just for an MA ore (is minecraft:redstone not gtceu:redstone_dust)
-            {
-                material: 'lapis',
-                secondary: 'lazurite',
-                tertiary: 'sodalite',
-                quaternary: 'pyrite',
-            },
-            {
-                material: 'nether_quartz',
-                secondary: 'quartzite',
-                tertiary: 'quartzite',
-                quaternary: 'quartzite',
-            },
+            // {
+            //     material: 'lapis',
+            //     secondary: 'lazurite',
+            //     tertiary: 'sodalite',
+            //     quaternary: 'pyrite',
+            // },
+            // {
+            //     material: 'nether_quartz',
+            //     secondary: 'quartzite',
+            //     tertiary: 'quartzite',
+            //     quaternary: 'quartzite',
+            // },
         ],
 
         mv: [
@@ -201,24 +201,24 @@ ServerEvents.recipes((event) => {
                 quaternary: 'cobaltite',
             },
             // mystical agriculture
-            {
-                material: 'red_garnet',
-                secondary: 'spessartine',
-                tertiary: 'pyrope',
-                quaternary: 'almandine',
-            },
-            {
-                material: 'yellow_garnet',
-                secondary: 'andradite',
-                tertiary: 'grossular',
-                quaternary: 'uvarovite',
-            },
-            {
-                material: 'garnet_sand',
-                secondary: 'red_garnet',
-                tertiary: 'yellow_garnet',
-                quaternary: 'yellow_garnet',
-            },
+            // {
+            //     material: 'red_garnet',
+            //     secondary: 'spessartine',
+            //     tertiary: 'pyrope',
+            //     quaternary: 'almandine',
+            // },
+            // {
+            //     material: 'yellow_garnet',
+            //     secondary: 'andradite',
+            //     tertiary: 'grossular',
+            //     quaternary: 'uvarovite',
+            // },
+            // {
+            //     material: 'garnet_sand',
+            //     secondary: 'red_garnet',
+            //     tertiary: 'yellow_garnet',
+            //     quaternary: 'yellow_garnet',
+            // },
         ],
 
         hv: [

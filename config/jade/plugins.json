@@ -93,18 +93,11 @@
     "data_bank": true
   },
   "start_core": {
-    "fusion_reactor_info": true,
-    "hellforge_heat_info": true,
+    "machine_display": true,
     "threading_stat_blocks": true,
-    "vacuum_chemical_reaction_chamber_info": true,
-    "dream_link_network_info": true,
-    "bulking_info": true,
     "solar_cells": true,
-    "solar_machine_info": true,
     "modular_interface_hatch_part_machine": true,
-    "variadic_redstone_info": true,
-    "threading_recipes": true,
-    "abyssal_harvester_info": true
+    "threading_recipes": true
   },
   "jade": {
     "coordinates.rel": false,
