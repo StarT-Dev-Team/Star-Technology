@@ -97,3 +97,18 @@ solar:
   # Default: 0.75
   uhvSolarCellTemperatureScale: 0.75
 
+ae2:
+  # Whether or not to reduce the required permission level for the /ae2 channelmode command from 4 to 2.
+  # Default: true
+  reduceChannelModePermissionLevel: true
+
+dimensionalFinder:
+  # Difficulty preset for the Dimensional Finder coordinate tree generation.
+  # Options: EASY, NORMAL, HARD
+  # Default: NORMAL
+  # Allowed values:
+  # - EASY
+  # - NORMAL
+  # - HARD
+  difficulty: NORMAL
+

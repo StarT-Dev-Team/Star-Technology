@@ -1,3 +1,21 @@
+global.recipeTypeUI({
+    name: 'heat_chamber',
+    size: [144, 80],
+    progress: {
+        pos: [60, 30],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 4, columns: 2 },
+        { type: 'fluid', index: 0, pos: [4, 40], count: 4, columns: 2 },
+    ],
+    outputs: [
+        { type: 'item', index: 0, pos: [100, 4], count: 4, columns: 2 },
+        { type: 'fluid', index: 0, pos: [100, 40], count: 4, columns: 2 },
+    ],
+});
+
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('heat_chamber', 'multiblock')

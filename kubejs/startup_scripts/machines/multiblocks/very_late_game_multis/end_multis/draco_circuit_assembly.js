@@ -4,7 +4,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .category('extremely_advanced')
         .setEUIO('in')
         .setMaxIOSize(16, 1, 3, 0)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.ASSEMBLER)
         .setMaxTooltips(4)
         .setHasResearchSlot(true);
@@ -14,10 +14,42 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .category('extremely_advanced')
         .setEUIO('in')
         .setMaxIOSize(4, 1, 1, 0)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.ASSEMBLER)
         .setMaxTooltips(4)
         .setHasResearchSlot(true);
+});
+
+global.recipeTypeUI({
+    name: 'draco_circuit_assembler',
+    size: [154, 82],
+    progress: {
+        pos: [106, 34],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 16, columns: 4 },
+        { type: 'item', index: 16, pos: [79, 4] },
+        { type: 'fluid', index: 0, pos: [79, 25], count: 3, columns: 1 },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [134, 35] }],
+});
+
+global.recipeTypeUI({
+    name: 'draco_bulk_circuiter',
+    size: [124, 46],
+    progress: {
+        pos: [72, 12],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 4, columns: 2 },
+        { type: 'item', index: 4, pos: [43, 4] },
+        { type: 'fluid', index: 0, pos: [43, 25] },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [102, 13] }],
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {

@@ -47,10 +47,8 @@ ServerEvents.recipes((event) => {
         .EUt(48000);
 
     // === Magnetic Adjsutments ===
-    event.remove({ output: /gtceu:.*magnetic_dysprosium.*/ });
-    event.remove({ input: /gtceu:.*magnetic_dysprosium.*/ });
-    event.remove({ output: /gtceu:.*magnetic_zapolgium.*/ });
-    event.remove({ input: /gtceu:.*magnetic_zapolgium.*/ });
+    event.remove({ id: /gtceu:.*magnetic_dysprosium.*/ });
+    event.remove({ id: /gtceu:.*magnetic_zapolgium.*/ });
 
     [
         { type: 'dysprosium', duration: 200, energy: GTValues.VA[LuV] },

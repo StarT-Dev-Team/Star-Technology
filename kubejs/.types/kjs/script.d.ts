@@ -43,3 +43,14 @@ declare namespace internal.dev.latvian.mods.kubejs.script {
         set name(name: string);
     }
 }
+
+declare namespace internal.dev.latvian.mods.kubejs.script.data {
+    import EventJS = event.EventJS;
+    import ResourceLocation = net.minecraft.resources.ResourceLocation;
+    import JsonElement = com.google.gson.JsonElement;
+
+    interface DataPackEventJS extends $object<'dev.latvian.mods.kubejs.script.data.DataPackEventJS', EventJS> {
+        add(id: $wrapped<ResourceLocation>, content: string): void;
+        addJson(id: $wrapped<ResourceLocation>, json: $wrapped<JsonElement>): void;
+    }
+}

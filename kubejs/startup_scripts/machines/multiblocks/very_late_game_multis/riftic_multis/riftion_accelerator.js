@@ -4,8 +4,23 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .category('komaru')
         .setEUIO('in')
         .setMaxIOSize(1, 12, 1, 0)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.REPLICATOR);
+});
+
+global.recipeTypeUI({
+    name: 'riftion_accelerator',
+    size: [124, 114],
+    progress: {
+        pos: [50, 48],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [22, 49] },
+        { type: 'fluid', index: 0, pos: [4, 49] },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [84, 4], count: 12, columns: 2 }],
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {

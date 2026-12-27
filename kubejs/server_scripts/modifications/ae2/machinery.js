@@ -180,6 +180,20 @@ ServerEvents.recipes((event) => {
     });
 
     isModLoaded('expatternprovider', () => {
+        event.remove({ id: 'ae2:network/blocks/super_me_replenisher' });
+        event.recipes.gtceu
+            .assembler(id('super_me_replenisher'))
+            .itemInputs(
+                'expatternprovider:oversize_interface',
+                '3x megacells:cell_dock',
+                '16x ae2:capacity_card',
+                '4x gtceu:netherite_gold_skystone_alloy_plate'
+            )
+            .inputFluids('gtceu:fluix_steel 576')
+            .itemOutputs('ae2:super_me_replenisher')
+            .duration(430)
+            .EUtVA(IV);
+
         assemblerFluid(
             'oversize_interface',
             'expatternprovider:oversize_interface',
@@ -882,17 +896,4 @@ ServerEvents.recipes((event) => {
             '#ae2:quartz_wrench',
         ])
         .id(id('filter_terminal'));
-    event.remove({ id: 'ae2:network/blocks/super_me_replenisher' });
-    event.recipes.gtceu
-        .assembler(id('super_me_replenisher'))
-        .itemInputs(
-            'expatternprovider:oversize_interface',
-            '3x megacells:cell_dock',
-            '16x ae2:capacity_card',
-            '4x gtceu:netherite_gold_skystone_alloy_plate'
-        )
-        .inputFluids('gtceu:fluix_steel 576')
-        .itemOutputs('ae2:super_me_replenisher')
-        .duration(430)
-        .EUtVA(IV);
 });
