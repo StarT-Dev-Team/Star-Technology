@@ -1,7 +1,7 @@
 {
-  "variants": {
-    "": {
-      "model": "thermal_extra:block/fluid"
+    "variants": {
+        "": {
+            "model": "thermal_extra:block/fluid"
+        }
     }
-  }
 }

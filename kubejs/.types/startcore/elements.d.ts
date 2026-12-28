@@ -1,6 +1,6 @@
 declare namespace internal.com.startechnology.start_core.elements {
     import Element = com.gregtechceu.gtceu.api.data.chemical.Element;
-    
+
     const StarTElements: {
         // Abydos elements
         Zapolgium: Element;
@@ -51,7 +51,7 @@ declare namespace internal.com.startechnology.start_core.elements {
         Curium244: Element;
         Californium252: Element;
         Einsteinium253: Element;
-    }
+    };
 }
 
 declare namespace internal.kjs {
