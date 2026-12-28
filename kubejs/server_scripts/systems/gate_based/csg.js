@@ -233,7 +233,7 @@ ServerEvents.recipes((event) => {
                 .itemInputs(
                     'gtceu:naquadah_alloy_foil_ream',
                     'gtceu:weapon_grade_naquadah_foil_ream',
-                    'gtceu:pure_netherite_foil_ream'
+                    'gtceu:naquadah_alloy_foil_ream'
                 )
                 .inputFluids('gtceu:lubricant 25000')
                 .next()
@@ -245,7 +245,7 @@ ServerEvents.recipes((event) => {
                 .inputFluids('gtceu:lubricant 25000')
                 .next()
                 .itemInputs(
-                    'gtceu:naquadah_alloy_foil_ream',
+                    'gtceu:pure_netherite_foil_ream',
                     'gtceu:weapon_grade_naquadah_foil_ream',
                     'gtceu:pure_netherite_foil_ream'
                 )
@@ -383,19 +383,5 @@ ServerEvents.recipes((event) => {
             .itemOutputs('sgjourney:classic_stargate_base_block')
             .duration(1200)
             .EUtVHA(UV);
-
-        isModLoaded(['sgjourney', 'kubejs_create'], () => {
-            event.recipes.create
-                .mechanical_crafting(
-                    'sgjourney:classic_stargate {BlockEntityTag:{LocalPointOfOrigin:1b}}',
-                    [' CRCRC ', 'RR   RR', 'C     C', 'R     R', 'R     R', 'CR   RC', ' RCBCR '],
-                    {
-                        R: 'sgjourney:classic_stargate_ring_block',
-                        C: 'sgjourney:classic_stargate_chevron_block',
-                        B: 'sgjourney:classic_stargate_base_block',
-                    }
-                )
-                .id('start:shaped/csg');
-        });
     });
 });
