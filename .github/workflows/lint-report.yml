@@ -1,0 +1,196 @@
+name: Publish Lint Report
+
+on:
+  workflow_run:
+    workflows: ["KubeJS Scripts Lint & Format Review"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: ID of the lint run to publish (the number after /runs/ in its URL)
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  pull-requests: write
+
+jobs:
+  publish:
+    name: Publish Lint Report
+    runs-on: ubuntu-latest
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      contains(fromJSON('["pull_request", "workflow_dispatch"]'), github.event.workflow_run.event))
+
+    steps:
+      - name: Download linter output
+        uses: actions/download-artifact@v4
+        with:
+          name: lint-report
+          path: ${{ runner.temp }}/lint-report
+          run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Publish report and comment the link
+        uses: actions/github-script@v7
+        env:
+          RUN_ID: ${{ github.event.workflow_run.id || inputs.run_id }}
+          REPORT_TOOLS: eslint prettier typescript
+          FIX_COMMAND: npm run format:fix && npm run lint:fix
+          REPORT_DIR: ${{ runner.temp }}/lint-report
+          REPORTS_URL: https://reports.trulyno.dev
+          REPORTS_TOKEN: ${{ secrets.LINT_REPORTS_TOKEN }}
+        with:
+          script: |
+            const fs = require('fs');
+            const path = require('path');
+            const { gzipSync } = require('zlib');
+
+            const { REPORT_DIR, REPORTS_URL, REPORTS_TOKEN, RUN_ID } = process.env;
+            const { owner, repo } = context.repo;
+            const { data: run } = await github.rest.actions.getWorkflowRun({ owner, repo, run_id: Number(RUN_ID) });
+            const MARKER = '<!-- lint-report -->';
+
+            const read = (name) => {
+                try {
+                    return fs.readFileSync(path.join(REPORT_DIR, name), 'utf8');
+                } catch {
+                    return '';
+                }
+            };
+
+            const lines = (name) => read(name).split('\n').filter(Boolean);
+            const exitCode = (name) => (/^\d+\s*$/.test(read(`${name}.exit`)) ? Number(read(`${name}.exit`)) : 1);
+
+            const meta = JSON.parse(read('meta.json'));
+            const manual = run.event === 'workflow_dispatch';
+            const pullNumber = manual
+                ? Number(/^Manual check of PR #(\d+)$/.exec(run.display_title)?.[1])
+                : meta.pullRequest;
+
+            if (!Number.isSafeInteger(pullNumber)) throw new Error('Could not tell which pull request was checked');
+
+            const { data: pr } = await github.rest.pulls.get({ owner, repo, pull_number: pullNumber });
+            const isCurrent = manual
+                ? meta.headCommit === pr.head.sha
+                : run.head_sha === pr.head.sha && run.head_repository?.full_name === pr.head.repo?.full_name;
+            if (!isCurrent) {
+                core.notice(`Run is not for the current head of #${pullNumber}, skipping.`);
+                return;
+            }
+
+            const diffs = (name) => ({ files: lines(`${name}.jsonl`).map((line) => JSON.parse(line)) });
+            const output = (name) => ({ output: read(`${name}.log`) });
+            const parsers = {
+                eslint: () => {
+                    try {
+                        return { results: JSON.parse(read('eslint.json')) };
+                    } catch {
+                        return {};
+                    }
+                },
+                prettier: diffs,
+                spotless: diffs,
+                typescript: output,
+                java: output,
+                gametest: (name) => ({ ...output(name), testMethods: read('gametest-methods.txt') }),
+            };
+            
+            const payload = () => ({
+                meta: {
+                    repository: `${owner}/${repo}`,
+                    pullRequest: pullNumber,
+                    commit: pr.head.sha,
+                    sourceCommit: meta.sourceCommit,
+                    runUrl: run.html_url,
+                    root: meta.root,
+                    changedFiles: lines('changed-files.txt'),
+                },
+                ...Object.fromEntries(
+                    process.env.REPORT_TOOLS.split(' ')
+                        .filter((name) => fs.existsSync(path.join(REPORT_DIR, `${name}.exit`)))
+                        .map((name) => [
+                            name,
+                            { exitCode: exitCode(name), log: read(`${name}.log`), ...parsers[name](name) },
+                        ])
+                ),
+            });
+
+            async function publish() {
+                if (!REPORTS_TOKEN) throw new Error('The LINT_REPORTS_TOKEN secret is not set');
+                const body = gzipSync(JSON.stringify(payload()));
+                for (let attempt = 1; ; attempt++) {
+                    let failure;
+                    try {
+                        const response = await fetch(`${REPORTS_URL}/api/v1/reports`, {
+                            method: 'POST',
+                            headers: {
+                                Authorization: `Bearer ${REPORTS_TOKEN}`,
+                                'Content-Type': 'application/json',
+                                'Content-Encoding': 'gzip',
+                                'User-Agent': 'lint-report-publisher',
+                            },
+                            body,
+                            redirect: 'error',
+                            signal: AbortSignal.timeout(30_000),
+                        });
+                        if (response.status === 201) return await response.json();
+                        const detail = (await response.text()).slice(0, 300);
+                        failure = new Error(`${REPORTS_URL} answered ${response.status}: ${detail}`);
+                        if (response.status < 500 && response.status !== 429) attempt = Infinity;
+                    } catch (error) {
+                        failure = error;
+                    }
+                    if (attempt >= 3) throw failure;
+                    await new Promise((resolve) => setTimeout(resolve, attempt * 5000));
+                }
+            }
+
+            async function comment(text) {
+                const body = `${MARKER}\n${text}`;
+                const comments = await github.paginate(github.rest.issues.listComments, {
+                    owner, repo, issue_number: pullNumber, per_page: 100,
+                });
+                const previous = comments.find(
+                    (c) => c.user?.login === 'github-actions[bot]' && c.body?.startsWith(MARKER)
+                );
+                if (previous) await github.rest.issues.updateComment({ owner, repo, comment_id: previous.id, body });
+                else await github.rest.issues.createComment({ owner, repo, issue_number: pullNumber, body });
+            }
+
+            const commit = pr.head.sha.slice(0, 7);
+            let report;
+            try {
+                report = await publish();
+            } catch (error) {
+                await comment(
+                    `## Lint & Format Report\n\nThe report for ${commit} could not be published. ` +
+                        `The raw output is attached to the [workflow run](${run.html_url}).`
+                );
+                core.setFailed(`Could not publish the report: ${error.message}`);
+                return;
+            }
+
+            const rows = Object.values(report.summary).map(
+                ({ label, status, description, issuesInChangedFiles }) =>
+                    `| ${label} | ${description} | ${status === 'crashed' ? '-' : (issuesInChangedFiles ?? '-')} |`
+            );
+            const passed = report.status === 'passed';
+            await comment(
+                [
+                    '## Lint & Format Report',
+                    '',
+                    passed ? `All checks pass for ${commit}.` : `**[View the full report](${report.url})** for ${commit}`,
+                    '',
+                    '| Check | Result | In files this PR changes |',
+                    '| --- | --- | --- |',
+                    ...rows,
+                    '',
+                    passed
+                        ? `[View the report](${report.url})`
+                        : `Run \`${process.env.FIX_COMMAND}\` locally to fix what can be fixed automatically.`,
+                ].join('\n')
+            );
+            core.info(`Report published (${report.status}).`);
