@@ -119,6 +119,12 @@ const $LayeredWorkableElectricMultiblockMachine = Java.loadClass(
 //.machine((holder) => new $LayeredWorkableElectricMultiblockMachine(holder))
 //Layered Input Supported Machine
 
+const $DimensionalDestabiliserMachine = Java.loadClass(
+    'com.startechnology.start_core.machine.dimensional_destabiliser.DimensionalDestabiliserMachine'
+);
+//.machine((holder) => new $DimensionalDestabiliserMachine(holder))
+//Layered Input Supported Machine
+
 // Formatting Util
 const $FormattingUtil = Java.loadClass('com.gregtechceu.gtceu.utils.FormattingUtil');
 
@@ -141,3 +147,16 @@ const $TooltipHelper = Java.loadClass('com.gregtechceu.gtceu.client.util.Tooltip
 
 const $StarTMaterials = Java.loadClass('com.startechnology.start_core.materials.StarTMaterials');
 const $StarTElements = Java.loadClass('com.startechnology.start_core.elements.StarTElements');
+
+const $FillDirection = Java.loadClass('com.lowdragmc.lowdraglib2.gui.ui.data.FillDirection');
+const $GuiTextureGroup = Java.loadClass('com.lowdragmc.lowdraglib2.gui.texture.GuiTextureGroup');
+
+const $HeatChamberMachine = Java.loadClass('com.startechnology.start_core.machine.heat_chamber.HeatChamberMachine');
+
+const $DimensionalFinderMachine = Java.loadClass(
+    'com.startechnology.start_core.machine.dimensional_finder.DimensionalFinderMachine'
+);
+
+const $RunicCircuitryAssemblyStationMachine = Java.loadClass(
+    'com.startechnology.start_core.machine.runic_circuitry.RunicCircuitryAssemblyStationMachine'
+);

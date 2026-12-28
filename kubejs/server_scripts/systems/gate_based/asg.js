@@ -523,18 +523,4 @@ ServerEvents.recipes((event) => {
         .itemOutputs('kubejs:ancient_stargate_base_block')
         .duration(1200)
         .EUtVHA(UEV);
-
-    isModLoaded(['sgjourney', 'kubejs_create'], () => {
-        event.recipes.create
-            .mechanical_crafting(
-                'sgjourney:milky_way_stargate {BlockEntityTag:{LocalPointOfOrigin:1b}}',
-                [' CRCRC ', 'RR   RR', 'C     C', 'R     R', 'R     R', 'CR   RC', ' RCBCR '],
-                {
-                    R: 'kubejs:ancient_stargate_ring_block',
-                    C: 'kubejs:ancient_stargate_chevron_block',
-                    B: 'kubejs:ancient_stargate_base_block',
-                }
-            )
-            .id('start:shaped/asg');
-    });
 });

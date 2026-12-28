@@ -87,6 +87,22 @@ declare namespace internal.com.startechnology.start_core.machine.boosting {
     };
 }
 
+declare namespace internal.com.startechnology.start_core.machine.dimensional_destabiliser {
+    import WorkableElectricMultiblockMachine = gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
+    import IMachineBlockEntity = com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
+    import ResourceLocation = net.minecraft.resources.ResourceLocation;
+
+    interface DimensionalDestabiliserMachine extends $object<
+        'com.startechnology.start_core.machine.dimensional_destabiliser.DimensionalDestabiliserMachine',
+        WorkableElectricMultiblockMachine
+    > {}
+
+    const DimensionalDestabiliserMachine: $class<DimensionalDestabiliserMachine> & {
+        new (holder: IMachineBlockEntity): DimensionalDestabiliserMachine;
+        model(baseCasing: $wrapped<ResourceLocation>, workableModel: $wrapped<ResourceLocation>): Object;
+    };
+}
+
 declare namespace internal.com.startechnology.start_core.machine.komaru {
     import WorkableElectricMultiblockMachine = gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
     import IMachineBlockEntity = com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
@@ -230,6 +246,48 @@ declare namespace internal.com.startechnology.start_core.machine.compound_genera
     };
 }
 
+declare namespace internal.com.startechnology.start_core.machine.heat_chamber {
+    import WorkableElectricMultiblockMachine = com.gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
+    import IMachineBlockEntity = com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
+
+    interface HeatChamberMachine extends $object<
+        'com.startechnology.start_core.machine.heat_chamber.HeatChamberMachine',
+        WorkableElectricMultiblockMachine
+    > {}
+
+    const HeatChamberMachine: $class<HeatChamberMachine> & {
+        new (holder: IMachineBlockEntity, ...args: any[]): HeatChamberMachine;
+    };
+}
+
+declare namespace internal.com.startechnology.start_core.machine.dimensional_finder {
+    import OpticalComputationMachine = com.gregtechceu.gtceu.common.machine.multiblock.electric.research.OpticalComputationMachine;
+    import IMachineBlockEntity = com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
+
+    interface DimensionalFinderMachine extends $object<
+        'com.startechnology.start_core.machine.dimensional_finder.DimensionalFinderMachine',
+        OpticalComputationMachine
+    > {}
+
+    const DimensionalFinderMachine: $class<DimensionalFinderMachine> & {
+        new (holder: IMachineBlockEntity, ...args: any[]): DimensionalFinderMachine;
+    };
+}
+
+declare namespace internal.com.startechnology.start_core.machine.runic_circuitry {
+    import WorkableElectricMultiblockMachine = com.gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
+    import IMachineBlockEntity = com.gregtechceu.gtceu.api.machine.IMachineBlockEntity;
+
+    interface RunicCircuitryAssemblyStationMachine extends $object<
+        'com.startechnology.start_core.machine.runic_circuitry.RunicCircuitryAssemblyStationMachine',
+        WorkableElectricMultiblockMachine
+    > {}
+
+    const RunicCircuitryAssemblyStationMachine: $class<RunicCircuitryAssemblyStationMachine> & {
+        new (holder: IMachineBlockEntity, ...args: any[]): RunicCircuitryAssemblyStationMachine;
+    };
+}
+
 declare namespace internal.kjs {
     interface LoadableClasses {
         'com.startechnology.start_core.machine.StarTPartAbility': typeof internal.com.startechnology.start_core.machine.StarTPartAbility;
@@ -237,6 +295,7 @@ declare namespace internal.kjs {
         'com.startechnology.start_core.machine.vacuum_pump.StarTVacuumPumpPredicates': typeof internal.com.startechnology.start_core.machine.vacuum_pump.StarTVacuumPumpPredicates;
         'com.startechnology.start_core.machine.steam.StarTSteamParallelMultiblockMachine': typeof internal.com.startechnology.start_core.machine.steam.StarTSteamParallelMultiblockMachine;
         'com.startechnology.start_core.machine.boosting.BoostedPlasmaTurbine': typeof internal.com.startechnology.start_core.machine.boosting.BoostedPlasmaTurbine;
+        'com.startechnology.start_core.machine.dimensional_destabiliser.DimensionalDestabiliserMachine': typeof internal.com.startechnology.start_core.machine.dimensional_destabiliser.DimensionalDestabiliserMachine;
         'com.startechnology.start_core.machine.threading.StarTThreadingCapableMachine': typeof internal.com.startechnology.start_core.machine.threading.StarTThreadingCapableMachine;
         'com.startechnology.start_core.machine.komaru.StarTKomaruFrameMachine': typeof internal.com.startechnology.start_core.machine.komaru.StarTKomaruFrameMachine;
         'com.startechnology.start_core.machine.draconic_infusion.StarTDraconicInfusionMachine': typeof internal.com.startechnology.start_core.machine.draconic_infusion.StarTDraconicInfusionMachine;
@@ -248,5 +307,8 @@ declare namespace internal.kjs {
         'com.startechnology.start_core.machine.bulking.BulkingCoiledMachine': typeof internal.com.startechnology.start_core.machine.bulking.BulkingCoiledMachine;
         'com.startechnology.start_core.machine.bulking.BulkingThreadedMachine': typeof internal.com.startechnology.start_core.machine.bulking.BulkingThreadedMachine;
         'com.startechnology.start_core.machine.compound_generator.CompoundGeneratorMachine': typeof internal.com.startechnology.start_core.machine.compound_generator.CompoundGeneratorMachine;
+        'com.startechnology.start_core.machine.heat_chamber.HeatChamberMachine': typeof internal.com.startechnology.start_core.machine.heat_chamber.HeatChamberMachine;
+        'com.startechnology.start_core.machine.dimensional_finder.DimensionalFinderMachine': typeof internal.com.startechnology.start_core.machine.dimensional_finder.DimensionalFinderMachine;
+        'com.startechnology.start_core.machine.runic_circuitry.RunicCircuitryAssemblyStationMachine': typeof internal.com.startechnology.start_core.machine.runic_circuitry.RunicCircuitryAssemblyStationMachine;
     }
 }

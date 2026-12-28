@@ -108,9 +108,8 @@ export default [
                 MultiblockShapeInfo: 'readonly',
                 // LDLib globals
                 GuiTextures: 'readonly',
-                FillDirection: 'readonly',
-                WidgetGroup: 'readonly',
-                ProgressWidget: 'readonly',
+                $FillDirection: 'readonly',
+                $GuiTextureGroup: 'readonly',
                 // Core mod globals
                 $StarTAbyssalContainmentMachine: 'readonly',
                 $StarTAbyssalContainmentMachine: 'readonly',
@@ -119,6 +118,7 @@ export default [
                 $StarTDraconicInfusionMachine: 'readonly',
                 $VacuumChemicalReactorMachine: 'readonly',
                 $StarTPartAbility: 'readonly',
+                $DimensionalDestabiliserMachine: 'readonly',
                 $KomaruFrameMachine: 'readonly',
                 $StarTVacuumPumpPredicates: 'readonly',
                 $StarTThreadingCapableMachine: 'readonly',
@@ -130,6 +130,9 @@ export default [
                 $BulkingThreadedMulti: 'readonly',
                 $StarTMaterials: 'readonly',
                 $StarTElements: 'readonly',
+                $DimensionalFinderMachine: 'readonly',
+                $HeatChamberMachine: 'readonly',
+                $RunicCircuitryAssemblyStationMachine: 'readonly',
                 // Miscellaneous globals
                 Ponder: 'readonly',
                 Direction: 'readonly',
@@ -164,6 +167,9 @@ export default [
                 OpV: 'readonly',
                 MAX: 'readonly',
                 T: 'writable',
+                PACK_VERSION: 'writable',
+                VERSION_SLUG: 'writable',
+                UPDATE_HISTORY: 'writable',
             },
         },
         rules: {

@@ -6,7 +6,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .setMaxIOSize(10, 1, 5, 0)
         .setHasResearchSlot(true)
         .setSound(GTSoundEntries.ASSEMBLER)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT)
         .setMaxTooltips(4);
 
     event
@@ -16,8 +16,40 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .setMaxIOSize(6, 1, 2, 0)
         .setHasResearchSlot(true)
         .setSound(GTSoundEntries.ASSEMBLER)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT)
         .setMaxTooltips(4);
+});
+
+global.recipeTypeUI({
+    name: 'component_synthesis_forge',
+    size: [156, 62],
+    progress: {
+        pos: [104, 12],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 10, columns: 5 },
+        { type: 'item', index: 10, pos: [134, 40] },
+        { type: 'fluid', index: 0, pos: [4, 40], count: 5 },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [134, 13] }],
+});
+
+global.recipeTypeUI({
+    name: 'component_part_synthesis_forge',
+    size: [135, 43],
+    progress: {
+        pos: [86, 12],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 6, columns: 3 },
+        { type: 'item', index: 6, pos: [114, 24] },
+        { type: 'fluid', index: 0, pos: [60, 4], count: 2, columns: 1 },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [114, 4] }],
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {

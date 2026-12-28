@@ -221,9 +221,12 @@ sgjourney:lake_water
 sgjourney:ore_naquadah_large
 sgjourney:ore_naquadah_medium
 sgjourney:ore_naquadah_medium_nether
+sgjourney:ore_trinium_medium
 sgjourney:patch_unity
 sgjourney:rock
+sgjourney:spring_lava_tollan
 sgjourney:stone_naquadah_spire
+sgjourney:tollan_lake_lava
 thermal:apatite_ore
 thermal:cinnabar_ore
 thermal:lead_ore

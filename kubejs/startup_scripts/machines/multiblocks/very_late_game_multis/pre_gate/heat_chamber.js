@@ -1,22 +1,36 @@
-GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
-    event
-        .create('heat_chamber')
-        .category('highly_advanced')
-        .setEUIO('in')
-        .setMaxIOSize(4, 4, 4, 4)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
-        .setSound(GTSoundEntries.ARC);
+global.recipeTypeUI({
+    name: 'heat_chamber',
+    size: [144, 80],
+    progress: {
+        pos: [60, 30],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 4, columns: 2 },
+        { type: 'fluid', index: 0, pos: [4, 40], count: 4, columns: 2 },
+    ],
+    outputs: [
+        { type: 'item', index: 0, pos: [100, 4], count: 4, columns: 2 },
+        { type: 'fluid', index: 0, pos: [100, 40], count: 4, columns: 2 },
+    ],
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {
     event
         .create('heat_chamber', 'multiblock')
+        .machine((holder) => new $HeatChamberMachine(holder))
         .rotationState(RotationState.NON_Y_AXIS)
         .recipeType('heat_chamber')
         .recipeModifiers([
             GTRecipeModifiers.PARALLEL_HATCH,
             GTRecipeModifiers.OC_NON_PERFECT_SUBTICK,
+            $StarTRecipeModifiers.HEAT_CHAMBER,
             GTRecipeModifiers.BATCH_MODE,
+        ])
+        .tooltips([
+            Text.translatable('block.gtceu.heat_chamber.mechanics.tooltip.0'),
+            Text.translatable('block.gtceu.heat_chamber.mechanics.tooltip.1'),
         ])
         .appearanceBlock(GCYMBlocks.CASING_HIGH_TEMPERATURE_SMELTING)
         .pattern((definition) =>

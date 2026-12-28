@@ -4,14 +4,14 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .category('komaru')
         .setEUIO('in')
         .setMaxIOSize(1, 12, 1, 3)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT);
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT);
 
     event
         .create('voidic_refinement')
         .category('komaru')
         .setEUIO('in')
         .setMaxIOSize(1, 15, 1, 0)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT);
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT);
 
     event
         .create('riftic_infusion_assembly')
@@ -19,21 +19,37 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .setEUIO('in')
         .setHasResearchSlot(true)
         .setMaxIOSize(16, 1, 6, 0)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT);
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT);
 
     event
         .create('riftic_enhancement')
         .category('komaru')
         .setEUIO('in')
         .setMaxIOSize(2, 1, 2, 0)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT);
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT);
 
     event
         .create('rimula_extraction')
         .category('komaru')
         .setEUIO('in')
         .setMaxIOSize(1, 0, 1, 2)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT);
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT);
+});
+
+global.recipeTypeUI({
+    name: 'riftic_infusion_assembly',
+    size: [136, 101],
+    progress: {
+        pos: [85, 21],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 16, columns: 4 },
+        { type: 'item', index: 16, pos: [116, 49] },
+        { type: 'fluid', index: 0, pos: [4, 79], count: 6 },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [116, 22] }],
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {

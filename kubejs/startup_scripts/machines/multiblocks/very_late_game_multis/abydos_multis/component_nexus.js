@@ -5,8 +5,25 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', (event) => {
         .setEUIO('in')
         .setMaxIOSize(10, 1, 4, 0)
         .setSound(GTSoundEntries.ASSEMBLER)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, FillDirection.LEFT_TO_RIGHT)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE, $FillDirection.LEFT_TO_RIGHT)
         .setMaxTooltips(4);
+});
+
+global.recipeTypeUI({
+    name: 'component_nexus',
+    size: [192, 44],
+    progress: {
+        pos: [142, 13],
+        size: [20, 20],
+        texture: GuiTextures.PROGRESS_BAR_ARROW_MULTIPLE,
+    },
+    inputs: [
+        { type: 'item', index: 0, pos: [4, 4], count: 10, columns: 5 },
+        { type: 'fluid', index: 0, pos: [97, 4], count: 2 },
+        { type: 'fluid', index: 2, pos: [115, 22] },
+        { type: 'fluid', index: 3, pos: [97, 22] },
+    ],
+    outputs: [{ type: 'item', index: 0, pos: [170, 13] }],
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', (event) => {

@@ -76,4 +76,7 @@ sgjourney:milky_way_forest
 sgjourney:milky_way_plains
 sgjourney:rima_cracks
 sgjourney:rima_shattered_plains
+sgjourney:tollan_basalt_deltas
+sgjourney:tollan_volcanic_mountains
+sgjourney:tollan_wasteland
 sgjourney:unitas_desert
