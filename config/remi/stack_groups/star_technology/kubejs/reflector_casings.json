@@ -1,0 +1,15 @@
+{
+    "id": "start:reflector_casings",
+    "name": "Reflector Casings",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:advanced_reflector_casing",
+        "item:kubejs:basic_reflector_casing",
+        "item:kubejs:borealic_reflector_casing",
+        "item:kubejs:complex_reflector_casing",
+        "item:kubejs:draconic_reflector_casing",
+        "item:kubejs:prismalic_reflector_casing",
+        "item:kubejs:reinforced_reflector_casing"
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "id": "start:brines_and_bromine",
+    "name": "Brines and Bromine",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:acidic_bromine_exhaust",
+        "fluid:gtceu:acidic_bromine_solution",
+        "fluid:gtceu:brominated_chlorine_vapor",
+        "fluid:gtceu:bromine",
+        "fluid:gtceu:bromine_pentafluoride",
+        "fluid:gtceu:caesium_hexafluorobromine",
+        "fluid:gtceu:concentrated_bromine_solution",
+        "fluid:gtceu:debrominated_brine",
+        "fluid:gtceu:hot_alkaline_debrominated_brine",
+        "fluid:gtceu:hot_brine",
+        "fluid:gtceu:hot_chlorinated_brominated_brine",
+        "fluid:gtceu:hot_debrominated_brine",
+        "fluid:gtceu:raw_brine"
+    ]
+}

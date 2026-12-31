@@ -1,0 +1,23 @@
+{
+    "id": "start:fuel_rods",
+    "name": "Fuel Rods",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:amr_fuel_rod",
+        "item:kubejs:caf_fuel_rod",
+        "item:kubejs:crm_fuel_rod",
+        "item:kubejs:etu_fuel_rod",
+        "item:kubejs:heu_fuel_rod",
+        "item:kubejs:leu233_fuel_rod",
+        "item:kubejs:leu238_fuel_rod",
+        "item:kubejs:mox238_fuel_rod",
+        "item:kubejs:mox239_fuel_rod",
+        "item:kubejs:mox241_fuel_rod",
+        "item:kubejs:nep_fuel_rod",
+        "item:kubejs:nqe_fuel_rod",
+        "item:kubejs:plu_fuel_rod",
+        "item:kubejs:thr_fuel_rod",
+        "item:kubejs:tpu_fuel_rod"
+    ]
+}

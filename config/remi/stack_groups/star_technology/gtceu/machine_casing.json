@@ -1,0 +1,23 @@
+{
+    "id": "start:machine_casing",
+    "name": "Machine Casings",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_machine_casing",
+        "item:gtceu:hv_machine_casing",
+        "item:gtceu:iv_machine_casing",
+        "item:gtceu:luv_machine_casing",
+        "item:gtceu:lv_machine_casing",
+        "item:gtceu:max_machine_casing",
+        "item:gtceu:mv_machine_casing",
+        "item:gtceu:opv_machine_casing",
+        "item:gtceu:uev_machine_casing",
+        "item:gtceu:uhv_machine_casing",
+        "item:gtceu:uiv_machine_casing",
+        "item:gtceu:ulv_machine_casing",
+        "item:gtceu:uv_machine_casing",
+        "item:gtceu:uxv_machine_casing",
+        "item:gtceu:zpm_machine_casing"
+    ]
+}

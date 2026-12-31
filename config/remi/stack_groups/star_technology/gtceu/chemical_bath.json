@@ -1,0 +1,19 @@
+{
+    "id": "start:chemical_bath",
+    "name": "Chemical Baths",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_chemical_bath",
+        "item:gtceu:hv_chemical_bath",
+        "item:gtceu:iv_chemical_bath",
+        "item:gtceu:luv_chemical_bath",
+        "item:gtceu:lv_chemical_bath",
+        "item:gtceu:mv_chemical_bath",
+        "item:gtceu:uev_chemical_bath",
+        "item:gtceu:uhv_chemical_bath",
+        "item:gtceu:uiv_chemical_bath",
+        "item:gtceu:uv_chemical_bath",
+        "item:gtceu:zpm_chemical_bath"
+    ]
+}

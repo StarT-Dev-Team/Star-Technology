@@ -1,0 +1,17 @@
+{
+    "id": "start:hermetic_casing",
+    "name": "Hermetic Casings",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_hermetic_casing",
+        "item:gtceu:hv_hermetic_casing",
+        "item:gtceu:iv_hermetic_casing",
+        "item:gtceu:luv_hermetic_casing",
+        "item:gtceu:lv_hermetic_casing",
+        "item:gtceu:mv_hermetic_casing",
+        "item:gtceu:uhv_hermetic_casing",
+        "item:gtceu:uv_hermetic_casing",
+        "item:gtceu:zpm_hermetic_casing"
+    ]
+}

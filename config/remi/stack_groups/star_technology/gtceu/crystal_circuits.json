@@ -1,0 +1,12 @@
+{
+    "id": "start:crystal_circuits",
+    "name": "Crystal Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:crystal_processor",
+        "item:gtceu:crystal_processor_assembly",
+        "item:gtceu:crystal_processor_computer",
+        "item:gtceu:crystal_processor_mainframe"
+    ]
+}

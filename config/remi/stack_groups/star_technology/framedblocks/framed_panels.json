@@ -1,0 +1,16 @@
+{
+    "id": "start:framed_panels",
+    "name": "Framed Panels",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_adj_double_copycat_panel",
+        "item:framedblocks:framed_adj_double_panel",
+        "item:framedblocks:framed_centered_panel",
+        "item:framedblocks:framed_checkered_panel",
+        "item:framedblocks:framed_divided_panel_horizontal",
+        "item:framedblocks:framed_divided_panel_vertical",
+        "item:framedblocks:framed_double_panel",
+        "item:framedblocks:framed_panel"
+    ]
+}

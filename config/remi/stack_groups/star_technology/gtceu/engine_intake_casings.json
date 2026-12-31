@@ -1,0 +1,12 @@
+{
+    "id": "start:engine_intake_casings",
+    "name": "Engine Intake Casings",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:extreme_engine_intake_casing",
+        "item:kubejs:enriched_naquadah_engine_intake_casing",
+        "item:kubejs:nyanium_engine_intake_casing",
+        "item:kubejs:pallaridium_engine_intake_casing"
+    ]
+}

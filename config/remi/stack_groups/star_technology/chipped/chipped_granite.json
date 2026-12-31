@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_granite",
+    "name": "Chipped Granite",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:granite"
+    ],
+    "exclusions": [
+        "item:minecraft:granite"
+    ]
+}

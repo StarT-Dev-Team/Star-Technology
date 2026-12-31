@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_magma_block",
+    "name": "Chipped Magma Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:magma_block"
+    ],
+    "exclusions": [
+        "item:minecraft:magma_block"
+    ]
+}

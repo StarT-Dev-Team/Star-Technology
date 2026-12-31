@@ -1,0 +1,24 @@
+{
+    "id": "start:incomplete_conductor_caps",
+    "name": "Incomplete Conductor Caps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:railways:black_incomplete_conductor_cap",
+        "item:railways:blue_incomplete_conductor_cap",
+        "item:railways:brown_incomplete_conductor_cap",
+        "item:railways:cyan_incomplete_conductor_cap",
+        "item:railways:gray_incomplete_conductor_cap",
+        "item:railways:green_incomplete_conductor_cap",
+        "item:railways:light_blue_incomplete_conductor_cap",
+        "item:railways:light_gray_incomplete_conductor_cap",
+        "item:railways:lime_incomplete_conductor_cap",
+        "item:railways:magenta_incomplete_conductor_cap",
+        "item:railways:orange_incomplete_conductor_cap",
+        "item:railways:pink_incomplete_conductor_cap",
+        "item:railways:purple_incomplete_conductor_cap",
+        "item:railways:red_incomplete_conductor_cap",
+        "item:railways:white_incomplete_conductor_cap",
+        "item:railways:yellow_incomplete_conductor_cap"
+    ]
+}

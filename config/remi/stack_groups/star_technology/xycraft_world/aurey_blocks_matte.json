@@ -1,0 +1,24 @@
+{
+    "id": "start:aurey_blocks_matte",
+    "name": "Matte Aurey Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:aurey_block_matte_black",
+        "item:xycraft_world:aurey_block_matte_blue",
+        "item:xycraft_world:aurey_block_matte_brown",
+        "item:xycraft_world:aurey_block_matte_cyan",
+        "item:xycraft_world:aurey_block_matte_gray",
+        "item:xycraft_world:aurey_block_matte_green",
+        "item:xycraft_world:aurey_block_matte_light_blue",
+        "item:xycraft_world:aurey_block_matte_light_gray",
+        "item:xycraft_world:aurey_block_matte_lime",
+        "item:xycraft_world:aurey_block_matte_magenta",
+        "item:xycraft_world:aurey_block_matte_orange",
+        "item:xycraft_world:aurey_block_matte_pink",
+        "item:xycraft_world:aurey_block_matte_purple",
+        "item:xycraft_world:aurey_block_matte_red",
+        "item:xycraft_world:aurey_block_matte_white",
+        "item:xycraft_world:aurey_block_matte_yellow"
+    ]
+}

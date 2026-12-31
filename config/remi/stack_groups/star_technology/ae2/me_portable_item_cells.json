@@ -1,0 +1,18 @@
+{
+    "id": "start:me_portable_item_cells",
+    "name": "ME Portable Item Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:portable_item_cell_16k",
+        "item:ae2:portable_item_cell_1k",
+        "item:ae2:portable_item_cell_256k",
+        "item:ae2:portable_item_cell_4k",
+        "item:ae2:portable_item_cell_64k",
+        "item:megacells:portable_item_cell_16m",
+        "item:megacells:portable_item_cell_1m",
+        "item:megacells:portable_item_cell_256m",
+        "item:megacells:portable_item_cell_4m",
+        "item:megacells:portable_item_cell_64m"
+    ]
+}

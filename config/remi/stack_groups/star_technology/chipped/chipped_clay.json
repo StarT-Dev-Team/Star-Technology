@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_clay",
+    "name": "Chipped Clay",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:clay"
+    ],
+    "exclusions": [
+        "item:minecraft:clay"
+    ]
+}

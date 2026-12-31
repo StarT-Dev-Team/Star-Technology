@@ -1,0 +1,11 @@
+{
+    "id": "start:prospectors",
+    "name": "Prospectors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:prospector.hv",
+        "item:gtceu:prospector.luv",
+        "item:gtceu:prospector.lv"
+    ]
+}

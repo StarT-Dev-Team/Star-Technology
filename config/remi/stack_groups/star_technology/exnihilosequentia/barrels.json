@@ -1,0 +1,20 @@
+{
+    "id": "start:barrels",
+    "name": "Barrels",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:exnihilosequentia:acacia_barrel",
+        "item:exnihilosequentia:bamboo_barrel",
+        "item:exnihilosequentia:birch_barrel",
+        "item:exnihilosequentia:cherry_barrel",
+        "item:exnihilosequentia:crimson_barrel",
+        "item:exnihilosequentia:dark_oak_barrel",
+        "item:exnihilosequentia:jungle_barrel",
+        "item:exnihilosequentia:mangrove_barrel",
+        "item:exnihilosequentia:oak_barrel",
+        "item:exnihilosequentia:spruce_barrel",
+        "item:exnihilosequentia:stone_barrel",
+        "item:exnihilosequentia:warped_barrel"
+    ]
+}

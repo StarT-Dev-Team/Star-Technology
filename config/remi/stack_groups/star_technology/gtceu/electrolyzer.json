@@ -1,0 +1,19 @@
+{
+    "id": "start:electrolyzer",
+    "name": "Electrolyzers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_electrolyzer",
+        "item:gtceu:hv_electrolyzer",
+        "item:gtceu:iv_electrolyzer",
+        "item:gtceu:luv_electrolyzer",
+        "item:gtceu:lv_electrolyzer",
+        "item:gtceu:mv_electrolyzer",
+        "item:gtceu:uev_electrolyzer",
+        "item:gtceu:uhv_electrolyzer",
+        "item:gtceu:uiv_electrolyzer",
+        "item:gtceu:uv_electrolyzer",
+        "item:gtceu:zpm_electrolyzer"
+    ]
+}

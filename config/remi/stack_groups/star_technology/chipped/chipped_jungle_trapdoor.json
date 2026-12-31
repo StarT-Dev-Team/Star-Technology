@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_jungle_trapdoor",
+    "name": "Chipped Jungle Trapdoor",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:jungle_trapdoor"
+    ],
+    "exclusions": [
+        "item:minecraft:jungle_trapdoor"
+    ]
+}

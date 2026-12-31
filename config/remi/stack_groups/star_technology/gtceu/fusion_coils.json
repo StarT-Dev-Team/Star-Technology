@@ -1,0 +1,13 @@
+{
+    "id": "start:fusion_coils",
+    "name": "Fusion Coils",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:fusion_coil",
+        "item:gtceu:superconducting_coil",
+        "item:start_core:advanced_fusion_coil",
+        "item:start_core:auxiliary_fusion_coil_mk1",
+        "item:start_core:auxiliary_fusion_coil_mk2"
+    ]
+}

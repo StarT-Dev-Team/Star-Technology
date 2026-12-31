@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_stripped_warped_stem",
+    "name": "Chipped Stripped Warped Stem",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:stripped_warped_stem"
+    ],
+    "exclusions": [
+        "item:minecraft:stripped_warped_stem"
+    ]
+}

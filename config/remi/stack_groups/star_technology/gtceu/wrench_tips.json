@@ -1,0 +1,7 @@
+{
+    "id": "start:wrench_tips",
+    "name": "Wrench Tips",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_wrench_tip"
+}

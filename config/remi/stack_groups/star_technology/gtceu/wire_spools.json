@@ -1,0 +1,7 @@
+{
+    "id": "start:wire_spools",
+    "name": "Wire Spools",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_wire_spool"
+}

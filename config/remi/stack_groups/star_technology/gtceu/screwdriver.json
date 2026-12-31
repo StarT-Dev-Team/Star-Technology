@@ -1,0 +1,32 @@
+{
+    "id": "start:screwdriver",
+    "name": "Screwdrivers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_screwdriver",
+        "item:gtceu:blue_steel_screwdriver",
+        "item:gtceu:bronze_screwdriver",
+        "item:gtceu:cobalt_brass_screwdriver",
+        "item:gtceu:damascus_steel_screwdriver",
+        "item:gtceu:diamond_screwdriver",
+        "item:gtceu:duranium_screwdriver",
+        "item:gtceu:hsse_screwdriver",
+        "item:gtceu:invar_screwdriver",
+        "item:gtceu:iron_screwdriver",
+        "item:gtceu:naquadah_alloy_screwdriver",
+        "item:gtceu:netherite_screwdriver",
+        "item:gtceu:neutronium_screwdriver",
+        "item:gtceu:red_steel_screwdriver",
+        "item:gtceu:rose_gold_screwdriver",
+        "item:gtceu:stainless_steel_screwdriver",
+        "item:gtceu:steel_screwdriver",
+        "item:gtceu:sterling_silver_screwdriver",
+        "item:gtceu:titanium_screwdriver",
+        "item:gtceu:tungsten_carbide_screwdriver",
+        "item:gtceu:tungsten_steel_screwdriver",
+        "item:gtceu:ultimet_screwdriver",
+        "item:gtceu:vanadium_steel_screwdriver",
+        "item:gtceu:wrought_iron_screwdriver"
+    ]
+}

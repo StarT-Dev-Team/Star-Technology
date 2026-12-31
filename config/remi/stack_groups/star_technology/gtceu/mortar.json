@@ -1,0 +1,16 @@
+{
+    "id": "start:mortar",
+    "name": "Mortars",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:bronze_mortar",
+        "item:gtceu:cobalt_brass_mortar",
+        "item:gtceu:damascus_steel_mortar",
+        "item:gtceu:flint_mortar",
+        "item:gtceu:invar_mortar",
+        "item:gtceu:iron_mortar",
+        "item:gtceu:steel_mortar",
+        "item:gtceu:wrought_iron_mortar"
+    ]
+}

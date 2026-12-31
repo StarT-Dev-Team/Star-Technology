@@ -1,0 +1,7 @@
+{
+    "id": "start:rotors",
+    "name": "Rotors",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_rotor"
+}

@@ -1,0 +1,26 @@
+{
+    "id": "start:create_deepslate",
+    "name": "Deepslate Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cut_deepslate",
+        "item:create:cut_deepslate_brick_slab",
+        "item:create:cut_deepslate_brick_stairs",
+        "item:create:cut_deepslate_brick_wall",
+        "item:create:cut_deepslate_bricks",
+        "item:create:cut_deepslate_slab",
+        "item:create:cut_deepslate_stairs",
+        "item:create:cut_deepslate_wall",
+        "item:create:deepslate_pillar",
+        "item:create:layered_deepslate",
+        "item:create:polished_cut_deepslate",
+        "item:create:polished_cut_deepslate_slab",
+        "item:create:polished_cut_deepslate_stairs",
+        "item:create:polished_cut_deepslate_wall",
+        "item:create:small_deepslate_brick_slab",
+        "item:create:small_deepslate_brick_stairs",
+        "item:create:small_deepslate_brick_wall",
+        "item:create:small_deepslate_bricks"
+    ]
+}

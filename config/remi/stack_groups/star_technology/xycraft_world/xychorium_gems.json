@@ -1,0 +1,13 @@
+{
+    "id": "start:xychorium_gems",
+    "name": "Xychorium Gems",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:xychorium_gem_blue",
+        "item:xycraft_world:xychorium_gem_dark",
+        "item:xycraft_world:xychorium_gem_green",
+        "item:xycraft_world:xychorium_gem_light",
+        "item:xycraft_world:xychorium_gem_red"
+    ]
+}

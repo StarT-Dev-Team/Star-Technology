@@ -1,0 +1,10 @@
+{
+    "id": "start:item_magnets",
+    "name": "Item Magnets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:hv_item_magnet",
+        "item:gtceu:lv_item_magnet"
+    ]
+}

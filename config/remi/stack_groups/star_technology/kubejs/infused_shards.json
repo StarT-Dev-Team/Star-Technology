@@ -1,0 +1,12 @@
+{
+    "id": "start:infused_shards",
+    "name": "Infused Shards",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:earth_infused_shard",
+        "item:kubejs:fire_infused_shard",
+        "item:kubejs:ice_infused_shard",
+        "item:kubejs:lightning_infused_shard"
+    ]
+}

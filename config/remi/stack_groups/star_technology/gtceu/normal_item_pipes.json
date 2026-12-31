@@ -1,0 +1,7 @@
+{
+    "id": "start:normal_item_pipes",
+    "name": "Normal Item Pipes",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_normal_item_pipe"
+}

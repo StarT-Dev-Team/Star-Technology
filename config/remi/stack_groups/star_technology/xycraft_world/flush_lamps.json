@@ -1,0 +1,24 @@
+{
+    "id": "start:flush_lamps",
+    "name": "Flush Lamps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:lamp_flush_black",
+        "item:xycraft_world:lamp_flush_blue",
+        "item:xycraft_world:lamp_flush_brown",
+        "item:xycraft_world:lamp_flush_cyan",
+        "item:xycraft_world:lamp_flush_gray",
+        "item:xycraft_world:lamp_flush_green",
+        "item:xycraft_world:lamp_flush_light_blue",
+        "item:xycraft_world:lamp_flush_light_gray",
+        "item:xycraft_world:lamp_flush_lime",
+        "item:xycraft_world:lamp_flush_magenta",
+        "item:xycraft_world:lamp_flush_orange",
+        "item:xycraft_world:lamp_flush_pink",
+        "item:xycraft_world:lamp_flush_purple",
+        "item:xycraft_world:lamp_flush_red",
+        "item:xycraft_world:lamp_flush_white",
+        "item:xycraft_world:lamp_flush_yellow"
+    ]
+}

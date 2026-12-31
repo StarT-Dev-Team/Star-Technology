@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_pink_wool",
+    "name": "Chipped Pink Wool",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:pink_wool"
+    ],
+    "exclusions": [
+        "item:minecraft:pink_wool"
+    ]
+}

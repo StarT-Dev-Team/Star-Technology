@@ -1,0 +1,21 @@
+{
+    "id": "start:universal_circuit",
+    "name": "Universal Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ev_universal_circuit",
+        "item:kubejs:hv_universal_circuit",
+        "item:kubejs:iv_universal_circuit",
+        "item:kubejs:luv_universal_circuit",
+        "item:kubejs:lv_universal_circuit",
+        "item:kubejs:mv_universal_circuit",
+        "item:kubejs:uev_universal_circuit",
+        "item:kubejs:uhv_universal_circuit",
+        "item:kubejs:uiv_universal_circuit",
+        "item:kubejs:ulv_universal_circuit",
+        "item:kubejs:uv_universal_circuit",
+        "item:kubejs:uxv_universal_circuit",
+        "item:kubejs:zpm_universal_circuit"
+    ]
+}

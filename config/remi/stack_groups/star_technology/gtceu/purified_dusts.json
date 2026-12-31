@@ -1,0 +1,7 @@
+{
+    "id": "start:purified_dusts",
+    "name": "Purified Dusts",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:pure_(?!netherite).+_dust"
+}

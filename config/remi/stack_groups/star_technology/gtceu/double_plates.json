@@ -1,0 +1,7 @@
+{
+    "id": "start:double_plates",
+    "name": "Double Plates",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:double_.+_plate"
+}

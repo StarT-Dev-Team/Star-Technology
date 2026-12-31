@@ -1,0 +1,19 @@
+{
+    "id": "start:extractor",
+    "name": "Extractors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_extractor",
+        "item:gtceu:hv_extractor",
+        "item:gtceu:iv_extractor",
+        "item:gtceu:luv_extractor",
+        "item:gtceu:lv_extractor",
+        "item:gtceu:mv_extractor",
+        "item:gtceu:uev_extractor",
+        "item:gtceu:uhv_extractor",
+        "item:gtceu:uiv_extractor",
+        "item:gtceu:uv_extractor",
+        "item:gtceu:zpm_extractor"
+    ]
+}

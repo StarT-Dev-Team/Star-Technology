@@ -1,0 +1,14 @@
+{
+    "id": "start:thermal_augments",
+    "name": "Thermal Augments",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:fluid_tank_creative_augment",
+        "item:thermal:potion_amplifier_augment",
+        "item:thermal:potion_duration_augment",
+        "item:thermal:rf_coil_creative_augment",
+        "item:thermal:rs_control_augment",
+        "item:thermal:side_config_augment"
+    ]
+}

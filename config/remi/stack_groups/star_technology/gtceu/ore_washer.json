@@ -1,0 +1,19 @@
+{
+    "id": "start:ore_washer",
+    "name": "Ore Washers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_ore_washer",
+        "item:gtceu:hv_ore_washer",
+        "item:gtceu:iv_ore_washer",
+        "item:gtceu:luv_ore_washer",
+        "item:gtceu:lv_ore_washer",
+        "item:gtceu:mv_ore_washer",
+        "item:gtceu:uev_ore_washer",
+        "item:gtceu:uhv_ore_washer",
+        "item:gtceu:uiv_ore_washer",
+        "item:gtceu:uv_ore_washer",
+        "item:gtceu:zpm_ore_washer"
+    ]
+}

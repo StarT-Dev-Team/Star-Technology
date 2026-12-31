@@ -1,0 +1,11 @@
+{
+    "id": "start:data_access_hatches",
+    "name": "Data Access Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:advanced_data_access_hatch",
+        "item:gtceu:basic_data_access_hatch",
+        "item:gtceu:creative_data_access_hatch"
+    ]
+}

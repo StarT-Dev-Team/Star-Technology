@@ -1,0 +1,13 @@
+{
+    "id": "start:inventory_cables",
+    "name": "Inventory Cables",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:toms_storage:ts.inventory_cable",
+        "item:toms_storage:ts.inventory_cable_connector",
+        "item:toms_storage:ts.inventory_cable_connector_filtered",
+        "item:toms_storage:ts.inventory_cable_connector_framed",
+        "item:toms_storage:ts.inventory_cable_framed"
+    ]
+}

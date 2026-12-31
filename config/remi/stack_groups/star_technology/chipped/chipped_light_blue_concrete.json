@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_light_blue_concrete",
+    "name": "Chipped Light Blue Concrete",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:light_blue_concrete"
+    ],
+    "exclusions": [
+        "item:minecraft:light_blue_concrete"
+    ]
+}

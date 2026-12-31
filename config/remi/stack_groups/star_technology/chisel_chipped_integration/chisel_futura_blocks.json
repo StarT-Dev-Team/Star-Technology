@@ -1,0 +1,16 @@
+{
+    "id": "start:chisel_futura_blocks",
+    "name": "Chisel Futura Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:futura_cyan_screen",
+        "item:chisel_chipped_integration:futura_fabulously_wavy",
+        "item:chisel_chipped_integration:futura_gray_screen",
+        "item:chisel_chipped_integration:futura_me_controller",
+        "item:chisel_chipped_integration:futura_me_controller_ae_2",
+        "item:chisel_chipped_integration:futura_mysterious_cube",
+        "item:chisel_chipped_integration:futura_purple_me_controller",
+        "item:chisel_chipped_integration:futura_rainbowliciously_wavy"
+    ]
+}

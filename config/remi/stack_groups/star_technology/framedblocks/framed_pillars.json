@@ -1,0 +1,12 @@
+{
+    "id": "start:framed_pillars",
+    "name": "Framed Pillars",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_corner_pillar",
+        "item:framedblocks:framed_half_pillar",
+        "item:framedblocks:framed_pillar",
+        "item:framedblocks:framed_post"
+    ]
+}

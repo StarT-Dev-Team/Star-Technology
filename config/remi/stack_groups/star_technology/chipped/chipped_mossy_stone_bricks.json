@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_mossy_stone_bricks",
+    "name": "Chipped Mossy Stone Bricks",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:mossy_stone_bricks"
+    ],
+    "exclusions": [
+        "item:minecraft:mossy_stone_bricks"
+    ]
+}

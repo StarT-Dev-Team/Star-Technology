@@ -1,0 +1,22 @@
+{
+    "id": "start:transformer_2a",
+    "name": "Transformers 2A",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_transformer_2a",
+        "item:gtceu:hv_transformer_2a",
+        "item:gtceu:iv_transformer_2a",
+        "item:gtceu:luv_transformer_2a",
+        "item:gtceu:lv_transformer_2a",
+        "item:gtceu:mv_transformer_2a",
+        "item:gtceu:opv_transformer_2a",
+        "item:gtceu:uev_transformer_2a",
+        "item:gtceu:uhv_transformer_2a",
+        "item:gtceu:uiv_transformer_2a",
+        "item:gtceu:ulv_transformer_2a",
+        "item:gtceu:uv_transformer_2a",
+        "item:gtceu:uxv_transformer_2a",
+        "item:gtceu:zpm_transformer_2a"
+    ]
+}

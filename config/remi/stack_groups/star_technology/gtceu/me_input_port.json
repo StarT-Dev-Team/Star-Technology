@@ -1,0 +1,19 @@
+{
+    "id": "start:me_input_port",
+    "name": "ME Input Ports",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:me_input_port_ev",
+        "item:gtceu:me_input_port_iv",
+        "item:gtceu:me_input_port_luv",
+        "item:gtceu:me_input_port_max",
+        "item:gtceu:me_input_port_opv",
+        "item:gtceu:me_input_port_uev",
+        "item:gtceu:me_input_port_uhv",
+        "item:gtceu:me_input_port_uiv",
+        "item:gtceu:me_input_port_uv",
+        "item:gtceu:me_input_port_uxv",
+        "item:gtceu:me_input_port_zpm"
+    ]
+}

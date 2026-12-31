@@ -1,0 +1,26 @@
+{
+    "id": "start:impure_fruit_mixtures",
+    "name": "Impure Fruit Mixtures",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:start_core:impure_adamantine_fruit_mixture",
+        "fluid:start_core:impure_ancient_netherite_fruit_mixture",
+        "fluid:start_core:impure_atomic_nether_sludge_fruit_mixture",
+        "fluid:start_core:impure_calamatium_fruit_mixture",
+        "fluid:start_core:impure_celestine_fruit_mixture",
+        "fluid:start_core:impure_crookesite_fruit_mixture",
+        "fluid:start_core:impure_einsteinium_253_fruit_mixture",
+        "fluid:start_core:impure_estalt_fruit_mixture",
+        "fluid:start_core:impure_fermium_fruit_mixture",
+        "fluid:start_core:impure_isovol_fruit_mixture",
+        "fluid:start_core:impure_kitkaite_fruit_mixture",
+        "fluid:start_core:impure_lautarite_fruit_mixture",
+        "fluid:start_core:impure_mythril_fruit_mixture",
+        "fluid:start_core:impure_neptunium_fruit_mixture",
+        "fluid:start_core:impure_plutonium_241_fruit_mixture",
+        "fluid:start_core:impure_titanite_fruit_mixture",
+        "fluid:start_core:impure_xenotime_fruit_mixture",
+        "fluid:start_core:impure_zapolite_fruit_mixture"
+    ]
+}

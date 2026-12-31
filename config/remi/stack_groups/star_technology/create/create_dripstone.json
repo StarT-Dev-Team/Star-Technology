@@ -1,0 +1,26 @@
+{
+    "id": "start:create_dripstone",
+    "name": "Dripstone Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cut_dripstone",
+        "item:create:cut_dripstone_brick_slab",
+        "item:create:cut_dripstone_brick_stairs",
+        "item:create:cut_dripstone_brick_wall",
+        "item:create:cut_dripstone_bricks",
+        "item:create:cut_dripstone_slab",
+        "item:create:cut_dripstone_stairs",
+        "item:create:cut_dripstone_wall",
+        "item:create:dripstone_pillar",
+        "item:create:layered_dripstone",
+        "item:create:polished_cut_dripstone",
+        "item:create:polished_cut_dripstone_slab",
+        "item:create:polished_cut_dripstone_stairs",
+        "item:create:polished_cut_dripstone_wall",
+        "item:create:small_dripstone_brick_slab",
+        "item:create:small_dripstone_brick_stairs",
+        "item:create:small_dripstone_brick_wall",
+        "item:create:small_dripstone_bricks"
+    ]
+}

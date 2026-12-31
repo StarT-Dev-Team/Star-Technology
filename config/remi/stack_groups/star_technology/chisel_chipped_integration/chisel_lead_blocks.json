@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_lead_blocks",
+    "name": "Chisel Lead Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_lead_bolted",
+        "item:chisel_chipped_integration:metal_lead_caution",
+        "item:chisel_chipped_integration:metal_lead_egregious",
+        "item:chisel_chipped_integration:metal_lead_industrial_relic",
+        "item:chisel_chipped_integration:metal_lead_scaffold",
+        "item:chisel_chipped_integration:metal_lead_shipping_crate",
+        "item:chisel_chipped_integration:metal_lead_thermal"
+    ]
+}

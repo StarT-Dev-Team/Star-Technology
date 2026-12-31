@@ -1,0 +1,30 @@
+{
+    "id": "start:crooks",
+    "name": "Crooks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:exnihilosequentia:andesite_crook",
+        "item:exnihilosequentia:bamboo_crook",
+        "item:exnihilosequentia:basalt_crook",
+        "item:exnihilosequentia:blackstone_crook",
+        "item:exnihilosequentia:bone_crook",
+        "item:exnihilosequentia:calcite_crook",
+        "item:exnihilosequentia:cherry_crook",
+        "item:exnihilosequentia:copper_crook",
+        "item:exnihilosequentia:deepslate_crook",
+        "item:exnihilosequentia:diamond_crook",
+        "item:exnihilosequentia:diorite_crook",
+        "item:exnihilosequentia:dripstone_crook",
+        "item:exnihilosequentia:golden_crook",
+        "item:exnihilosequentia:granite_crook",
+        "item:exnihilosequentia:iron_crook",
+        "item:exnihilosequentia:nether_brick_crook",
+        "item:exnihilosequentia:netherite_crook",
+        "item:exnihilosequentia:red_nether_brick_crook",
+        "item:exnihilosequentia:stone_crook",
+        "item:exnihilosequentia:terracotta_crook",
+        "item:exnihilosequentia:tuff_crook",
+        "item:exnihilosequentia:wooden_crook"
+    ]
+}

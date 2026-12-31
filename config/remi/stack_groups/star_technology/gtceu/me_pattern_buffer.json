@@ -1,0 +1,17 @@
+{
+    "id": "start:me_pattern_buffer",
+    "name": "ME Pattern Buffers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:me_pattern_buffer",
+        "item:gtceu:me_pattern_buffer_opv",
+        "item:gtceu:me_pattern_buffer_proxy",
+        "item:gtceu:me_pattern_buffer_uev",
+        "item:gtceu:me_pattern_buffer_uhv",
+        "item:gtceu:me_pattern_buffer_uiv",
+        "item:gtceu:me_pattern_buffer_uv",
+        "item:gtceu:me_pattern_buffer_uxv",
+        "item:gtceu:me_pattern_buffer_zpm"
+    ]
+}

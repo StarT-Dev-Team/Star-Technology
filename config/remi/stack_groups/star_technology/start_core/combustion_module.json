@@ -1,0 +1,12 @@
+{
+    "id": "start:combustion_module",
+    "name": "Combustion Modules",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:luv_combustion_module",
+        "item:start_core:uev_combustion_module",
+        "item:start_core:uv_combustion_module",
+        "item:start_core:zpm_combustion_module"
+    ]
+}

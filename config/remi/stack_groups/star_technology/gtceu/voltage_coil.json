@@ -1,0 +1,20 @@
+{
+    "id": "start:voltage_coil",
+    "name": "Voltage Coils",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_voltage_coil",
+        "item:gtceu:hv_voltage_coil",
+        "item:gtceu:iv_voltage_coil",
+        "item:gtceu:luv_voltage_coil",
+        "item:gtceu:lv_voltage_coil",
+        "item:gtceu:mv_voltage_coil",
+        "item:gtceu:ulv_voltage_coil",
+        "item:gtceu:uv_voltage_coil",
+        "item:gtceu:zpm_voltage_coil",
+        "item:kubejs:uev_voltage_coil",
+        "item:kubejs:uhv_voltage_coil",
+        "item:kubejs:uiv_voltage_coil"
+    ]
+}

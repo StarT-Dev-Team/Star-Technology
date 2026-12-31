@@ -1,0 +1,30 @@
+{
+    "id": "start:me_crafting_coprocessors",
+    "name": "ME Crafting Co-Processors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:crafting_accelerator",
+        "item:expandedae:exp_crafting_accelerator_128",
+        "item:expandedae:exp_crafting_accelerator_128k",
+        "item:expandedae:exp_crafting_accelerator_16",
+        "item:expandedae:exp_crafting_accelerator_16k",
+        "item:expandedae:exp_crafting_accelerator_1k",
+        "item:expandedae:exp_crafting_accelerator_1m",
+        "item:expandedae:exp_crafting_accelerator_2",
+        "item:expandedae:exp_crafting_accelerator_256",
+        "item:expandedae:exp_crafting_accelerator_256k",
+        "item:expandedae:exp_crafting_accelerator_2k",
+        "item:expandedae:exp_crafting_accelerator_32",
+        "item:expandedae:exp_crafting_accelerator_32k",
+        "item:expandedae:exp_crafting_accelerator_4",
+        "item:expandedae:exp_crafting_accelerator_4k",
+        "item:expandedae:exp_crafting_accelerator_512",
+        "item:expandedae:exp_crafting_accelerator_512k",
+        "item:expandedae:exp_crafting_accelerator_64",
+        "item:expandedae:exp_crafting_accelerator_64k",
+        "item:expandedae:exp_crafting_accelerator_8",
+        "item:expandedae:exp_crafting_accelerator_8k",
+        "item:megacells:mega_crafting_accelerator"
+    ]
+}

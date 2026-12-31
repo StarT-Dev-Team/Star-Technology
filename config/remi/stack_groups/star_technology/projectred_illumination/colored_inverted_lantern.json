@@ -1,0 +1,24 @@
+{
+    "id": "start:colored_inverted_lantern",
+    "name": "Colored Inverted Lanterns",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:projectred_illumination:black_inverted_lantern",
+        "item:projectred_illumination:blue_inverted_lantern",
+        "item:projectred_illumination:brown_inverted_lantern",
+        "item:projectred_illumination:cyan_inverted_lantern",
+        "item:projectred_illumination:gray_inverted_lantern",
+        "item:projectred_illumination:green_inverted_lantern",
+        "item:projectred_illumination:light_blue_inverted_lantern",
+        "item:projectred_illumination:light_gray_inverted_lantern",
+        "item:projectred_illumination:lime_inverted_lantern",
+        "item:projectred_illumination:magenta_inverted_lantern",
+        "item:projectred_illumination:orange_inverted_lantern",
+        "item:projectred_illumination:pink_inverted_lantern",
+        "item:projectred_illumination:purple_inverted_lantern",
+        "item:projectred_illumination:red_inverted_lantern",
+        "item:projectred_illumination:white_inverted_lantern",
+        "item:projectred_illumination:yellow_inverted_lantern"
+    ]
+}

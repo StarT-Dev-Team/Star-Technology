@@ -1,0 +1,20 @@
+{
+    "id": "start:thread_helices",
+    "name": "Thread Helices",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:max_supreme_thread_helix",
+        "item:start_core:opv_coprocessor_thread_helix",
+        "item:start_core:opv_overdrive_thread_helix",
+        "item:start_core:opv_weaving_thread_helix",
+        "item:start_core:uev_supreme_thread_helix",
+        "item:start_core:uhv_coprocessor_thread_helix",
+        "item:start_core:uhv_overdrive_thread_helix",
+        "item:start_core:uhv_weaving_thread_helix",
+        "item:start_core:uiv_coprocessor_thread_helix",
+        "item:start_core:uiv_overdrive_thread_helix",
+        "item:start_core:uiv_weaving_thread_helix",
+        "item:start_core:uxv_supreme_thread_helix"
+    ]
+}

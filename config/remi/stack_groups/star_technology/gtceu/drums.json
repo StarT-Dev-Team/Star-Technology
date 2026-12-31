@@ -1,0 +1,18 @@
+{
+    "id": "start:drums",
+    "name": "Drums",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_drum",
+        "item:gtceu:bronze_drum",
+        "item:gtceu:gold_drum",
+        "item:gtceu:stainless_steel_drum",
+        "item:gtceu:steel_drum",
+        "item:gtceu:titanium_drum",
+        "item:gtceu:tungsten_steel_drum",
+        "item:gtceu:wood_drum",
+        "item:start_core:enriched_naquadah_drum",
+        "item:start_core:neutronium_drum"
+    ]
+}

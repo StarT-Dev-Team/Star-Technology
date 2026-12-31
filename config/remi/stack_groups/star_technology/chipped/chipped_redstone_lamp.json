@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_redstone_lamp",
+    "name": "Chipped Redstone Lamp",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:redstone_lamp"
+    ],
+    "exclusions": [
+        "item:minecraft:redstone_lamp"
+    ]
+}

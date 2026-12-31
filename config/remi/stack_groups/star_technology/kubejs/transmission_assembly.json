@@ -1,0 +1,12 @@
+{
+    "id": "start:transmission_assembly",
+    "name": "Transmission Assemblies",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ruined_transmission_assembly",
+        "item:kubejs:uev_transmission_assembly",
+        "item:kubejs:uhv_transmission_assembly",
+        "item:kubejs:uiv_transmission_assembly"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "id": "start:steam_turbine",
+    "name": "Steam Turbines",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:hv_steam_turbine",
+        "item:gtceu:lv_steam_turbine",
+        "item:gtceu:mv_steam_turbine"
+    ]
+}

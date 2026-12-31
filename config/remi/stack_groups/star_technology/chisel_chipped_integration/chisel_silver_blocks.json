@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_silver_blocks",
+    "name": "Chisel Silver Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_silver_bolted",
+        "item:chisel_chipped_integration:metal_silver_caution",
+        "item:chisel_chipped_integration:metal_silver_egregious",
+        "item:chisel_chipped_integration:metal_silver_industrial_relic",
+        "item:chisel_chipped_integration:metal_silver_scaffold",
+        "item:chisel_chipped_integration:metal_silver_shipping_crate",
+        "item:chisel_chipped_integration:metal_silver_thermal"
+    ]
+}

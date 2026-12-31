@@ -1,0 +1,24 @@
+{
+    "id": "start:colored_fixture_light",
+    "name": "Colored Fixture Lights",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:projectred_illumination:black_fixture_light",
+        "item:projectred_illumination:blue_fixture_light",
+        "item:projectred_illumination:brown_fixture_light",
+        "item:projectred_illumination:cyan_fixture_light",
+        "item:projectred_illumination:gray_fixture_light",
+        "item:projectred_illumination:green_fixture_light",
+        "item:projectred_illumination:light_blue_fixture_light",
+        "item:projectred_illumination:light_gray_fixture_light",
+        "item:projectred_illumination:lime_fixture_light",
+        "item:projectred_illumination:magenta_fixture_light",
+        "item:projectred_illumination:orange_fixture_light",
+        "item:projectred_illumination:pink_fixture_light",
+        "item:projectred_illumination:purple_fixture_light",
+        "item:projectred_illumination:red_fixture_light",
+        "item:projectred_illumination:white_fixture_light",
+        "item:projectred_illumination:yellow_fixture_light"
+    ]
+}

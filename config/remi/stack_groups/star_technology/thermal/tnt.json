@@ -1,0 +1,18 @@
+{
+    "id": "start:tnt",
+    "name": "TNT",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:earth_tnt",
+        "item:thermal:ender_tnt",
+        "item:thermal:fire_tnt",
+        "item:thermal:glowstone_tnt",
+        "item:thermal:ice_tnt",
+        "item:thermal:lightning_tnt",
+        "item:thermal:nuke_tnt",
+        "item:thermal:phyto_tnt",
+        "item:thermal:redstone_tnt",
+        "item:thermal:slime_tnt"
+    ]
+}

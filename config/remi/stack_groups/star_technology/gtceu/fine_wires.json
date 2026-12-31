@@ -1,0 +1,7 @@
+{
+    "id": "start:fine_wires",
+    "name": "Fine Wires",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:fine_.+_wire"
+}

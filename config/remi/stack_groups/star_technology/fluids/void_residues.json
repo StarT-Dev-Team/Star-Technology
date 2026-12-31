@@ -1,0 +1,20 @@
+{
+    "id": "start:void_residues",
+    "name": "Void Residues",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:alpha_state_void_residue",
+        "fluid:gtceu:alpha_state_void_sludge",
+        "fluid:gtceu:beta_state_void_residue",
+        "fluid:gtceu:beta_state_void_sludge",
+        "fluid:gtceu:delta_state_void_residue",
+        "fluid:gtceu:delta_state_void_sludge",
+        "fluid:gtceu:epsilon_state_void_residue",
+        "fluid:gtceu:epsilon_state_void_sludge",
+        "fluid:gtceu:gamma_state_void_residue",
+        "fluid:gtceu:gamma_state_void_sludge",
+        "fluid:gtceu:zeta_state_void_residue",
+        "fluid:gtceu:zeta_state_void_sludge"
+    ]
+}

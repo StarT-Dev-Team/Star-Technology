@@ -1,0 +1,12 @@
+{
+    "id": "start:microfluidic_flow_valve",
+    "name": "Microfluidic Flow Valves",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ruined_microfluidic_flow_valve",
+        "item:kubejs:uev_microfluidic_flow_valve",
+        "item:kubejs:uhv_microfluidic_flow_valve",
+        "item:kubejs:uiv_microfluidic_flow_valve"
+    ]
+}

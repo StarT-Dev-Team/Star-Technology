@@ -1,0 +1,12 @@
+{
+    "id": "start:coordinate_crystals",
+    "name": "Coordinate Crystals",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:abydos_coordinate_crystal",
+        "item:kubejs:coordinate_crystal",
+        "item:kubejs:end_coordinate_crystal",
+        "item:kubejs:nether_coordinate_crystal"
+    ]
+}

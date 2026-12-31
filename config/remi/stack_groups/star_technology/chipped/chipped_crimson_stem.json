@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_crimson_stem",
+    "name": "Chipped Crimson Stem",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:crimson_stem"
+    ],
+    "exclusions": [
+        "item:minecraft:crimson_stem"
+    ]
+}

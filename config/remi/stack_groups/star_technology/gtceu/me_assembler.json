@@ -1,0 +1,19 @@
+{
+    "id": "start:me_assembler",
+    "name": "ME Assemblers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_me_assembler",
+        "item:gtceu:hv_me_assembler",
+        "item:gtceu:iv_me_assembler",
+        "item:gtceu:luv_me_assembler",
+        "item:gtceu:lv_me_assembler",
+        "item:gtceu:mv_me_assembler",
+        "item:gtceu:uev_me_assembler",
+        "item:gtceu:uhv_me_assembler",
+        "item:gtceu:uiv_me_assembler",
+        "item:gtceu:uv_me_assembler",
+        "item:gtceu:zpm_me_assembler"
+    ]
+}

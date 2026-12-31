@@ -1,0 +1,7 @@
+{
+    "id": "start:ultradense_plates",
+    "name": "Ultradense Plates",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_ultradense_plate"
+}

@@ -1,0 +1,19 @@
+{
+    "id": "start:chemical_reactor",
+    "name": "Chemical Reactors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_chemical_reactor",
+        "item:gtceu:hv_chemical_reactor",
+        "item:gtceu:iv_chemical_reactor",
+        "item:gtceu:luv_chemical_reactor",
+        "item:gtceu:lv_chemical_reactor",
+        "item:gtceu:mv_chemical_reactor",
+        "item:gtceu:uev_chemical_reactor",
+        "item:gtceu:uhv_chemical_reactor",
+        "item:gtceu:uiv_chemical_reactor",
+        "item:gtceu:uv_chemical_reactor",
+        "item:gtceu:zpm_chemical_reactor"
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "id": "start:dissolved_fruits",
+    "name": "Dissolved Fruits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:start_core:dissolved_barite_fruit",
+        "fluid:start_core:dissolved_beryllium_fruit",
+        "fluid:start_core:dissolved_bornite_fruit",
+        "fluid:start_core:dissolved_cassiterite_fruit",
+        "fluid:start_core:dissolved_chalcopyrite_fruit",
+        "fluid:start_core:dissolved_debris",
+        "fluid:start_core:dissolved_ender_air_fruit",
+        "fluid:start_core:dissolved_naquadah",
+        "fluid:start_core:dissolved_nether_air_fruit",
+        "fluid:start_core:dissolved_pollucite_fruit",
+        "fluid:start_core:dissolved_tantalite_fruit",
+        "fluid:start_core:dissolved_zavaritskite_fruit"
+    ]
+}

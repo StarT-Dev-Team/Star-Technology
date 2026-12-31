@@ -1,0 +1,19 @@
+{
+    "id": "start:pulverizer",
+    "name": "Pulverizers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_pulverizer",
+        "item:gtceu:hv_pulverizer",
+        "item:gtceu:iv_pulverizer",
+        "item:gtceu:luv_pulverizer",
+        "item:gtceu:lv_pulverizer",
+        "item:gtceu:mv_pulverizer",
+        "item:gtceu:uev_pulverizer",
+        "item:gtceu:uhv_pulverizer",
+        "item:gtceu:uiv_pulverizer",
+        "item:gtceu:uv_pulverizer",
+        "item:gtceu:zpm_pulverizer"
+    ]
+}

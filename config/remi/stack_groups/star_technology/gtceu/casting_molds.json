@@ -1,0 +1,26 @@
+{
+    "id": "start:casting_molds",
+    "name": "Casting Molds",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:anvil_casting_mold",
+        "item:gtceu:ball_casting_mold",
+        "item:gtceu:block_casting_mold",
+        "item:gtceu:bottle_casting_mold",
+        "item:gtceu:cylinder_casting_mold",
+        "item:gtceu:gear_casting_mold",
+        "item:gtceu:huge_pipe_casting_mold",
+        "item:gtceu:ingot_casting_mold",
+        "item:gtceu:large_pipe_casting_mold",
+        "item:gtceu:name_casting_mold",
+        "item:gtceu:normal_pipe_casting_mold",
+        "item:gtceu:nugget_casting_mold",
+        "item:gtceu:pill_casting_mold",
+        "item:gtceu:plate_casting_mold",
+        "item:gtceu:rotor_casting_mold",
+        "item:gtceu:small_gear_casting_mold",
+        "item:gtceu:small_pipe_casting_mold",
+        "item:gtceu:tiny_pipe_casting_mold"
+    ]
+}

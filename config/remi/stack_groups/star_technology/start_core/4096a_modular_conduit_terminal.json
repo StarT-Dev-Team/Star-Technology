@@ -1,0 +1,19 @@
+{
+    "id": "start:4096a_modular_conduit_terminal",
+    "name": "4096A Modular Conduit Terminals",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_4096a_modular_conduit_terminal",
+        "item:start_core:iv_4096a_modular_conduit_terminal",
+        "item:start_core:luv_4096a_modular_conduit_terminal",
+        "item:start_core:max_4096a_modular_conduit_terminal",
+        "item:start_core:opv_4096a_modular_conduit_terminal",
+        "item:start_core:uev_4096a_modular_conduit_terminal",
+        "item:start_core:uhv_4096a_modular_conduit_terminal",
+        "item:start_core:uiv_4096a_modular_conduit_terminal",
+        "item:start_core:uv_4096a_modular_conduit_terminal",
+        "item:start_core:uxv_4096a_modular_conduit_terminal",
+        "item:start_core:zpm_4096a_modular_conduit_terminal"
+    ]
+}

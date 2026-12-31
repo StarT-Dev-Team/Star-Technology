@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_stripped_birch_log",
+    "name": "Chipped Stripped Birch Log",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:stripped_birch_log"
+    ],
+    "exclusions": [
+        "item:minecraft:stripped_birch_log"
+    ]
+}

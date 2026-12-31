@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_black_carpet",
+    "name": "Chipped Black Carpet",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:black_carpet"
+    ],
+    "exclusions": [
+        "item:minecraft:black_carpet"
+    ]
+}

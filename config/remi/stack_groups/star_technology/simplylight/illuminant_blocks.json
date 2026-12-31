@@ -1,0 +1,24 @@
+{
+    "id": "start:illuminant_blocks",
+    "name": "Illuminant Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:simplylight:illuminant_black_block",
+        "item:simplylight:illuminant_block",
+        "item:simplylight:illuminant_blue_block",
+        "item:simplylight:illuminant_brown_block",
+        "item:simplylight:illuminant_cyan_block",
+        "item:simplylight:illuminant_gray_block",
+        "item:simplylight:illuminant_green_block",
+        "item:simplylight:illuminant_light_blue_block",
+        "item:simplylight:illuminant_light_gray_block",
+        "item:simplylight:illuminant_lime_block",
+        "item:simplylight:illuminant_magenta_block",
+        "item:simplylight:illuminant_orange_block",
+        "item:simplylight:illuminant_pink_block",
+        "item:simplylight:illuminant_purple_block",
+        "item:simplylight:illuminant_red_block",
+        "item:simplylight:illuminant_yellow_block"
+    ]
+}

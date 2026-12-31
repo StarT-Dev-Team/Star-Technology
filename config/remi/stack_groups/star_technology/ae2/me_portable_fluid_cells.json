@@ -1,0 +1,18 @@
+{
+    "id": "start:me_portable_fluid_cells",
+    "name": "ME Portable Fluid Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:portable_fluid_cell_16k",
+        "item:ae2:portable_fluid_cell_1k",
+        "item:ae2:portable_fluid_cell_256k",
+        "item:ae2:portable_fluid_cell_4k",
+        "item:ae2:portable_fluid_cell_64k",
+        "item:megacells:portable_fluid_cell_16m",
+        "item:megacells:portable_fluid_cell_1m",
+        "item:megacells:portable_fluid_cell_256m",
+        "item:megacells:portable_fluid_cell_4m",
+        "item:megacells:portable_fluid_cell_64m"
+    ]
+}

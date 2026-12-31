@@ -1,0 +1,26 @@
+{
+    "id": "start:overcharged_unstable_powders",
+    "name": "Overcharged Unstable Powders",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:overcharged_unstable_adamantine_powder_dust",
+        "item:start_core:overcharged_unstable_ancient_netherite_powder_dust",
+        "item:start_core:overcharged_unstable_atomic_nether_sludge_powder_dust",
+        "item:start_core:overcharged_unstable_calamatium_powder_dust",
+        "item:start_core:overcharged_unstable_celestine_powder_dust",
+        "item:start_core:overcharged_unstable_crookesite_powder_dust",
+        "item:start_core:overcharged_unstable_einsteinium_253_powder_dust",
+        "item:start_core:overcharged_unstable_estalt_powder_dust",
+        "item:start_core:overcharged_unstable_fermium_powder_dust",
+        "item:start_core:overcharged_unstable_isovol_powder_dust",
+        "item:start_core:overcharged_unstable_kitkaite_powder_dust",
+        "item:start_core:overcharged_unstable_lautarite_powder_dust",
+        "item:start_core:overcharged_unstable_mythril_powder_dust",
+        "item:start_core:overcharged_unstable_neptunium_powder_dust",
+        "item:start_core:overcharged_unstable_plutonium_241_powder_dust",
+        "item:start_core:overcharged_unstable_titanite_powder_dust",
+        "item:start_core:overcharged_unstable_xenotime_powder_dust",
+        "item:start_core:overcharged_unstable_zapolite_powder_dust"
+    ]
+}

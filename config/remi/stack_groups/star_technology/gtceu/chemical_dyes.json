@@ -1,0 +1,24 @@
+{
+    "id": "start:chemical_dyes",
+    "name": "Chemical Dyes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:chemical_black_dye",
+        "item:gtceu:chemical_blue_dye",
+        "item:gtceu:chemical_brown_dye",
+        "item:gtceu:chemical_cyan_dye",
+        "item:gtceu:chemical_gray_dye",
+        "item:gtceu:chemical_green_dye",
+        "item:gtceu:chemical_light_blue_dye",
+        "item:gtceu:chemical_light_gray_dye",
+        "item:gtceu:chemical_lime_dye",
+        "item:gtceu:chemical_magenta_dye",
+        "item:gtceu:chemical_orange_dye",
+        "item:gtceu:chemical_pink_dye",
+        "item:gtceu:chemical_purple_dye",
+        "item:gtceu:chemical_red_dye",
+        "item:gtceu:chemical_white_dye",
+        "item:gtceu:chemical_yellow_dye"
+    ]
+}

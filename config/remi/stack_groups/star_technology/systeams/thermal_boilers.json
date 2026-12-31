@@ -1,0 +1,11 @@
+{
+    "id": "start:thermal_boilers",
+    "name": "Thermal Boilers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:systeams:compression_boiler",
+        "item:systeams:lapidary_boiler",
+        "item:systeams:stirling_boiler"
+    ]
+}

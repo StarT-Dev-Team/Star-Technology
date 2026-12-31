@@ -1,0 +1,19 @@
+{
+    "id": "start:lathe",
+    "name": "Lathes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_lathe",
+        "item:gtceu:hv_lathe",
+        "item:gtceu:iv_lathe",
+        "item:gtceu:luv_lathe",
+        "item:gtceu:lv_lathe",
+        "item:gtceu:mv_lathe",
+        "item:gtceu:uev_lathe",
+        "item:gtceu:uhv_lathe",
+        "item:gtceu:uiv_lathe",
+        "item:gtceu:uv_lathe",
+        "item:gtceu:zpm_lathe"
+    ]
+}

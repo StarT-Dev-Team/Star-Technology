@@ -1,0 +1,19 @@
+{
+    "id": "start:compressor",
+    "name": "Compressors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_compressor",
+        "item:gtceu:hv_compressor",
+        "item:gtceu:iv_compressor",
+        "item:gtceu:luv_compressor",
+        "item:gtceu:lv_compressor",
+        "item:gtceu:mv_compressor",
+        "item:gtceu:uev_compressor",
+        "item:gtceu:uhv_compressor",
+        "item:gtceu:uiv_compressor",
+        "item:gtceu:uv_compressor",
+        "item:gtceu:zpm_compressor"
+    ]
+}

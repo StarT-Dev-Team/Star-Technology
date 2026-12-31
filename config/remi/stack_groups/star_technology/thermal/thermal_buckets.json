@@ -1,0 +1,12 @@
+{
+    "id": "start:thermal_buckets",
+    "name": "Thermal Fluid Buckets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:ender_bucket",
+        "item:thermal:latex_bucket",
+        "item:thermal:resin_bucket",
+        "item:thermal:sap_bucket"
+    ]
+}

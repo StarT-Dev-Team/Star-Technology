@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_mushroom_stem",
+    "name": "Chipped Mushroom Stem",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:mushroom_stem"
+    ],
+    "exclusions": [
+        "item:minecraft:mushroom_stem"
+    ]
+}

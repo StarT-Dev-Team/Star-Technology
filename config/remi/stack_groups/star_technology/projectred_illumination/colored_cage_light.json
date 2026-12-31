@@ -1,0 +1,24 @@
+{
+    "id": "start:colored_cage_light",
+    "name": "Colored Cage Lights",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:projectred_illumination:black_cage_light",
+        "item:projectred_illumination:blue_cage_light",
+        "item:projectred_illumination:brown_cage_light",
+        "item:projectred_illumination:cyan_cage_light",
+        "item:projectred_illumination:gray_cage_light",
+        "item:projectred_illumination:green_cage_light",
+        "item:projectred_illumination:light_blue_cage_light",
+        "item:projectred_illumination:light_gray_cage_light",
+        "item:projectred_illumination:lime_cage_light",
+        "item:projectred_illumination:magenta_cage_light",
+        "item:projectred_illumination:orange_cage_light",
+        "item:projectred_illumination:pink_cage_light",
+        "item:projectred_illumination:purple_cage_light",
+        "item:projectred_illumination:red_cage_light",
+        "item:projectred_illumination:white_cage_light",
+        "item:projectred_illumination:yellow_cage_light"
+    ]
+}

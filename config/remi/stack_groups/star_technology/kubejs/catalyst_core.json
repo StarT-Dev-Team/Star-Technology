@@ -1,0 +1,12 @@
+{
+    "id": "start:catalyst_core",
+    "name": "Catalyst Cores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ruined_catalyst_core",
+        "item:kubejs:uev_catalyst_core",
+        "item:kubejs:uhv_catalyst_core",
+        "item:kubejs:uiv_catalyst_core"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_jack_o_lantern",
+    "name": "Chipped Jack O Lantern",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:jack_o_lantern"
+    ],
+    "exclusions": [
+        "item:minecraft:jack_o_lantern"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "id": "start:heated_fruit_mixtures",
+    "name": "Heated Fruit Mixtures",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:start_core:heated_basalz_fruit_mixture",
+        "fluid:start_core:heated_bastnasite_fruit_mixture",
+        "fluid:start_core:heated_bauxite_fruit_mixture",
+        "fluid:start_core:heated_blaze_fruit_mixture",
+        "fluid:start_core:heated_blitz_fruit_mixture",
+        "fluid:start_core:heated_blizz_fruit_mixture",
+        "fluid:start_core:heated_cooperite_fruit_mixture",
+        "fluid:start_core:heated_ilmenite_fruit_mixture",
+        "fluid:start_core:heated_molybdenite_fruit_mixture",
+        "fluid:start_core:heated_pitchblende_fruit_mixture",
+        "fluid:start_core:heated_tungstate_fruit_mixture"
+    ]
+}

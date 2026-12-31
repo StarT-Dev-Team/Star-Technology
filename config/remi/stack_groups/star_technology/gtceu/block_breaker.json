@@ -1,0 +1,12 @@
+{
+    "id": "start:block_breaker",
+    "name": "Block Breakers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_block_breaker",
+        "item:gtceu:hv_block_breaker",
+        "item:gtceu:lv_block_breaker",
+        "item:gtceu:mv_block_breaker"
+    ]
+}

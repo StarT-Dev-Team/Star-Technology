@@ -1,0 +1,21 @@
+{
+    "id": "start:crucibles",
+    "name": "Crucibles",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:exnihilosequentia:acacia_crucible",
+        "item:exnihilosequentia:bamboo_crucible",
+        "item:exnihilosequentia:birch_crucible",
+        "item:exnihilosequentia:cherry_crucible",
+        "item:exnihilosequentia:crimson_crucible",
+        "item:exnihilosequentia:dark_oak_crucible",
+        "item:exnihilosequentia:fired_crucible",
+        "item:exnihilosequentia:jungle_crucible",
+        "item:exnihilosequentia:mangrove_crucible",
+        "item:exnihilosequentia:oak_crucible",
+        "item:exnihilosequentia:spruce_crucible",
+        "item:exnihilosequentia:unfired_crucible",
+        "item:exnihilosequentia:warped_crucible"
+    ]
+}

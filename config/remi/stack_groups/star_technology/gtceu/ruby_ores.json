@@ -1,0 +1,19 @@
+{
+    "id": "start:ruby_ores",
+    "name": "Ruby Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_ruby_ore",
+        "item:gtceu:blackstone_ruby_ore",
+        "item:gtceu:endstone_ruby_ore",
+        "item:gtceu:gravel_ruby_ore",
+        "item:gtceu:marble_ruby_ore",
+        "item:gtceu:netherrack_ruby_ore",
+        "item:gtceu:red_granite_ruby_ore",
+        "item:gtceu:red_sand_ruby_ore",
+        "item:gtceu:sand_ruby_ore",
+        "item:gtceu:tuff_ruby_ore",
+        "item:thermal:deepslate_ruby_ore"
+    ]
+}

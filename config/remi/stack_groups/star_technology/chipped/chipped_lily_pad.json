@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_lily_pad",
+    "name": "Chipped Lily Pad",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:lily_pad"
+    ],
+    "exclusions": [
+        "item:minecraft:lily_pad"
+    ]
+}

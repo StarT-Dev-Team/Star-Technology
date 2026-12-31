@@ -1,0 +1,12 @@
+{
+    "id": "start:quantum_circuits",
+    "name": "Quantum Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:quantum_processor",
+        "item:gtceu:quantum_processor_assembly",
+        "item:gtceu:quantum_processor_computer",
+        "item:gtceu:quantum_processor_mainframe"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:minecraft_leather_armor",
+    "name": "Leather Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:minecraft:leather_boots",
+        "item:minecraft:leather_chestplate",
+        "item:minecraft:leather_helmet",
+        "item:minecraft:leather_leggings"
+    ]
+}

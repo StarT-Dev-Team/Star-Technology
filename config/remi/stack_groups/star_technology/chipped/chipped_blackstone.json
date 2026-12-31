@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_blackstone",
+    "name": "Chipped Blackstone",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:blackstone"
+    ],
+    "exclusions": [
+        "item:minecraft:blackstone"
+    ]
+}

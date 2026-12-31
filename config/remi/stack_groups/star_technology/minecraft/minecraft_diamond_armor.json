@@ -1,0 +1,12 @@
+{
+    "id": "start:minecraft_diamond_armor",
+    "name": "Diamond Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:minecraft:diamond_boots",
+        "item:minecraft:diamond_chestplate",
+        "item:minecraft:diamond_helmet",
+        "item:minecraft:diamond_leggings"
+    ]
+}

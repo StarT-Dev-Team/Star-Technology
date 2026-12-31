@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_gold_block",
+    "name": "Chipped Gold Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:gold_block"
+    ],
+    "exclusions": [
+        "item:minecraft:gold_block"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "id": "start:xychorium_storage_blocks",
+    "name": "Xychorium Storage Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:xychorium_storage_blue",
+        "item:xycraft_world:xychorium_storage_dark",
+        "item:xycraft_world:xychorium_storage_green",
+        "item:xycraft_world:xychorium_storage_light",
+        "item:xycraft_world:xychorium_storage_red"
+    ]
+}

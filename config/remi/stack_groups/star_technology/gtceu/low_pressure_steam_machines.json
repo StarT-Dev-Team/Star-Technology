@@ -1,0 +1,19 @@
+{
+    "id": "start:low_pressure_steam_machines",
+    "name": "Low Pressure Steam Machines",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:lp_steam_alloy_smelter",
+        "item:gtceu:lp_steam_compressor",
+        "item:gtceu:lp_steam_extractor",
+        "item:gtceu:lp_steam_forge_hammer",
+        "item:gtceu:lp_steam_furnace",
+        "item:gtceu:lp_steam_liquid_boiler",
+        "item:gtceu:lp_steam_macerator",
+        "item:gtceu:lp_steam_miner",
+        "item:gtceu:lp_steam_rock_crusher",
+        "item:gtceu:lp_steam_solar_boiler",
+        "item:gtceu:lp_steam_solid_boiler"
+    ]
+}

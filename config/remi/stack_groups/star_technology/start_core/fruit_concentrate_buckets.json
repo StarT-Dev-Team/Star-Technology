@@ -1,0 +1,19 @@
+{
+    "id": "start:fruit_concentrate_buckets",
+    "name": "Fruit Concentrate Buckets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:basalz_fruit_concentrate_bucket",
+        "item:start_core:bastnasite_fruit_concentrate_bucket",
+        "item:start_core:bauxite_fruit_concentrate_bucket",
+        "item:start_core:blaze_fruit_concentrate_bucket",
+        "item:start_core:blitz_fruit_concentrate_bucket",
+        "item:start_core:blizz_fruit_concentrate_bucket",
+        "item:start_core:cooperite_fruit_concentrate_bucket",
+        "item:start_core:ilmenite_fruit_concentrate_bucket",
+        "item:start_core:molybdenite_fruit_concentrate_bucket",
+        "item:start_core:pitchblende_fruit_concentrate_bucket",
+        "item:start_core:tungstate_fruit_concentrate_bucket"
+    ]
+}

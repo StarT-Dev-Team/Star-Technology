@@ -1,0 +1,13 @@
+{
+    "id": "start:maintenance_hatches",
+    "name": "Maintenance Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:auto_maintenance_hatch",
+        "item:gtceu:cleaning_maintenance_hatch",
+        "item:gtceu:configurable_maintenance_hatch",
+        "item:gtceu:maintenance_hatch",
+        "item:start_core:sterile_cleaning_maintenance_hatch"
+    ]
+}

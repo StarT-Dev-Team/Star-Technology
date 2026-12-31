@@ -1,0 +1,19 @@
+{
+    "id": "start:fluid_heater",
+    "name": "Fluid Heaters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_fluid_heater",
+        "item:gtceu:hv_fluid_heater",
+        "item:gtceu:iv_fluid_heater",
+        "item:gtceu:luv_fluid_heater",
+        "item:gtceu:lv_fluid_heater",
+        "item:gtceu:mv_fluid_heater",
+        "item:gtceu:uev_fluid_heater",
+        "item:gtceu:uhv_fluid_heater",
+        "item:gtceu:uiv_fluid_heater",
+        "item:gtceu:uv_fluid_heater",
+        "item:gtceu:zpm_fluid_heater"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "id": "start:coal_ores",
+    "name": "Coal Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_coal_ore",
+        "item:gtceu:blackstone_coal_ore",
+        "item:gtceu:coal_ore",
+        "item:gtceu:deepslate_coal_ore",
+        "item:gtceu:endstone_coal_ore",
+        "item:gtceu:gravel_coal_ore",
+        "item:gtceu:marble_coal_ore",
+        "item:gtceu:netherrack_coal_ore",
+        "item:gtceu:red_granite_coal_ore",
+        "item:gtceu:red_sand_coal_ore",
+        "item:gtceu:sand_coal_ore",
+        "item:gtceu:tuff_coal_ore",
+        "item:minecraft:coal_ore",
+        "item:minecraft:deepslate_coal_ore"
+    ]
+}

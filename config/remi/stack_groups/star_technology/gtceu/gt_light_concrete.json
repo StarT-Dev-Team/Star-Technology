@@ -1,0 +1,22 @@
+{
+    "id": "start:gt_light_concrete",
+    "name": "Light Concrete Variants",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:chiseled_light_concrete",
+        "item:gtceu:cracked_light_concrete_bricks",
+        "item:gtceu:light_concrete",
+        "item:gtceu:light_concrete_bricks",
+        "item:gtceu:light_concrete_cobblestone",
+        "item:gtceu:light_concrete_small_tile",
+        "item:gtceu:light_concrete_tile",
+        "item:gtceu:light_concrete_windmill_a",
+        "item:gtceu:light_concrete_windmill_b",
+        "item:gtceu:mossy_light_concrete_bricks",
+        "item:gtceu:mossy_light_concrete_cobblestone",
+        "item:gtceu:polished_light_concrete",
+        "item:gtceu:small_light_concrete_bricks",
+        "item:gtceu:square_light_concrete_bricks"
+    ]
+}

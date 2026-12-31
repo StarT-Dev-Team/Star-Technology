@@ -1,0 +1,12 @@
+{
+    "id": "start:gt_nanomuscle_armor",
+    "name": "Nanomuscle Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:nanomuscle_boots",
+        "item:gtceu:nanomuscle_chestplate",
+        "item:gtceu:nanomuscle_helmet",
+        "item:gtceu:nanomuscle_leggings"
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": "start:wide_gauge_tracks",
+    "name": "Wide Gauge Tracks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:railways:track_acacia_wide",
+        "item:railways:track_bamboo_wide",
+        "item:railways:track_birch_wide",
+        "item:railways:track_blackstone_wide",
+        "item:railways:track_cherry_wide",
+        "item:railways:track_create_andesite_wide",
+        "item:railways:track_crimson_wide",
+        "item:railways:track_dark_oak_wide",
+        "item:railways:track_ender_wide",
+        "item:railways:track_jungle_wide",
+        "item:railways:track_mangrove_wide",
+        "item:railways:track_oak_wide",
+        "item:railways:track_spruce_wide",
+        "item:railways:track_stripped_bamboo_wide",
+        "item:railways:track_tieless_wide",
+        "item:railways:track_warped_wide"
+    ]
+}

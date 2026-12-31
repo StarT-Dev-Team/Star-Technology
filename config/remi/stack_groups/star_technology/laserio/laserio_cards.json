@@ -1,0 +1,12 @@
+{
+    "id": "start:laserio_cards",
+    "name": "LaserIO Cards",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:laserio:card_energy",
+        "item:laserio:card_fluid",
+        "item:laserio:card_item",
+        "item:laserio:card_redstone"
+    ]
+}

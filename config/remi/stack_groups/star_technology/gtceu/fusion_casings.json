@@ -1,0 +1,14 @@
+{
+    "id": "start:fusion_casings",
+    "name": "Fusion Casings",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:fusion_casing",
+        "item:gtceu:fusion_casing_mk2",
+        "item:gtceu:fusion_casing_mk3",
+        "item:start_core:auxiliary_boosted_fusion_casing_mk1",
+        "item:start_core:auxiliary_boosted_fusion_casing_mk2",
+        "item:start_core:fusion_casing_mk4"
+    ]
+}

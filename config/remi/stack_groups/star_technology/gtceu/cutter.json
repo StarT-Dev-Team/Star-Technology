@@ -1,0 +1,19 @@
+{
+    "id": "start:cutter",
+    "name": "Cutters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_cutter",
+        "item:gtceu:hv_cutter",
+        "item:gtceu:iv_cutter",
+        "item:gtceu:luv_cutter",
+        "item:gtceu:lv_cutter",
+        "item:gtceu:mv_cutter",
+        "item:gtceu:uev_cutter",
+        "item:gtceu:uhv_cutter",
+        "item:gtceu:uiv_cutter",
+        "item:gtceu:uv_cutter",
+        "item:gtceu:zpm_cutter"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_cherry_planks",
+    "name": "Chipped Cherry Planks",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:cherry_planks"
+    ],
+    "exclusions": [
+        "item:minecraft:cherry_planks"
+    ]
+}

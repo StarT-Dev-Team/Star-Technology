@@ -1,0 +1,15 @@
+{
+    "id": "start:wild_crops",
+    "name": "Wild Crops",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:farmersdelight:wild_beetroots",
+        "item:farmersdelight:wild_cabbages",
+        "item:farmersdelight:wild_carrots",
+        "item:farmersdelight:wild_onions",
+        "item:farmersdelight:wild_potatoes",
+        "item:farmersdelight:wild_rice",
+        "item:farmersdelight:wild_tomatoes"
+    ]
+}

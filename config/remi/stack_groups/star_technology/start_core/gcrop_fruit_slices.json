@@ -1,0 +1,7 @@
+{
+    "id": "start:gcrop_fruit_slices",
+    "name": "GCrop Fruit Slices",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:start_core:.+_fruit_slice"
+}

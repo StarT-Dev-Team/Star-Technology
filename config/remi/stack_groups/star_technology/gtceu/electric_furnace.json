@@ -1,0 +1,19 @@
+{
+    "id": "start:electric_furnace",
+    "name": "Electric Furnaces",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_electric_furnace",
+        "item:gtceu:hv_electric_furnace",
+        "item:gtceu:iv_electric_furnace",
+        "item:gtceu:luv_electric_furnace",
+        "item:gtceu:lv_electric_furnace",
+        "item:gtceu:mv_electric_furnace",
+        "item:gtceu:uev_electric_furnace",
+        "item:gtceu:uhv_electric_furnace",
+        "item:gtceu:uiv_electric_furnace",
+        "item:gtceu:uv_electric_furnace",
+        "item:gtceu:zpm_electric_furnace"
+    ]
+}

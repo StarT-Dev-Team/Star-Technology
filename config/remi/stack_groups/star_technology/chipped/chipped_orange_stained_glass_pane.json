@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_orange_stained_glass_pane",
+    "name": "Chipped Orange Stained Glass Pane",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:orange_stained_glass_pane"
+    ],
+    "exclusions": [
+        "item:minecraft:orange_stained_glass_pane"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:minecraft_netherite_armor",
+    "name": "Netherite Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:minecraft:netherite_boots",
+        "item:minecraft:netherite_chestplate",
+        "item:minecraft:netherite_helmet",
+        "item:minecraft:netherite_leggings"
+    ]
+}

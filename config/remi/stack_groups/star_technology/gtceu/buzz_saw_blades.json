@@ -1,0 +1,7 @@
+{
+    "id": "start:buzz_saw_blades",
+    "name": "Buzz Saw Blades",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_buzz_saw_blade"
+}

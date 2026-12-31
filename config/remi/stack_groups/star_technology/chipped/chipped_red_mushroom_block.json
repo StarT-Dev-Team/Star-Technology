@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_red_mushroom_block",
+    "name": "Chipped Red Mushroom Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:red_mushroom_block"
+    ],
+    "exclusions": [
+        "item:minecraft:red_mushroom_block"
+    ]
+}

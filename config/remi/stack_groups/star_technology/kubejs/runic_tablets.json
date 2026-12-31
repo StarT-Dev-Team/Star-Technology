@@ -1,0 +1,15 @@
+{
+    "id": "start:runic_tablets",
+    "name": "Runic Tablets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:runic_tablet_1",
+        "item:kubejs:runic_tablet_2",
+        "item:kubejs:runic_tablet_3",
+        "item:kubejs:runic_tablet_4",
+        "item:kubejs:runic_tablet_5",
+        "item:kubejs:runic_tablet_6",
+        "item:kubejs:runic_tablet_complete"
+    ]
+}

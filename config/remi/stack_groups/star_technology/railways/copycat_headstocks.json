@@ -1,0 +1,15 @@
+{
+    "id": "start:copycat_headstocks",
+    "name": "Copycat Headstocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:railways:copycat_headstock",
+        "item:railways:copycat_headstock_buffer",
+        "item:railways:copycat_headstock_knuckle_coupler",
+        "item:railways:copycat_headstock_link_and_pin",
+        "item:railways:copycat_headstock_link_and_pin_linkless",
+        "item:railways:copycat_headstock_screwlink_coupler",
+        "item:railways:copycat_headstock_split_knuckle_coupler"
+    ]
+}

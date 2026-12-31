@@ -1,0 +1,26 @@
+{
+    "id": "start:rechiseled_spruce_window",
+    "name": "Rechiseled Spruce Window",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:spruce_window_bars",
+        "item:rechiseledcreate:spruce_window_bars_connecting",
+        "item:rechiseledcreate:spruce_window_covered",
+        "item:rechiseledcreate:spruce_window_covered_connecting",
+        "item:rechiseledcreate:spruce_window_diagonal",
+        "item:rechiseledcreate:spruce_window_diagonal_connecting",
+        "item:rechiseledcreate:spruce_window_large",
+        "item:rechiseledcreate:spruce_window_large_connecting",
+        "item:rechiseledcreate:spruce_window_panes",
+        "item:rechiseledcreate:spruce_window_panes_connecting",
+        "item:rechiseledcreate:spruce_window_rounded",
+        "item:rechiseledcreate:spruce_window_rounded_connecting",
+        "item:rechiseledcreate:spruce_window_slim",
+        "item:rechiseledcreate:spruce_window_slim_connecting",
+        "item:rechiseledcreate:spruce_window_swirling",
+        "item:rechiseledcreate:spruce_window_swirling_connecting",
+        "item:rechiseledcreate:spruce_window_tiles",
+        "item:rechiseledcreate:spruce_window_tiles_connecting"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_nickel_blocks",
+    "name": "Chisel Nickel Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_nickel_bolted",
+        "item:chisel_chipped_integration:metal_nickel_caution",
+        "item:chisel_chipped_integration:metal_nickel_egregious",
+        "item:chisel_chipped_integration:metal_nickel_industrial_relic",
+        "item:chisel_chipped_integration:metal_nickel_scaffold",
+        "item:chisel_chipped_integration:metal_nickel_shipping_crate",
+        "item:chisel_chipped_integration:metal_nickel_thermal"
+    ]
+}

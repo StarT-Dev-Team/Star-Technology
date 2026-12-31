@@ -1,0 +1,11 @@
+{
+    "id": "start:hell_forge_catalysts",
+    "name": "Hell Forge Catalysts",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:abyssal_catalyst",
+        "item:kubejs:ascendant_catalyst",
+        "item:kubejs:infernal_catalyst"
+    ]
+}

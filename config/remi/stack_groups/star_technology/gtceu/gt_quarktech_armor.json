@@ -1,0 +1,12 @@
+{
+    "id": "start:gt_quarktech_armor",
+    "name": "Quarktech Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:quarktech_boots",
+        "item:gtceu:quarktech_chestplate",
+        "item:gtceu:quarktech_helmet",
+        "item:gtceu:quarktech_leggings"
+    ]
+}

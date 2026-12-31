@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_sea_lantern",
+    "name": "Chipped Sea Lantern",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:sea_lantern"
+    ],
+    "exclusions": [
+        "item:minecraft:sea_lantern"
+    ]
+}

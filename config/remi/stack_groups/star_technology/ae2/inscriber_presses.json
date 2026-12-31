@@ -1,0 +1,14 @@
+{
+    "id": "start:inscriber_presses",
+    "name": "Inscriber Presses",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:calculation_processor_press",
+        "item:ae2:engineering_processor_press",
+        "item:ae2:logic_processor_press",
+        "item:ae2:name_press",
+        "item:ae2:silicon_press",
+        "item:megacells:accumulation_processor_press"
+    ]
+}

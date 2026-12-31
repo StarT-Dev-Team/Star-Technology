@@ -1,0 +1,12 @@
+{
+    "id": "start:super_magnetic_core",
+    "name": "Super Magnetic Cores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ruined_super_magnetic_core",
+        "item:kubejs:uev_super_magnetic_core",
+        "item:kubejs:uhv_super_magnetic_core",
+        "item:kubejs:uiv_super_magnetic_core"
+    ]
+}

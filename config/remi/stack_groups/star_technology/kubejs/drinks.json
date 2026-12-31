@@ -1,0 +1,14 @@
+{
+    "id": "start:drinks",
+    "name": "Drinks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:apple_cider",
+        "item:kubejs:berry_wine",
+        "item:kubejs:carrot_ale",
+        "item:kubejs:sake",
+        "item:kubejs:sweetcorn_beer",
+        "item:kubejs:wheat_kvass"
+    ]
+}

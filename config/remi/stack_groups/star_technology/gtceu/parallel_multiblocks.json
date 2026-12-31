@@ -1,0 +1,30 @@
+{
+    "id": "start:parallel_multiblocks",
+    "name": "Parallel Multiblocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:large_arc_smelter",
+        "item:gtceu:large_assembler",
+        "item:gtceu:large_autoclave",
+        "item:gtceu:large_brewer",
+        "item:gtceu:large_centrifuge",
+        "item:gtceu:large_chemical_bath",
+        "item:gtceu:large_circuit_assembler",
+        "item:gtceu:large_cutter",
+        "item:gtceu:large_distillery",
+        "item:gtceu:large_electrolyzer",
+        "item:gtceu:large_electromagnet",
+        "item:gtceu:large_engraving_laser",
+        "item:gtceu:large_extractor",
+        "item:gtceu:large_extruder",
+        "item:gtceu:large_maceration_tower",
+        "item:gtceu:large_material_press",
+        "item:gtceu:large_mixer",
+        "item:gtceu:large_packer",
+        "item:gtceu:large_sifting_funnel",
+        "item:gtceu:large_solidifier",
+        "item:gtceu:large_wiremill",
+        "item:gtceu:mega_vacuum_freezer"
+    ]
+}

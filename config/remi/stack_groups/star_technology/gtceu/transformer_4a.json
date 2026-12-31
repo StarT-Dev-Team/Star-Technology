@@ -1,0 +1,22 @@
+{
+    "id": "start:transformer_4a",
+    "name": "Transformers 4A",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_transformer_4a",
+        "item:gtceu:hv_transformer_4a",
+        "item:gtceu:iv_transformer_4a",
+        "item:gtceu:luv_transformer_4a",
+        "item:gtceu:lv_transformer_4a",
+        "item:gtceu:mv_transformer_4a",
+        "item:gtceu:opv_transformer_4a",
+        "item:gtceu:uev_transformer_4a",
+        "item:gtceu:uhv_transformer_4a",
+        "item:gtceu:uiv_transformer_4a",
+        "item:gtceu:ulv_transformer_4a",
+        "item:gtceu:uv_transformer_4a",
+        "item:gtceu:uxv_transformer_4a",
+        "item:gtceu:zpm_transformer_4a"
+    ]
+}

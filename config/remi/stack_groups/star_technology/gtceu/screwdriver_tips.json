@@ -1,0 +1,7 @@
+{
+    "id": "start:screwdriver_tips",
+    "name": "Screwdriver Tips",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_screwdriver_tip"
+}

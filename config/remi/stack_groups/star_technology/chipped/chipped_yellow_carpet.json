@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_yellow_carpet",
+    "name": "Chipped Yellow Carpet",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:yellow_carpet"
+    ],
+    "exclusions": [
+        "item:minecraft:yellow_carpet"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "id": "start:me_pattern_provider_upgrades",
+    "name": "ME Pattern Provider Upgrades",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:expandedae:exp2g_pattern_provider_upgrade",
+        "item:expandedae:exp_pattern_provider_upgrade",
+        "item:expandedae:ext2g_pattern_provider_upgrade",
+        "item:expandedae:ext_pattern_provider_upgrade",
+        "item:expandedae:m2g_pattern_provider_upgrade",
+        "item:expandedae:mega_pattern_provider_upgrade",
+        "item:expandedae:p2g_pattern_provider_upgrade"
+    ]
+}

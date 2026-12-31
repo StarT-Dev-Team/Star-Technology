@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_stripped_dark_oak_log",
+    "name": "Chipped Stripped Dark Oak Log",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:stripped_dark_oak_log"
+    ],
+    "exclusions": [
+        "item:minecraft:stripped_dark_oak_log"
+    ]
+}

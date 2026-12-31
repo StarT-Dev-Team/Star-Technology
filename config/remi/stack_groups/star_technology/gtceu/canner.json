@@ -1,0 +1,19 @@
+{
+    "id": "start:canner",
+    "name": "Canners",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_canner",
+        "item:gtceu:hv_canner",
+        "item:gtceu:iv_canner",
+        "item:gtceu:luv_canner",
+        "item:gtceu:lv_canner",
+        "item:gtceu:mv_canner",
+        "item:gtceu:uev_canner",
+        "item:gtceu:uhv_canner",
+        "item:gtceu:uiv_canner",
+        "item:gtceu:uv_canner",
+        "item:gtceu:zpm_canner"
+    ]
+}

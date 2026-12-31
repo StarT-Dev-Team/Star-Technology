@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_netherrack",
+    "name": "Chipped Netherrack",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:netherrack"
+    ],
+    "exclusions": [
+        "item:minecraft:netherrack"
+    ]
+}

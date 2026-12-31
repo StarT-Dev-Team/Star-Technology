@@ -1,0 +1,27 @@
+{
+    "id": "start:create_asurine",
+    "name": "Asurine Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:asurine",
+        "item:create:asurine_pillar",
+        "item:create:cut_asurine",
+        "item:create:cut_asurine_brick_slab",
+        "item:create:cut_asurine_brick_stairs",
+        "item:create:cut_asurine_brick_wall",
+        "item:create:cut_asurine_bricks",
+        "item:create:cut_asurine_slab",
+        "item:create:cut_asurine_stairs",
+        "item:create:cut_asurine_wall",
+        "item:create:layered_asurine",
+        "item:create:polished_cut_asurine",
+        "item:create:polished_cut_asurine_slab",
+        "item:create:polished_cut_asurine_stairs",
+        "item:create:polished_cut_asurine_wall",
+        "item:create:small_asurine_brick_slab",
+        "item:create:small_asurine_brick_stairs",
+        "item:create:small_asurine_brick_wall",
+        "item:create:small_asurine_bricks"
+    ]
+}

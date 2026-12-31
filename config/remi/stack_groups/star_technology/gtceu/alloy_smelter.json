@@ -1,0 +1,19 @@
+{
+    "id": "start:alloy_smelter",
+    "name": "Alloy Smelters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_alloy_smelter",
+        "item:gtceu:hv_alloy_smelter",
+        "item:gtceu:iv_alloy_smelter",
+        "item:gtceu:luv_alloy_smelter",
+        "item:gtceu:lv_alloy_smelter",
+        "item:gtceu:mv_alloy_smelter",
+        "item:gtceu:uev_alloy_smelter",
+        "item:gtceu:uhv_alloy_smelter",
+        "item:gtceu:uiv_alloy_smelter",
+        "item:gtceu:uv_alloy_smelter",
+        "item:gtceu:zpm_alloy_smelter"
+    ]
+}

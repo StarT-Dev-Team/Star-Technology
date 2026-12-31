@@ -1,0 +1,23 @@
+{
+    "id": "start:gold_ores",
+    "name": "Gold Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_gold_ore",
+        "item:gtceu:blackstone_gold_ore",
+        "item:gtceu:deepslate_gold_ore",
+        "item:gtceu:endstone_gold_ore",
+        "item:gtceu:gold_ore",
+        "item:gtceu:gravel_gold_ore",
+        "item:gtceu:marble_gold_ore",
+        "item:gtceu:netherrack_gold_ore",
+        "item:gtceu:red_granite_gold_ore",
+        "item:gtceu:red_sand_gold_ore",
+        "item:gtceu:sand_gold_ore",
+        "item:gtceu:tuff_gold_ore",
+        "item:minecraft:deepslate_gold_ore",
+        "item:minecraft:gold_ore",
+        "item:minecraft:nether_gold_ore"
+    ]
+}

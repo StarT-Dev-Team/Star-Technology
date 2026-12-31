@@ -1,0 +1,16 @@
+{
+    "id": "start:gearboxes",
+    "name": "Gearboxes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:bronze_gearbox",
+        "item:gtceu:stainless_steel_gearbox",
+        "item:gtceu:steel_gearbox",
+        "item:gtceu:titanium_gearbox",
+        "item:gtceu:tungstensteel_gearbox",
+        "item:kubejs:enriched_naquadah_gearbox",
+        "item:kubejs:nyanium_gearbox",
+        "item:kubejs:pallaridium_gearbox"
+    ]
+}

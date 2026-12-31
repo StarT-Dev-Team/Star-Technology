@@ -1,0 +1,7 @@
+{
+    "id": "start:plasmas",
+    "name": "Plasmas",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "fluid:gtceu:.+_plasma"
+}

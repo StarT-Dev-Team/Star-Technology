@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_birch_leaves",
+    "name": "Chipped Birch Leaves",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:birch_leaves"
+    ],
+    "exclusions": [
+        "item:minecraft:birch_leaves"
+    ]
+}

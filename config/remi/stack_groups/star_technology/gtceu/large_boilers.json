@@ -1,0 +1,12 @@
+{
+    "id": "start:large_boilers",
+    "name": "Large Boilers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:bronze_large_boiler",
+        "item:gtceu:steel_large_boiler",
+        "item:gtceu:titanium_large_boiler",
+        "item:gtceu:tungstensteel_large_boiler"
+    ]
+}

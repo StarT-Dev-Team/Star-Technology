@@ -1,0 +1,20 @@
+{
+    "id": "start:asg_components",
+    "name": "ASG Components",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:asg_chevron",
+        "item:kubejs:asg_computational_matrix",
+        "item:kubejs:asg_dimensional_supercomputer",
+        "item:kubejs:asg_dpu",
+        "item:kubejs:asg_energy_modulator",
+        "item:kubejs:asg_enscription_chip",
+        "item:kubejs:asg_enscription_plate",
+        "item:kubejs:asg_field_stabiliser",
+        "item:kubejs:asg_reinforced_plating",
+        "item:kubejs:asg_stargate_rod_base",
+        "item:kubejs:asg_stellar_access_point",
+        "item:kubejs:asg_stellar_dialer"
+    ]
+}

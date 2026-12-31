@@ -1,0 +1,11 @@
+{
+    "id": "start:stargates",
+    "name": "Stargates",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:sgjourney:classic_stargate",
+        "item:sgjourney:milky_way_stargate",
+        "item:sgjourney:pegasus_stargate"
+    ]
+}

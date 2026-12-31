@@ -1,0 +1,19 @@
+{
+    "id": "start:crushed_stones",
+    "name": "Crushed Stones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:exnihilosequentia:crushed_andesite",
+        "item:exnihilosequentia:crushed_basalt",
+        "item:exnihilosequentia:crushed_blackstone",
+        "item:exnihilosequentia:crushed_calcite",
+        "item:exnihilosequentia:crushed_deepslate",
+        "item:exnihilosequentia:crushed_diorite",
+        "item:exnihilosequentia:crushed_dripstone",
+        "item:exnihilosequentia:crushed_end_stone",
+        "item:exnihilosequentia:crushed_granite",
+        "item:exnihilosequentia:crushed_netherrack",
+        "item:exnihilosequentia:crushed_tuff"
+    ]
+}

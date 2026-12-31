@@ -1,0 +1,32 @@
+{
+    "id": "start:copper_shingles",
+    "name": "Copper Shingles",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:copper_shingle_slab",
+        "item:create:copper_shingle_stairs",
+        "item:create:copper_shingles",
+        "item:create:exposed_copper_shingle_slab",
+        "item:create:exposed_copper_shingle_stairs",
+        "item:create:exposed_copper_shingles",
+        "item:create:oxidized_copper_shingle_slab",
+        "item:create:oxidized_copper_shingle_stairs",
+        "item:create:oxidized_copper_shingles",
+        "item:create:waxed_copper_shingle_slab",
+        "item:create:waxed_copper_shingle_stairs",
+        "item:create:waxed_copper_shingles",
+        "item:create:waxed_exposed_copper_shingle_slab",
+        "item:create:waxed_exposed_copper_shingle_stairs",
+        "item:create:waxed_exposed_copper_shingles",
+        "item:create:waxed_oxidized_copper_shingle_slab",
+        "item:create:waxed_oxidized_copper_shingle_stairs",
+        "item:create:waxed_oxidized_copper_shingles",
+        "item:create:waxed_weathered_copper_shingle_slab",
+        "item:create:waxed_weathered_copper_shingle_stairs",
+        "item:create:waxed_weathered_copper_shingles",
+        "item:create:weathered_copper_shingle_slab",
+        "item:create:weathered_copper_shingle_stairs",
+        "item:create:weathered_copper_shingles"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "id": "start:framed_buttons_and_plates",
+    "name": "Framed Buttons and Plates",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_button",
+        "item:framedblocks:framed_gold_pressure_plate",
+        "item:framedblocks:framed_iron_pressure_plate",
+        "item:framedblocks:framed_large_button",
+        "item:framedblocks:framed_large_stone_button",
+        "item:framedblocks:framed_lever",
+        "item:framedblocks:framed_obsidian_pressure_plate",
+        "item:framedblocks:framed_pressure_plate",
+        "item:framedblocks:framed_stone_button",
+        "item:framedblocks:framed_stone_pressure_plate"
+    ]
+}

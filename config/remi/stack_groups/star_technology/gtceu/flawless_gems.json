@@ -1,0 +1,7 @@
+{
+    "id": "start:flawless_gems",
+    "name": "Flawless Gems",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:flawless_.+_gem"
+}

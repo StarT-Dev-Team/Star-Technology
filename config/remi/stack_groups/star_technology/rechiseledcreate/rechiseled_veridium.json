@@ -1,0 +1,14 @@
+{
+    "id": "start:rechiseled_veridium",
+    "name": "Rechiseled Veridium",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:veridium_cut_polished_connecting",
+        "item:rechiseledcreate:veridium_cut_polished_slab_connecting",
+        "item:rechiseledcreate:veridium_cut_polished_stairs_connecting",
+        "item:rechiseledcreate:veridium_cut_small_brick_connecting",
+        "item:rechiseledcreate:veridium_cut_small_brick_slab_connecting",
+        "item:rechiseledcreate:veridium_cut_small_brick_stairs_connecting"
+    ]
+}

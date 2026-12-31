@@ -1,0 +1,13 @@
+{
+    "id": "start:draconic_circuits",
+    "name": "Draconic Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:draconic_microchip_processor",
+        "item:kubejs:draconic_processor",
+        "item:kubejs:draconic_processor_assembly",
+        "item:kubejs:draconic_processor_computer",
+        "item:kubejs:draconic_processor_mainframe"
+    ]
+}

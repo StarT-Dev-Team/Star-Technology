@@ -1,0 +1,21 @@
+{
+    "id": "start:fluid_regulator",
+    "name": "Fluid Regulators",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_fluid_regulator",
+        "item:gtceu:hv_fluid_regulator",
+        "item:gtceu:iv_fluid_regulator",
+        "item:gtceu:luv_fluid_regulator",
+        "item:gtceu:lv_fluid_regulator",
+        "item:gtceu:mv_fluid_regulator",
+        "item:gtceu:opv_fluid_regulator",
+        "item:gtceu:uev_fluid_regulator",
+        "item:gtceu:uhv_fluid_regulator",
+        "item:gtceu:uiv_fluid_regulator",
+        "item:gtceu:uv_fluid_regulator",
+        "item:gtceu:uxv_fluid_regulator",
+        "item:gtceu:zpm_fluid_regulator"
+    ]
+}

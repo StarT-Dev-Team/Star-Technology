@@ -1,0 +1,22 @@
+{
+    "id": "start:electric_motor",
+    "name": "Electric Motors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_electric_motor",
+        "item:gtceu:hv_electric_motor",
+        "item:gtceu:iv_electric_motor",
+        "item:gtceu:luv_electric_motor",
+        "item:gtceu:lv_electric_motor",
+        "item:gtceu:mv_electric_motor",
+        "item:gtceu:opv_electric_motor",
+        "item:gtceu:uev_electric_motor",
+        "item:gtceu:uhv_electric_motor",
+        "item:gtceu:uiv_electric_motor",
+        "item:gtceu:ulv_electric_motor",
+        "item:gtceu:uv_electric_motor",
+        "item:gtceu:uxv_electric_motor",
+        "item:gtceu:zpm_electric_motor"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "id": "start:compound_generator",
+    "name": "Compound Generators",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:hv_compound_generator",
+        "item:gtceu:lv_compound_generator",
+        "item:gtceu:mv_compound_generator"
+    ]
+}

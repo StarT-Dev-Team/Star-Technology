@@ -1,0 +1,10 @@
+{
+    "id": "start:portable_scanners",
+    "name": "Portable Scanners",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:portable_debug_scanner",
+        "item:gtceu:portable_scanner"
+    ]
+}

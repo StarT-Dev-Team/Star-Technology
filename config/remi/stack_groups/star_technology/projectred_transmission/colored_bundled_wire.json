@@ -1,0 +1,25 @@
+{
+    "id": "start:colored_bundled_wire",
+    "name": "Colored Bundled Wires",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:projectred_transmission:black_bundled_wire",
+        "item:projectred_transmission:blue_bundled_wire",
+        "item:projectred_transmission:brown_bundled_wire",
+        "item:projectred_transmission:cyan_bundled_wire",
+        "item:projectred_transmission:gray_bundled_wire",
+        "item:projectred_transmission:green_bundled_wire",
+        "item:projectred_transmission:light_blue_bundled_wire",
+        "item:projectred_transmission:light_gray_bundled_wire",
+        "item:projectred_transmission:lime_bundled_wire",
+        "item:projectred_transmission:magenta_bundled_wire",
+        "item:projectred_transmission:neutral_bundled_wire",
+        "item:projectred_transmission:orange_bundled_wire",
+        "item:projectred_transmission:pink_bundled_wire",
+        "item:projectred_transmission:purple_bundled_wire",
+        "item:projectred_transmission:red_bundled_wire",
+        "item:projectred_transmission:white_bundled_wire",
+        "item:projectred_transmission:yellow_bundled_wire"
+    ]
+}

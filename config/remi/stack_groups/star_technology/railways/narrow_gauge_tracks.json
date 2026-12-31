@@ -1,0 +1,24 @@
+{
+    "id": "start:narrow_gauge_tracks",
+    "name": "Narrow Gauge Tracks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:railways:track_acacia_narrow",
+        "item:railways:track_bamboo_narrow",
+        "item:railways:track_birch_narrow",
+        "item:railways:track_blackstone_narrow",
+        "item:railways:track_cherry_narrow",
+        "item:railways:track_create_andesite_narrow",
+        "item:railways:track_crimson_narrow",
+        "item:railways:track_dark_oak_narrow",
+        "item:railways:track_ender_narrow",
+        "item:railways:track_jungle_narrow",
+        "item:railways:track_mangrove_narrow",
+        "item:railways:track_oak_narrow",
+        "item:railways:track_spruce_narrow",
+        "item:railways:track_stripped_bamboo_narrow",
+        "item:railways:track_tieless_narrow",
+        "item:railways:track_warped_narrow"
+    ]
+}

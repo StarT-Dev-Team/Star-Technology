@@ -1,0 +1,11 @@
+{
+    "id": "start:jetpacks",
+    "name": "Jetpacks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:advanced_electric_jetpack",
+        "item:gtceu:electric_jetpack",
+        "item:gtceu:liquid_fuel_jetpack"
+    ]
+}

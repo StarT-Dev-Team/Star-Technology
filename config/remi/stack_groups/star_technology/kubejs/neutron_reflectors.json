@@ -1,0 +1,15 @@
+{
+    "id": "start:neutron_reflectors",
+    "name": "Neutron Reflectors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:advanced_neutron_reflector",
+        "item:kubejs:basic_neutron_reflector",
+        "item:kubejs:borealic_neutron_reflector",
+        "item:kubejs:complex_neutron_reflector",
+        "item:kubejs:draconic_neutron_reflector",
+        "item:kubejs:prismalic_neutron_reflector",
+        "item:kubejs:reinforced_neutron_reflector"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "id": "start:restricted_dual_cells",
+    "name": "Restricted Dual Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:restrictedcells:restricted_dual_cell_16k",
+        "item:restrictedcells:restricted_dual_cell_16m",
+        "item:restrictedcells:restricted_dual_cell_1k",
+        "item:restrictedcells:restricted_dual_cell_1m",
+        "item:restrictedcells:restricted_dual_cell_256k",
+        "item:restrictedcells:restricted_dual_cell_256m",
+        "item:restrictedcells:restricted_dual_cell_4k",
+        "item:restrictedcells:restricted_dual_cell_4m",
+        "item:restrictedcells:restricted_dual_cell_64k",
+        "item:restrictedcells:restricted_dual_cell_64m"
+    ]
+}

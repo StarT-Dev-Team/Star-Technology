@@ -1,0 +1,12 @@
+{
+    "id": "start:thermal_reaction_chamber_kits",
+    "name": "Auxiliary Reaction Chamber Kits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ev_arc_kit",
+        "item:kubejs:hv_arc_kit",
+        "item:kubejs:lv_arc_kit",
+        "item:kubejs:mv_arc_kit"
+    ]
+}

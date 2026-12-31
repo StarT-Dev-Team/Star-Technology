@@ -1,0 +1,19 @@
+{
+    "id": "start:autoclave",
+    "name": "Autoclaves",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_autoclave",
+        "item:gtceu:hv_autoclave",
+        "item:gtceu:iv_autoclave",
+        "item:gtceu:luv_autoclave",
+        "item:gtceu:lv_autoclave",
+        "item:gtceu:mv_autoclave",
+        "item:gtceu:uev_autoclave",
+        "item:gtceu:uhv_autoclave",
+        "item:gtceu:uiv_autoclave",
+        "item:gtceu:uv_autoclave",
+        "item:gtceu:zpm_autoclave"
+    ]
+}

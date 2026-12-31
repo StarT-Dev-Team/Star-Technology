@@ -1,0 +1,7 @@
+{
+    "id": "start:gems",
+    "name": "Gems",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:(?!(chipped|flawed|flawless|exquisite)_).+_gem"
+}

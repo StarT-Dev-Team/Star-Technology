@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_magenta_glazed_terracotta",
+    "name": "Chipped Magenta Glazed Terracotta",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:magenta_glazed_terracotta"
+    ],
+    "exclusions": [
+        "item:minecraft:magenta_glazed_terracotta"
+    ]
+}

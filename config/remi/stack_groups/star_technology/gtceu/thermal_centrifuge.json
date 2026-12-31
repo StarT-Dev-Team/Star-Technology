@@ -1,0 +1,19 @@
+{
+    "id": "start:thermal_centrifuge",
+    "name": "Thermal Centrifuges",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_thermal_centrifuge",
+        "item:gtceu:hv_thermal_centrifuge",
+        "item:gtceu:iv_thermal_centrifuge",
+        "item:gtceu:luv_thermal_centrifuge",
+        "item:gtceu:lv_thermal_centrifuge",
+        "item:gtceu:mv_thermal_centrifuge",
+        "item:gtceu:uev_thermal_centrifuge",
+        "item:gtceu:uhv_thermal_centrifuge",
+        "item:gtceu:uiv_thermal_centrifuge",
+        "item:gtceu:uv_thermal_centrifuge",
+        "item:gtceu:zpm_thermal_centrifuge"
+    ]
+}

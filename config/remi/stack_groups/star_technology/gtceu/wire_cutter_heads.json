@@ -1,0 +1,7 @@
+{
+    "id": "start:wire_cutter_heads",
+    "name": "Wire Cutter Heads",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_wire_cutter_head"
+}

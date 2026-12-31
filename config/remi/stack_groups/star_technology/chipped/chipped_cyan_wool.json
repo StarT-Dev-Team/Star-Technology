@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_cyan_wool",
+    "name": "Chipped Cyan Wool",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:cyan_wool"
+    ],
+    "exclusions": [
+        "item:minecraft:cyan_wool"
+    ]
+}

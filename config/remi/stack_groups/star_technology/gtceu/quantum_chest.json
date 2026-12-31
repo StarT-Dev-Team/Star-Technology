@@ -1,0 +1,17 @@
+{
+    "id": "start:quantum_chest",
+    "name": "Quantum Chests",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:iv_quantum_chest",
+        "item:gtceu:luv_quantum_chest",
+        "item:gtceu:opv_quantum_chest",
+        "item:gtceu:uev_quantum_chest",
+        "item:gtceu:uhv_quantum_chest",
+        "item:gtceu:uiv_quantum_chest",
+        "item:gtceu:uv_quantum_chest",
+        "item:gtceu:uxv_quantum_chest",
+        "item:gtceu:zpm_quantum_chest"
+    ]
+}

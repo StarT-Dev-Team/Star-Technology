@@ -1,0 +1,32 @@
+{
+    "id": "start:file",
+    "name": "Files",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_file",
+        "item:gtceu:blue_steel_file",
+        "item:gtceu:bronze_file",
+        "item:gtceu:cobalt_brass_file",
+        "item:gtceu:damascus_steel_file",
+        "item:gtceu:diamond_file",
+        "item:gtceu:duranium_file",
+        "item:gtceu:hsse_file",
+        "item:gtceu:invar_file",
+        "item:gtceu:iron_file",
+        "item:gtceu:naquadah_alloy_file",
+        "item:gtceu:netherite_file",
+        "item:gtceu:neutronium_file",
+        "item:gtceu:red_steel_file",
+        "item:gtceu:rose_gold_file",
+        "item:gtceu:stainless_steel_file",
+        "item:gtceu:steel_file",
+        "item:gtceu:sterling_silver_file",
+        "item:gtceu:titanium_file",
+        "item:gtceu:tungsten_carbide_file",
+        "item:gtceu:tungsten_steel_file",
+        "item:gtceu:ultimet_file",
+        "item:gtceu:vanadium_steel_file",
+        "item:gtceu:wrought_iron_file"
+    ]
+}

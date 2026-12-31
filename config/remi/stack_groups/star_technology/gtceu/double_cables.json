@@ -1,0 +1,7 @@
+{
+    "id": "start:double_cables",
+    "name": "Double Cables",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_double_cable"
+}

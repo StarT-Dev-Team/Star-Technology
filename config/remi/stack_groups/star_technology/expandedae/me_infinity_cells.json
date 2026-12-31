@@ -1,0 +1,13 @@
+{
+    "id": "start:me_infinity_cells",
+    "name": "ME Infinity Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:expandedae:artificial_universe_fluid_cell",
+        "item:expandedae:artificial_universe_item_cell",
+        "item:expatternprovider:infinity_cell",
+        "item:restrictedcells:restricted_universe_fluid_cell",
+        "item:restrictedcells:restricted_universe_item_cell"
+    ]
+}

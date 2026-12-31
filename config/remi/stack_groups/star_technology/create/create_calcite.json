@@ -1,0 +1,26 @@
+{
+    "id": "start:create_calcite",
+    "name": "Calcite Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:calcite_pillar",
+        "item:create:cut_calcite",
+        "item:create:cut_calcite_brick_slab",
+        "item:create:cut_calcite_brick_stairs",
+        "item:create:cut_calcite_brick_wall",
+        "item:create:cut_calcite_bricks",
+        "item:create:cut_calcite_slab",
+        "item:create:cut_calcite_stairs",
+        "item:create:cut_calcite_wall",
+        "item:create:layered_calcite",
+        "item:create:polished_cut_calcite",
+        "item:create:polished_cut_calcite_slab",
+        "item:create:polished_cut_calcite_stairs",
+        "item:create:polished_cut_calcite_wall",
+        "item:create:small_calcite_brick_slab",
+        "item:create:small_calcite_brick_stairs",
+        "item:create:small_calcite_brick_wall",
+        "item:create:small_calcite_bricks"
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "id": "start:heavy_bricks",
+    "name": "Heavy Bricks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:architects_palette:heavy_calcite_bricks",
+        "item:architects_palette:heavy_cracked_end_stone_bricks",
+        "item:architects_palette:heavy_cracked_stone_bricks",
+        "item:architects_palette:heavy_dripstone_bricks",
+        "item:architects_palette:heavy_end_stone_bricks",
+        "item:architects_palette:heavy_mossy_stone_bricks",
+        "item:architects_palette:heavy_stone_bricks",
+        "item:architects_palette:heavy_tuff_bricks"
+    ]
+}

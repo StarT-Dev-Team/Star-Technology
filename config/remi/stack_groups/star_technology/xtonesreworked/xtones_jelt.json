@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_jelt",
+    "name": "Jelt Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:jelt_block_0",
+        "item:xtonesreworked:jelt_block_1",
+        "item:xtonesreworked:jelt_block_10",
+        "item:xtonesreworked:jelt_block_11",
+        "item:xtonesreworked:jelt_block_12",
+        "item:xtonesreworked:jelt_block_13",
+        "item:xtonesreworked:jelt_block_14",
+        "item:xtonesreworked:jelt_block_15",
+        "item:xtonesreworked:jelt_block_2",
+        "item:xtonesreworked:jelt_block_3",
+        "item:xtonesreworked:jelt_block_4",
+        "item:xtonesreworked:jelt_block_5",
+        "item:xtonesreworked:jelt_block_6",
+        "item:xtonesreworked:jelt_block_7",
+        "item:xtonesreworked:jelt_block_8",
+        "item:xtonesreworked:jelt_block_9"
+    ]
+}

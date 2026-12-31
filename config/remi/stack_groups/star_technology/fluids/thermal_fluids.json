@@ -1,0 +1,12 @@
+{
+    "id": "start:thermal_fluids",
+    "name": "Thermal Fluids",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:thermal:ender",
+        "fluid:thermal:latex",
+        "fluid:thermal:resin",
+        "fluid:thermal:sap"
+    ]
+}

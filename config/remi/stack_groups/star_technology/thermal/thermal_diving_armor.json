@@ -1,0 +1,12 @@
+{
+    "id": "start:thermal_diving_armor",
+    "name": "Diving Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:diving_boots",
+        "item:thermal:diving_chestplate",
+        "item:thermal:diving_helmet",
+        "item:thermal:diving_leggings"
+    ]
+}

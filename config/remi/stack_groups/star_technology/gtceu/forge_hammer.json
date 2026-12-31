@@ -1,0 +1,19 @@
+{
+    "id": "start:forge_hammer",
+    "name": "Forge Hammers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_forge_hammer",
+        "item:gtceu:hv_forge_hammer",
+        "item:gtceu:iv_forge_hammer",
+        "item:gtceu:luv_forge_hammer",
+        "item:gtceu:lv_forge_hammer",
+        "item:gtceu:mv_forge_hammer",
+        "item:gtceu:uev_forge_hammer",
+        "item:gtceu:uhv_forge_hammer",
+        "item:gtceu:uiv_forge_hammer",
+        "item:gtceu:uv_forge_hammer",
+        "item:gtceu:zpm_forge_hammer"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "id": "start:pipez_upgrades",
+    "name": "Pipez Upgrades",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:pipez:advanced_upgrade",
+        "item:pipez:basic_upgrade",
+        "item:pipez:improved_upgrade",
+        "item:pipez:infinity_upgrade",
+        "item:pipez:ultimate_upgrade"
+    ]
+}

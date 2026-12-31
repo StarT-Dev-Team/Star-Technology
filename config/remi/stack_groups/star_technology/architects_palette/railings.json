@@ -1,0 +1,18 @@
+{
+    "id": "start:railings",
+    "name": "Railings",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:architects_palette:acacia_railing",
+        "item:architects_palette:birch_railing",
+        "item:architects_palette:crimson_railing",
+        "item:architects_palette:dark_oak_railing",
+        "item:architects_palette:jungle_railing",
+        "item:architects_palette:mangrove_railing",
+        "item:architects_palette:oak_railing",
+        "item:architects_palette:spruce_railing",
+        "item:architects_palette:twisted_railing",
+        "item:architects_palette:warped_railing"
+    ]
+}

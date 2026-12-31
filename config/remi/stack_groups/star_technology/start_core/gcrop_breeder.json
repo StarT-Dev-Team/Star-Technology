@@ -1,0 +1,22 @@
+{
+    "id": "start:gcrop_breeder",
+    "name": "GCrop Breeders",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_gcrop_breeder",
+        "item:start_core:gcrop_breeder",
+        "item:start_core:hv_gcrop_breeder",
+        "item:start_core:iv_gcrop_breeder",
+        "item:start_core:luv_gcrop_breeder",
+        "item:start_core:lv_gcrop_breeder",
+        "item:start_core:mv_gcrop_breeder",
+        "item:start_core:opv_gcrop_breeder",
+        "item:start_core:uev_gcrop_breeder",
+        "item:start_core:uhv_gcrop_breeder",
+        "item:start_core:uiv_gcrop_breeder",
+        "item:start_core:uv_gcrop_breeder",
+        "item:start_core:uxv_gcrop_breeder",
+        "item:start_core:zpm_gcrop_breeder"
+    ]
+}

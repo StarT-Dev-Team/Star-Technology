@@ -1,0 +1,12 @@
+{
+    "id": "start:pump",
+    "name": "Pumps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_pump",
+        "item:gtceu:hv_pump",
+        "item:gtceu:lv_pump",
+        "item:gtceu:mv_pump"
+    ]
+}

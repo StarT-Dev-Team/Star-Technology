@@ -1,0 +1,15 @@
+{
+    "id": "start:extended_me_buses",
+    "name": "Filtered ME Buses",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:expatternprovider:mod_export_bus",
+        "item:expatternprovider:mod_storage_bus",
+        "item:expatternprovider:precise_export_bus",
+        "item:expatternprovider:precise_storage_bus",
+        "item:expatternprovider:tag_export_bus",
+        "item:expatternprovider:tag_storage_bus",
+        "item:expatternprovider:threshold_export_bus"
+    ]
+}

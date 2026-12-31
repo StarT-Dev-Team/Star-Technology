@@ -1,0 +1,26 @@
+{
+    "id": "start:create_tuff",
+    "name": "Tuff Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cut_tuff",
+        "item:create:cut_tuff_brick_slab",
+        "item:create:cut_tuff_brick_stairs",
+        "item:create:cut_tuff_brick_wall",
+        "item:create:cut_tuff_bricks",
+        "item:create:cut_tuff_slab",
+        "item:create:cut_tuff_stairs",
+        "item:create:cut_tuff_wall",
+        "item:create:layered_tuff",
+        "item:create:polished_cut_tuff",
+        "item:create:polished_cut_tuff_slab",
+        "item:create:polished_cut_tuff_stairs",
+        "item:create:polished_cut_tuff_wall",
+        "item:create:small_tuff_brick_slab",
+        "item:create:small_tuff_brick_stairs",
+        "item:create:small_tuff_brick_wall",
+        "item:create:small_tuff_bricks",
+        "item:create:tuff_pillar"
+    ]
+}

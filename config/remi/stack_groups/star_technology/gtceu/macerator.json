@@ -1,0 +1,19 @@
+{
+    "id": "start:macerator",
+    "name": "Macerators",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_macerator",
+        "item:gtceu:hv_macerator",
+        "item:gtceu:iv_macerator",
+        "item:gtceu:luv_macerator",
+        "item:gtceu:lv_macerator",
+        "item:gtceu:mv_macerator",
+        "item:gtceu:uev_macerator",
+        "item:gtceu:uhv_macerator",
+        "item:gtceu:uiv_macerator",
+        "item:gtceu:uv_macerator",
+        "item:gtceu:zpm_macerator"
+    ]
+}

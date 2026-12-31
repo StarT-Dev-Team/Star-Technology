@@ -1,0 +1,14 @@
+{
+    "id": "start:assembler_matrix_blocks",
+    "name": "Assembler Matrix Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:expatternprovider:assembler_matrix_crafter",
+        "item:expatternprovider:assembler_matrix_frame",
+        "item:expatternprovider:assembler_matrix_glass",
+        "item:expatternprovider:assembler_matrix_pattern",
+        "item:expatternprovider:assembler_matrix_speed",
+        "item:expatternprovider:assembler_matrix_wall"
+    ]
+}

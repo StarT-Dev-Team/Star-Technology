@@ -1,0 +1,14 @@
+{
+    "id": "start:input_hatch_9x",
+    "name": "Input Hatches 9x",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_input_hatch_9x",
+        "item:gtceu:iv_input_hatch_9x",
+        "item:gtceu:luv_input_hatch_9x",
+        "item:gtceu:uhv_input_hatch_9x",
+        "item:gtceu:uv_input_hatch_9x",
+        "item:gtceu:zpm_input_hatch_9x"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_ladder",
+    "name": "Chipped Ladder",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:ladder"
+    ],
+    "exclusions": [
+        "item:minecraft:ladder"
+    ]
+}

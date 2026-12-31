@@ -1,0 +1,16 @@
+{
+    "id": "start:battery_hulls",
+    "name": "Battery Hulls",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_battery_hull",
+        "item:gtceu:hv_battery_hull",
+        "item:gtceu:iv_battery_hull",
+        "item:gtceu:luv_battery_hull",
+        "item:gtceu:lv_battery_hull",
+        "item:gtceu:mv_battery_hull",
+        "item:gtceu:uv_battery_hull",
+        "item:gtceu:zpm_battery_hull"
+    ]
+}

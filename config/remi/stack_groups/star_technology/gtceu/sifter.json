@@ -1,0 +1,19 @@
+{
+    "id": "start:sifter",
+    "name": "Sifters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_sifter",
+        "item:gtceu:hv_sifter",
+        "item:gtceu:iv_sifter",
+        "item:gtceu:luv_sifter",
+        "item:gtceu:lv_sifter",
+        "item:gtceu:mv_sifter",
+        "item:gtceu:uev_sifter",
+        "item:gtceu:uhv_sifter",
+        "item:gtceu:uiv_sifter",
+        "item:gtceu:uv_sifter",
+        "item:gtceu:zpm_sifter"
+    ]
+}

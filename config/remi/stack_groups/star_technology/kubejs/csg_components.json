@@ -1,0 +1,20 @@
+{
+    "id": "start:csg_components",
+    "name": "CSG Components",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:csg_chevron",
+        "item:kubejs:csg_computational_matrix",
+        "item:kubejs:csg_dimensional_supercomputer",
+        "item:kubejs:csg_dpu",
+        "item:kubejs:csg_energy_modulator",
+        "item:kubejs:csg_enscription_chip",
+        "item:kubejs:csg_enscription_plate",
+        "item:kubejs:csg_field_stabiliser",
+        "item:kubejs:csg_reinforced_plating",
+        "item:kubejs:csg_stargate_rod_base",
+        "item:kubejs:csg_stellar_access_point",
+        "item:kubejs:csg_stellar_dialer"
+    ]
+}

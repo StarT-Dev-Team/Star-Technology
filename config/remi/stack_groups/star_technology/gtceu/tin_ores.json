@@ -1,0 +1,19 @@
+{
+    "id": "start:tin_ores",
+    "name": "Tin Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_tin_ore",
+        "item:gtceu:blackstone_tin_ore",
+        "item:gtceu:endstone_tin_ore",
+        "item:gtceu:gravel_tin_ore",
+        "item:gtceu:marble_tin_ore",
+        "item:gtceu:netherrack_tin_ore",
+        "item:gtceu:red_granite_tin_ore",
+        "item:gtceu:red_sand_tin_ore",
+        "item:gtceu:sand_tin_ore",
+        "item:gtceu:tuff_tin_ore",
+        "item:thermal:deepslate_tin_ore"
+    ]
+}

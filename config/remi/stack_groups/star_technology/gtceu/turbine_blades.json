@@ -1,0 +1,7 @@
+{
+    "id": "start:turbine_blades",
+    "name": "Turbine Blades",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_turbine_blade"
+}

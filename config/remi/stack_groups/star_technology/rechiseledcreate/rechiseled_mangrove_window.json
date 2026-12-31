@@ -1,0 +1,24 @@
+{
+    "id": "start:rechiseled_mangrove_window",
+    "name": "Rechiseled Mangrove Window",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:mangrove_window_bars",
+        "item:rechiseledcreate:mangrove_window_bars_connecting",
+        "item:rechiseledcreate:mangrove_window_covered",
+        "item:rechiseledcreate:mangrove_window_covered_connecting",
+        "item:rechiseledcreate:mangrove_window_diagonal",
+        "item:rechiseledcreate:mangrove_window_diagonal_connecting",
+        "item:rechiseledcreate:mangrove_window_large",
+        "item:rechiseledcreate:mangrove_window_large_connecting",
+        "item:rechiseledcreate:mangrove_window_panes",
+        "item:rechiseledcreate:mangrove_window_panes_connecting",
+        "item:rechiseledcreate:mangrove_window_slim",
+        "item:rechiseledcreate:mangrove_window_slim_connecting",
+        "item:rechiseledcreate:mangrove_window_swirling",
+        "item:rechiseledcreate:mangrove_window_swirling_connecting",
+        "item:rechiseledcreate:mangrove_window_tiles",
+        "item:rechiseledcreate:mangrove_window_tiles_connecting"
+    ]
+}

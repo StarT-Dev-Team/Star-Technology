@@ -1,0 +1,18 @@
+{
+    "id": "start:inverted_cloud_blocks",
+    "name": "Inverted Cloud Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:inverted_bricks_cloud_blue",
+        "item:xycraft_world:inverted_bricks_cloud_dark",
+        "item:xycraft_world:inverted_bricks_cloud_green",
+        "item:xycraft_world:inverted_bricks_cloud_light",
+        "item:xycraft_world:inverted_bricks_cloud_red",
+        "item:xycraft_world:inverted_tiles_cloud_blue",
+        "item:xycraft_world:inverted_tiles_cloud_dark",
+        "item:xycraft_world:inverted_tiles_cloud_green",
+        "item:xycraft_world:inverted_tiles_cloud_light",
+        "item:xycraft_world:inverted_tiles_cloud_red"
+    ]
+}

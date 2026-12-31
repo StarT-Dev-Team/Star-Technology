@@ -1,0 +1,19 @@
+{
+    "id": "start:lead_ores",
+    "name": "Lead Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_lead_ore",
+        "item:gtceu:blackstone_lead_ore",
+        "item:gtceu:endstone_lead_ore",
+        "item:gtceu:gravel_lead_ore",
+        "item:gtceu:marble_lead_ore",
+        "item:gtceu:netherrack_lead_ore",
+        "item:gtceu:red_granite_lead_ore",
+        "item:gtceu:red_sand_lead_ore",
+        "item:gtceu:sand_lead_ore",
+        "item:gtceu:tuff_lead_ore",
+        "item:thermal:deepslate_lead_ore"
+    ]
+}

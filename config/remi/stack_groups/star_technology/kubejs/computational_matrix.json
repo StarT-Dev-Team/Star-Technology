@@ -1,0 +1,12 @@
+{
+    "id": "start:computational_matrix",
+    "name": "Computational Matrices",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ruined_computational_matrix",
+        "item:kubejs:uev_computational_matrix",
+        "item:kubejs:uhv_computational_matrix",
+        "item:kubejs:uiv_computational_matrix"
+    ]
+}

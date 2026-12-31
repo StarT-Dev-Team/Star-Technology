@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_pointed_dripstone",
+    "name": "Chipped Pointed Dripstone",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:pointed_dripstone"
+    ],
+    "exclusions": [
+        "item:minecraft:pointed_dripstone"
+    ]
+}

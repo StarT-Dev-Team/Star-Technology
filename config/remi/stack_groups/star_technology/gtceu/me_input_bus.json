@@ -1,0 +1,19 @@
+{
+    "id": "start:me_input_bus",
+    "name": "ME Input Buses",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:me_input_bus",
+        "item:gtceu:me_input_bus_iv",
+        "item:gtceu:me_input_bus_luv",
+        "item:gtceu:me_input_bus_max",
+        "item:gtceu:me_input_bus_opv",
+        "item:gtceu:me_input_bus_uev",
+        "item:gtceu:me_input_bus_uhv",
+        "item:gtceu:me_input_bus_uiv",
+        "item:gtceu:me_input_bus_uv",
+        "item:gtceu:me_input_bus_uxv",
+        "item:gtceu:me_input_bus_zpm"
+    ]
+}

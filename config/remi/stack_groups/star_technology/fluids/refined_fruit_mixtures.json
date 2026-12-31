@@ -1,0 +1,26 @@
+{
+    "id": "start:refined_fruit_mixtures",
+    "name": "Refined Fruit Mixtures",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:start_core:refined_adamantine_fruit_mixture",
+        "fluid:start_core:refined_ancient_netherite_fruit_mixture",
+        "fluid:start_core:refined_atomic_nether_sludge_fruit_mixture",
+        "fluid:start_core:refined_calamatium_fruit_mixture",
+        "fluid:start_core:refined_celestine_fruit_mixture",
+        "fluid:start_core:refined_crookesite_fruit_mixture",
+        "fluid:start_core:refined_einsteinium_253_fruit_mixture",
+        "fluid:start_core:refined_estalt_fruit_mixture",
+        "fluid:start_core:refined_fermium_fruit_mixture",
+        "fluid:start_core:refined_isovol_fruit_mixture",
+        "fluid:start_core:refined_kitkaite_fruit_mixture",
+        "fluid:start_core:refined_lautarite_fruit_mixture",
+        "fluid:start_core:refined_mythril_fruit_mixture",
+        "fluid:start_core:refined_neptunium_fruit_mixture",
+        "fluid:start_core:refined_plutonium_241_fruit_mixture",
+        "fluid:start_core:refined_titanite_fruit_mixture",
+        "fluid:start_core:refined_xenotime_fruit_mixture",
+        "fluid:start_core:refined_zapolite_fruit_mixture"
+    ]
+}

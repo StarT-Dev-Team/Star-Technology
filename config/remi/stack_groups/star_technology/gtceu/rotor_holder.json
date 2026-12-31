@@ -1,0 +1,17 @@
+{
+    "id": "start:rotor_holder",
+    "name": "Rotor Holders",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_rotor_holder",
+        "item:gtceu:hv_rotor_holder",
+        "item:gtceu:iv_rotor_holder",
+        "item:gtceu:luv_rotor_holder",
+        "item:gtceu:uev_rotor_holder",
+        "item:gtceu:uhv_rotor_holder",
+        "item:gtceu:uiv_rotor_holder",
+        "item:gtceu:uv_rotor_holder",
+        "item:gtceu:zpm_rotor_holder"
+    ]
+}

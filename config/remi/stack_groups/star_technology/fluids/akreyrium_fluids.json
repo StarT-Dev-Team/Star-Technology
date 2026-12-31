@@ -1,0 +1,20 @@
+{
+    "id": "start:akreyrium_fluids",
+    "name": "Akreyrium Fluids",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:akreyrium_pcb_graphite_nanoparticle_coolant",
+        "fluid:gtceu:dense_electron_akreyrium",
+        "fluid:gtceu:dense_muon_akreyrium",
+        "fluid:gtceu:dense_tau_akreyrium",
+        "fluid:gtceu:gritty_akreyrium",
+        "fluid:gtceu:lepton_dense_akreyrium",
+        "fluid:gtceu:lepton_flux_akreyrium",
+        "fluid:gtceu:lepton_sparse_akreyrium",
+        "fluid:gtceu:sparse_electron_akreyrium",
+        "fluid:gtceu:sparse_muon_akreyrium",
+        "fluid:gtceu:sparse_tau_akreyrium",
+        "fluid:gtceu:utopian_akreyrium"
+    ]
+}

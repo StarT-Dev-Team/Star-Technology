@@ -1,0 +1,14 @@
+{
+    "id": "start:drawer_upgrades",
+    "name": "Drawer Upgrades",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:functionalstorage:copper_upgrade",
+        "item:functionalstorage:iron_downgrade",
+        "item:functionalstorage:puller_upgrade",
+        "item:functionalstorage:pusher_upgrade",
+        "item:functionalstorage:redstone_upgrade",
+        "item:functionalstorage:void_upgrade"
+    ]
+}

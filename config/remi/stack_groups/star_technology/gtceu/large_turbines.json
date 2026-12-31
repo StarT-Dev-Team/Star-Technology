@@ -1,0 +1,11 @@
+{
+    "id": "start:large_turbines",
+    "name": "Large Turbines",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:gas_large_turbine",
+        "item:gtceu:plasma_large_turbine",
+        "item:gtceu:steam_large_turbine"
+    ]
+}

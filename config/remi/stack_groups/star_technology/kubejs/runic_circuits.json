@@ -1,0 +1,12 @@
+{
+    "id": "start:runic_circuits",
+    "name": "Runic Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:runic_processor",
+        "item:kubejs:runic_processor_assembly",
+        "item:kubejs:runic_processor_computer",
+        "item:kubejs:runic_processor_mainframe"
+    ]
+}

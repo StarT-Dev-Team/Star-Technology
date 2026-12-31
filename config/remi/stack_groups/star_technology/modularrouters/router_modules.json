@@ -1,0 +1,31 @@
+{
+    "id": "start:router_modules",
+    "name": "Router Modules",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:modularrouters:activator_module",
+        "item:modularrouters:blank_module",
+        "item:modularrouters:breaker_module",
+        "item:modularrouters:creative_module",
+        "item:modularrouters:detector_module",
+        "item:modularrouters:distributor_module",
+        "item:modularrouters:dropper_module",
+        "item:modularrouters:energy_distributor_module",
+        "item:modularrouters:energy_output_module",
+        "item:modularrouters:extruder_module_1",
+        "item:modularrouters:extruder_module_2",
+        "item:modularrouters:flinger_module",
+        "item:modularrouters:fluid_module",
+        "item:modularrouters:fluid_module_2",
+        "item:modularrouters:placer_module",
+        "item:modularrouters:player_module",
+        "item:modularrouters:puller_module_1",
+        "item:modularrouters:puller_module_2",
+        "item:modularrouters:sender_module_1",
+        "item:modularrouters:sender_module_2",
+        "item:modularrouters:sender_module_3",
+        "item:modularrouters:vacuum_module",
+        "item:modularrouters:void_module"
+    ]
+}

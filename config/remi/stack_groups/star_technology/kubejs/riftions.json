@@ -1,0 +1,27 @@
+{
+    "id": "start:riftions",
+    "name": "Riftion",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:down_gnomus_riftion",
+        "item:kubejs:down_illustris_riftion",
+        "item:kubejs:down_sylvestris_riftion",
+        "item:kubejs:down_tenebrosus_riftion",
+        "item:kubejs:down_undina_riftion",
+        "item:kubejs:down_vulcanus_riftion",
+        "item:kubejs:neutral_gnomus_riftion",
+        "item:kubejs:neutral_illustris_riftion",
+        "item:kubejs:neutral_sylvestris_riftion",
+        "item:kubejs:neutral_tenebrosus_riftion",
+        "item:kubejs:neutral_undina_riftion",
+        "item:kubejs:neutral_vulcanus_riftion",
+        "item:kubejs:up_gnomus_riftion",
+        "item:kubejs:up_illustris_riftion",
+        "item:kubejs:up_sylvestris_riftion",
+        "item:kubejs:up_tenebrosus_riftion",
+        "item:kubejs:up_undina_riftion",
+        "item:kubejs:up_vulcanus_riftion",
+        "item:kubejs:wild_riftion"
+    ]
+}

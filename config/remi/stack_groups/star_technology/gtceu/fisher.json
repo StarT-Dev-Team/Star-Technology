@@ -1,0 +1,14 @@
+{
+    "id": "start:fisher",
+    "name": "Fishers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_fisher",
+        "item:gtceu:hv_fisher",
+        "item:gtceu:iv_fisher",
+        "item:gtceu:luv_fisher",
+        "item:gtceu:lv_fisher",
+        "item:gtceu:mv_fisher"
+    ]
+}

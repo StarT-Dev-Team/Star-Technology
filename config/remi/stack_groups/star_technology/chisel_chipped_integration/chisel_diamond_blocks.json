@@ -1,0 +1,20 @@
+{
+    "id": "start:chisel_diamond_blocks",
+    "name": "Chisel Diamond Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:gem_diamond_bismuth",
+        "item:chisel_chipped_integration:gem_diamond_cells",
+        "item:chisel_chipped_integration:gem_diamond_crushed",
+        "item:chisel_chipped_integration:gem_diamond_embossed",
+        "item:chisel_chipped_integration:gem_diamond_gem",
+        "item:chisel_chipped_integration:gem_diamond_gold_encrusted",
+        "item:chisel_chipped_integration:gem_diamond_ornate_tiles",
+        "item:chisel_chipped_integration:gem_diamond_purple_space",
+        "item:chisel_chipped_integration:gem_diamond_simple",
+        "item:chisel_chipped_integration:gem_diamond_space",
+        "item:chisel_chipped_integration:gem_diamond_tiles",
+        "item:chisel_chipped_integration:gem_diamond_zelda"
+    ]
+}

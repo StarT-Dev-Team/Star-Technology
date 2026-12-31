@@ -1,0 +1,24 @@
+{
+    "id": "start:aurey_blocks_fx_glowing",
+    "name": "FX Glowing Aurey Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:aurey_block_fx_glowing_black",
+        "item:xycraft_world:aurey_block_fx_glowing_blue",
+        "item:xycraft_world:aurey_block_fx_glowing_brown",
+        "item:xycraft_world:aurey_block_fx_glowing_cyan",
+        "item:xycraft_world:aurey_block_fx_glowing_gray",
+        "item:xycraft_world:aurey_block_fx_glowing_green",
+        "item:xycraft_world:aurey_block_fx_glowing_light_blue",
+        "item:xycraft_world:aurey_block_fx_glowing_light_gray",
+        "item:xycraft_world:aurey_block_fx_glowing_lime",
+        "item:xycraft_world:aurey_block_fx_glowing_magenta",
+        "item:xycraft_world:aurey_block_fx_glowing_orange",
+        "item:xycraft_world:aurey_block_fx_glowing_pink",
+        "item:xycraft_world:aurey_block_fx_glowing_purple",
+        "item:xycraft_world:aurey_block_fx_glowing_red",
+        "item:xycraft_world:aurey_block_fx_glowing_white",
+        "item:xycraft_world:aurey_block_fx_glowing_yellow"
+    ]
+}

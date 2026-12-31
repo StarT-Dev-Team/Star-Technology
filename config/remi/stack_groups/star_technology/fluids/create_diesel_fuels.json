@@ -1,0 +1,11 @@
+{
+    "id": "start:create_diesel_fuels",
+    "name": "Diesel Generators Fuels",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:createdieselgenerators:biodiesel",
+        "fluid:createdieselgenerators:ethanol",
+        "fluid:createdieselgenerators:plant_oil"
+    ]
+}

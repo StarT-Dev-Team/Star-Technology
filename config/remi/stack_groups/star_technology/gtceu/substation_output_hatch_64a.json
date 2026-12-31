@@ -1,0 +1,19 @@
+{
+    "id": "start:substation_output_hatch_64a",
+    "name": "Substation Output Hatches 64A",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_substation_output_hatch_64a",
+        "item:gtceu:iv_substation_output_hatch_64a",
+        "item:gtceu:luv_substation_output_hatch_64a",
+        "item:gtceu:max_substation_output_hatch_64a",
+        "item:gtceu:opv_substation_output_hatch_64a",
+        "item:gtceu:uev_substation_output_hatch_64a",
+        "item:gtceu:uhv_substation_output_hatch_64a",
+        "item:gtceu:uiv_substation_output_hatch_64a",
+        "item:gtceu:uv_substation_output_hatch_64a",
+        "item:gtceu:uxv_substation_output_hatch_64a",
+        "item:gtceu:zpm_substation_output_hatch_64a"
+    ]
+}

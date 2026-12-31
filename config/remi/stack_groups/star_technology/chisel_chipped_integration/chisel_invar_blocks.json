@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_invar_blocks",
+    "name": "Chisel Invar Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_invar_bolted",
+        "item:chisel_chipped_integration:metal_invar_caution",
+        "item:chisel_chipped_integration:metal_invar_egregious",
+        "item:chisel_chipped_integration:metal_invar_industrial_relic",
+        "item:chisel_chipped_integration:metal_invar_scaffold",
+        "item:chisel_chipped_integration:metal_invar_shipping_crate",
+        "item:chisel_chipped_integration:metal_invar_thermal"
+    ]
+}

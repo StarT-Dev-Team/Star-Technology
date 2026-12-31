@@ -1,0 +1,14 @@
+{
+    "id": "start:me_p2p_tunnels",
+    "name": "ME P2P Tunnels",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:fe_p2p_tunnel",
+        "item:ae2:fluid_p2p_tunnel",
+        "item:ae2:item_p2p_tunnel",
+        "item:ae2:light_p2p_tunnel",
+        "item:ae2:me_p2p_tunnel",
+        "item:ae2:redstone_p2p_tunnel"
+    ]
+}

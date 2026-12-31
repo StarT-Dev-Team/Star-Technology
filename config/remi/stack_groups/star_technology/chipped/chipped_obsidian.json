@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_obsidian",
+    "name": "Chipped Obsidian",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:obsidian"
+    ],
+    "exclusions": [
+        "item:minecraft:obsidian"
+    ]
+}

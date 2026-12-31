@@ -1,0 +1,18 @@
+{
+    "id": "start:input_hatch",
+    "name": "Input Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_input_hatch",
+        "item:gtceu:hv_input_hatch",
+        "item:gtceu:iv_input_hatch",
+        "item:gtceu:luv_input_hatch",
+        "item:gtceu:lv_input_hatch",
+        "item:gtceu:mv_input_hatch",
+        "item:gtceu:uhv_input_hatch",
+        "item:gtceu:ulv_input_hatch",
+        "item:gtceu:uv_input_hatch",
+        "item:gtceu:zpm_input_hatch"
+    ]
+}

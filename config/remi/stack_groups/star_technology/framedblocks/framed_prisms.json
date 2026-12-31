@@ -1,0 +1,17 @@
+{
+    "id": "start:framed_prisms",
+    "name": "Framed Prisms",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_double_prism",
+        "item:framedblocks:framed_double_prism_corner",
+        "item:framedblocks:framed_double_sloped_prism",
+        "item:framedblocks:framed_inner_prism",
+        "item:framedblocks:framed_inner_prism_corner",
+        "item:framedblocks:framed_inner_sloped_prism",
+        "item:framedblocks:framed_prism",
+        "item:framedblocks:framed_prism_corner",
+        "item:framedblocks:framed_sloped_prism"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "id": "start:lenses",
+    "name": "Lenses",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_lens"
+}

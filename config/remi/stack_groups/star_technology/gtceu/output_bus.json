@@ -1,0 +1,18 @@
+{
+    "id": "start:output_bus",
+    "name": "Output Buses",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_output_bus",
+        "item:gtceu:hv_output_bus",
+        "item:gtceu:iv_output_bus",
+        "item:gtceu:luv_output_bus",
+        "item:gtceu:lv_output_bus",
+        "item:gtceu:mv_output_bus",
+        "item:gtceu:uhv_output_bus",
+        "item:gtceu:ulv_output_bus",
+        "item:gtceu:uv_output_bus",
+        "item:gtceu:zpm_output_bus"
+    ]
+}

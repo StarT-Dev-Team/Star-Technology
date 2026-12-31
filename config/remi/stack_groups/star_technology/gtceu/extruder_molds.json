@@ -1,0 +1,27 @@
+{
+    "id": "start:extruder_molds",
+    "name": "Extruder Molds",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:block_extruder_mold",
+        "item:gtceu:bolt_extruder_mold",
+        "item:gtceu:bottle_extruder_mold",
+        "item:gtceu:cell_extruder_mold",
+        "item:gtceu:foil_extruder_mold",
+        "item:gtceu:gear_extruder_mold",
+        "item:gtceu:huge_pipe_extruder_mold",
+        "item:gtceu:ingot_extruder_mold",
+        "item:gtceu:large_pipe_extruder_mold",
+        "item:gtceu:long_rod_extruder_mold",
+        "item:gtceu:normal_pipe_extruder_mold",
+        "item:gtceu:plate_extruder_mold",
+        "item:gtceu:ring_extruder_mold",
+        "item:gtceu:rod_extruder_mold",
+        "item:gtceu:rotor_extruder_mold",
+        "item:gtceu:small_gear_extruder_mold",
+        "item:gtceu:small_pipe_extruder_mold",
+        "item:gtceu:tiny_pipe_extruder_mold",
+        "item:gtceu:wire_extruder_mold"
+    ]
+}

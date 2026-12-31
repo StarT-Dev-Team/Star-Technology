@@ -1,0 +1,22 @@
+{
+    "id": "start:cardboard_packages",
+    "name": "Cardboard Packages",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cardboard_package_10x12",
+        "item:create:cardboard_package_10x8",
+        "item:create:cardboard_package_12x10",
+        "item:create:cardboard_package_12x12",
+        "item:create:rare_creeper_package",
+        "item:create:rare_darcy_package",
+        "item:create:rare_evan_package",
+        "item:create:rare_jinx_package",
+        "item:create:rare_kryppers_package",
+        "item:create:rare_simi_package",
+        "item:create:rare_starlotte_package",
+        "item:create:rare_thunder_package",
+        "item:create:rare_up_package",
+        "item:create:rare_vector_package"
+    ]
+}

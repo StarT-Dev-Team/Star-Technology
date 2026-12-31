@@ -1,0 +1,19 @@
+{
+    "id": "start:sieves",
+    "name": "Sieves",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:exnihilosequentia:acacia_sieve",
+        "item:exnihilosequentia:bamboo_sieve",
+        "item:exnihilosequentia:birch_sieve",
+        "item:exnihilosequentia:cherry_sieve",
+        "item:exnihilosequentia:crimson_sieve",
+        "item:exnihilosequentia:dark_oak_sieve",
+        "item:exnihilosequentia:jungle_sieve",
+        "item:exnihilosequentia:mangrove_sieve",
+        "item:exnihilosequentia:oak_sieve",
+        "item:exnihilosequentia:spruce_sieve",
+        "item:exnihilosequentia:warped_sieve"
+    ]
+}

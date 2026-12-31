@@ -1,0 +1,7 @@
+{
+    "id": "start:material_blocks",
+    "name": "Material Blocks",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:(?!raw_).+(?<!_(dust|hazard_sign|coil))_block"
+}

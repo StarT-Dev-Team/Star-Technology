@@ -1,0 +1,21 @@
+{
+    "id": "start:diode",
+    "name": "Diodes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_diode",
+        "item:gtceu:hv_diode",
+        "item:gtceu:iv_diode",
+        "item:gtceu:luv_diode",
+        "item:gtceu:lv_diode",
+        "item:gtceu:mv_diode",
+        "item:gtceu:opv_diode",
+        "item:gtceu:uev_diode",
+        "item:gtceu:uhv_diode",
+        "item:gtceu:uiv_diode",
+        "item:gtceu:uv_diode",
+        "item:gtceu:uxv_diode",
+        "item:gtceu:zpm_diode"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_prismarine",
+    "name": "Chipped Prismarine",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:prismarine"
+    ],
+    "exclusions": [
+        "item:minecraft:prismarine"
+    ]
+}

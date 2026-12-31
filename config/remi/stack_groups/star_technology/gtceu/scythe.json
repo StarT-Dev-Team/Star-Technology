@@ -1,0 +1,32 @@
+{
+    "id": "start:scythe",
+    "name": "Scythes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_scythe",
+        "item:gtceu:blue_steel_scythe",
+        "item:gtceu:bronze_scythe",
+        "item:gtceu:cobalt_brass_scythe",
+        "item:gtceu:damascus_steel_scythe",
+        "item:gtceu:diamond_scythe",
+        "item:gtceu:duranium_scythe",
+        "item:gtceu:hsse_scythe",
+        "item:gtceu:invar_scythe",
+        "item:gtceu:iron_scythe",
+        "item:gtceu:naquadah_alloy_scythe",
+        "item:gtceu:netherite_scythe",
+        "item:gtceu:neutronium_scythe",
+        "item:gtceu:red_steel_scythe",
+        "item:gtceu:rose_gold_scythe",
+        "item:gtceu:stainless_steel_scythe",
+        "item:gtceu:steel_scythe",
+        "item:gtceu:sterling_silver_scythe",
+        "item:gtceu:titanium_scythe",
+        "item:gtceu:tungsten_carbide_scythe",
+        "item:gtceu:tungsten_steel_scythe",
+        "item:gtceu:ultimet_scythe",
+        "item:gtceu:vanadium_steel_scythe",
+        "item:gtceu:wrought_iron_scythe"
+    ]
+}

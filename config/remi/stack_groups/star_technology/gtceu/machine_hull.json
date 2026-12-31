@@ -1,0 +1,23 @@
+{
+    "id": "start:machine_hull",
+    "name": "Machine Hulls",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_machine_hull",
+        "item:gtceu:hv_machine_hull",
+        "item:gtceu:iv_machine_hull",
+        "item:gtceu:luv_machine_hull",
+        "item:gtceu:lv_machine_hull",
+        "item:gtceu:max_machine_hull",
+        "item:gtceu:mv_machine_hull",
+        "item:gtceu:opv_machine_hull",
+        "item:gtceu:uev_machine_hull",
+        "item:gtceu:uhv_machine_hull",
+        "item:gtceu:uiv_machine_hull",
+        "item:gtceu:ulv_machine_hull",
+        "item:gtceu:uv_machine_hull",
+        "item:gtceu:uxv_machine_hull",
+        "item:gtceu:zpm_machine_hull"
+    ]
+}

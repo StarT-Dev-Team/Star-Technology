@@ -1,0 +1,12 @@
+{
+    "id": "start:pipez_pipes",
+    "name": "Pipez Pipes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:pipez:energy_pipe",
+        "item:pipez:fluid_pipe",
+        "item:pipez:item_pipe",
+        "item:pipez:universal_pipe"
+    ]
+}

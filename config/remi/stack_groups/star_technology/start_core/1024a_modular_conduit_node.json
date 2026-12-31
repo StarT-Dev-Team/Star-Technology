@@ -1,0 +1,19 @@
+{
+    "id": "start:1024a_modular_conduit_node",
+    "name": "1024A Modular Conduit Nodes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_1024a_modular_conduit_node",
+        "item:start_core:iv_1024a_modular_conduit_node",
+        "item:start_core:luv_1024a_modular_conduit_node",
+        "item:start_core:max_1024a_modular_conduit_node",
+        "item:start_core:opv_1024a_modular_conduit_node",
+        "item:start_core:uev_1024a_modular_conduit_node",
+        "item:start_core:uhv_1024a_modular_conduit_node",
+        "item:start_core:uiv_1024a_modular_conduit_node",
+        "item:start_core:uv_1024a_modular_conduit_node",
+        "item:start_core:uxv_1024a_modular_conduit_node",
+        "item:start_core:zpm_1024a_modular_conduit_node"
+    ]
+}

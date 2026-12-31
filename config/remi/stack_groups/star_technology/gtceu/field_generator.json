@@ -1,0 +1,21 @@
+{
+    "id": "start:field_generator",
+    "name": "Field Generators",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_field_generator",
+        "item:gtceu:hv_field_generator",
+        "item:gtceu:iv_field_generator",
+        "item:gtceu:luv_field_generator",
+        "item:gtceu:lv_field_generator",
+        "item:gtceu:mv_field_generator",
+        "item:gtceu:opv_field_generator",
+        "item:gtceu:uev_field_generator",
+        "item:gtceu:uhv_field_generator",
+        "item:gtceu:uiv_field_generator",
+        "item:gtceu:uv_field_generator",
+        "item:gtceu:uxv_field_generator",
+        "item:gtceu:zpm_field_generator"
+    ]
+}

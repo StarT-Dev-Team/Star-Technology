@@ -1,0 +1,17 @@
+{
+    "id": "start:air_and_liquefied_gases",
+    "name": "Air and Liquefied Gases",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:air",
+        "fluid:gtceu:ender_air",
+        "fluid:gtceu:liquid_air",
+        "fluid:gtceu:liquid_ender_air",
+        "fluid:gtceu:liquid_fluorine",
+        "fluid:gtceu:liquid_helium",
+        "fluid:gtceu:liquid_nether_air",
+        "fluid:gtceu:liquid_oxygen",
+        "fluid:gtceu:nether_air"
+    ]
+}

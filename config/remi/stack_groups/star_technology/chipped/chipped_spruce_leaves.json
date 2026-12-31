@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_spruce_leaves",
+    "name": "Chipped Spruce Leaves",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:spruce_leaves"
+    ],
+    "exclusions": [
+        "item:minecraft:spruce_leaves"
+    ]
+}

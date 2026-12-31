@@ -1,0 +1,16 @@
+{
+    "id": "start:infernal_concentrates",
+    "name": "Infernal Concentrates",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:crude_infernal_concentrate",
+        "fluid:gtceu:dissipated_hellish_concentrate",
+        "fluid:gtceu:hellish_concentrate",
+        "fluid:gtceu:hyper_stellar_infernal_concentrate",
+        "fluid:gtceu:infernal_concentrate",
+        "fluid:gtceu:sub_stellar_infernal_concentrate",
+        "fluid:gtceu:super_stellar_infernal_concentrate",
+        "fluid:gtceu:superheated_infernal_concentrate"
+    ]
+}

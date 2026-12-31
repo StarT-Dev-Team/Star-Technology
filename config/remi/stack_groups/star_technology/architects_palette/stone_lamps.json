@@ -1,0 +1,17 @@
+{
+    "id": "start:stone_lamps",
+    "name": "Stone Lamps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:architects_palette:abyssaline_lamp",
+        "item:architects_palette:algal_lamp",
+        "item:architects_palette:calcite_lamp",
+        "item:architects_palette:dripstone_lamp",
+        "item:architects_palette:hadaline_lamp",
+        "item:architects_palette:oracle_lamp",
+        "item:architects_palette:tuff_lamp",
+        "item:architects_palette:wardstone_lamp",
+        "item:architects_palette:wither_lamp"
+    ]
+}

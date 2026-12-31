@@ -1,0 +1,16 @@
+{
+    "id": "start:me_interfaces",
+    "name": "ME Interfaces",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:cable_interface",
+        "item:ae2:interface",
+        "item:expatternprovider:ex_interface",
+        "item:expatternprovider:ex_interface_part",
+        "item:expatternprovider:oversize_interface",
+        "item:expatternprovider:oversize_interface_part",
+        "item:megacells:cable_mega_interface",
+        "item:megacells:mega_interface"
+    ]
+}

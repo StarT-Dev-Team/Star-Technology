@@ -1,0 +1,14 @@
+{
+    "id": "start:me_spatial_cells",
+    "name": "ME Spatial Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:spatial_cell_component_128",
+        "item:ae2:spatial_cell_component_16",
+        "item:ae2:spatial_cell_component_2",
+        "item:ae2:spatial_storage_cell_128",
+        "item:ae2:spatial_storage_cell_16",
+        "item:ae2:spatial_storage_cell_2"
+    ]
+}

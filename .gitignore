@@ -47,6 +47,7 @@
 !config/gtceu.yaml
 !config/modernfix-mixins.properties
 !config/ProjectRed.cfg
+!config/remi/stack_groups/
 !config/sgjourney-common.toml
 !config/spark/config.json
 !config/start_core.yaml

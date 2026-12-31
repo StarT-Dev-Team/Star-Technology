@@ -1,0 +1,7 @@
+{
+    "id": "start:frames",
+    "name": "Frames",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_frame"
+}

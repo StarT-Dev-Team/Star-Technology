@@ -1,0 +1,24 @@
+{
+    "id": "start:pigments",
+    "name": "Pigments",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:black_pigment_dust",
+        "item:start_core:blue_pigment_dust",
+        "item:start_core:brown_pigment_dust",
+        "item:start_core:cyan_pigment_dust",
+        "item:start_core:gray_pigment_dust",
+        "item:start_core:green_pigment_dust",
+        "item:start_core:light_blue_pigment_dust",
+        "item:start_core:light_gray_pigment_dust",
+        "item:start_core:lime_pigment_dust",
+        "item:start_core:magenta_pigment_dust",
+        "item:start_core:orange_pigment_dust",
+        "item:start_core:pink_pigment_dust",
+        "item:start_core:purple_pigment_dust",
+        "item:start_core:red_pigment_dust",
+        "item:start_core:white_pigment_dust",
+        "item:start_core:yellow_pigment_dust"
+    ]
+}
