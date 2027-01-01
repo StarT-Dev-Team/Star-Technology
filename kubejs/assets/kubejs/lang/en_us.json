@@ -15,7 +15,6 @@
 
     "effect.kubejs.reach": "Reach",
 
-
     "item.kubejs.sweetcorn_beer": "Sweetcorn Beer",
     "item.kubejs.sweetcorn_beer.tooltip": "§7A sweet drink that gives you §6Haste",
     "fluid.kubejs.sweetcorn_beer": "Sweetcorn Beer",
@@ -883,7 +882,7 @@
 
     "item.kubejs.reconnaissance_drone": "High-speed Reconnaissance Drone",
     "item.kubejs.reconnaissance_drone.tooltip": "§7A fast and agile drone capable of finding structures scattered across surfaces",
-  
+
     "messages.kubejs.first_join": "Hello %s, welcome to the %s version of Star Technology!",
     "messages.kubejs.updated_version": "You have updated from %s to %s.",
     "messages.kubejs.older_version": "a previous version",
