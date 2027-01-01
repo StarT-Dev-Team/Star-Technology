@@ -309,20 +309,20 @@
 		{
 			can_repeat: true
 			dependencies: ["1820787D031EAB15"]
-			icon: "fluxnetworks:flux_point"
+			icon: "fluxupgrades:tier_1_flux_point"
 			id: "1E4A1D40A74B104B"
 			rewards: [
 				{
 					count: 8
 					id: "510DF7C903067301"
-					item: "fluxnetworks:flux_plug"
+					item: "fluxupgrades:tier_1_flux_plug"
 					team_reward: false
 					type: "item"
 				}
 				{
 					count: 8
 					id: "07000DB7B883DE02"
-					item: "fluxnetworks:flux_point"
+					item: "fluxupgrades:tier_1_flux_point"
 					team_reward: false
 					type: "item"
 				}

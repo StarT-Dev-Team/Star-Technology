@@ -1513,7 +1513,7 @@
 				item: "fluxnetworks:flux_dust"
 				type: "item"
 			}]
-			x: 14.5d
+			x: 15.0d
 			y: -6.0d
 		}
 		{
@@ -1530,12 +1530,16 @@
 				item: "fluxnetworks:flux_controller"
 				type: "item"
 			}]
-			x: 14.5d
+			x: 15.0d
 			y: -4.5d
 		}
 		{
 			dependencies: ["69F43BE9D0935398"]
-			description: ["{ftbquests.power.basic_flux_storage.description}"]
+			description: [
+				"{ftbquests.power.basic_flux_storage.description}"
+				""
+				"{ftbquests.power.flux_exchange.description}"
+			]
 			id: "63BC24882A9477FC"
 			rewards: [{
 				id: "384B4981DDDBAA04"
@@ -1544,15 +1548,21 @@
 			}]
 			tasks: [{
 				id: "660384F905E060F0"
-				item: "fluxnetworks:basic_flux_storage"
+				item: "fluxupgrades:tier_1_flux_storage"
 				type: "item"
 			}]
-			x: 14.5d
-			y: -3.0d
+			x: 16.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["69F43BE9D0935398"]
-			description: ["{ftbquests.power.flux_plug.description}"]
+			description: [
+				"{ftbquests.power.flux_plug.description}"
+				""
+				"{ftbquests.power.flux_tiers.description}"
+				""
+				"{ftbquests.power.flux_exchange.description}"
+			]
 			id: "0B5F19D1FB43ACF5"
 			rewards: [{
 				id: "23884BF1FC5A8D0D"
@@ -1561,15 +1571,21 @@
 			}]
 			tasks: [{
 				id: "4CEF6EE62E77E81C"
-				item: "fluxnetworks:flux_plug"
+				item: "fluxupgrades:tier_1_flux_plug"
 				type: "item"
 			}]
-			x: 16.0d
-			y: -3.5d
+			x: 14.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["69F43BE9D0935398"]
-			description: ["{ftbquests.power.flux_point.description}"]
+			description: [
+				"{ftbquests.power.flux_point.description}"
+				""
+				"{ftbquests.power.flux_tiers.description}"
+				""
+				"{ftbquests.power.flux_exchange.description}"
+			]
 			id: "5F0540C28B46F4B4"
 			rewards: [{
 				id: "6582A6B3D56E143F"
@@ -1578,14 +1594,17 @@
 			}]
 			tasks: [{
 				id: "11D42B54E7FC569D"
-				item: "fluxnetworks:flux_point"
+				item: "fluxupgrades:tier_1_flux_point"
 				type: "item"
 			}]
 			x: 13.0d
-			y: -3.5d
+			y: -4.5d
 		}
 		{
-			dependencies: ["63BC24882A9477FC"]
+			dependencies: [
+				"63BC24882A9477FC"
+				"5EAB5A9BE583F1D5"
+			]
 			description: ["{ftbquests.power.herculean_flux_storage.description}"]
 			id: "0E5CA4D9E70B6765"
 			rewards: [{
@@ -1595,14 +1614,17 @@
 			}]
 			tasks: [{
 				id: "793F4AC360E0901D"
-				item: "fluxnetworks:herculean_flux_storage"
+				item: "fluxupgrades:tier_2_flux_storage"
 				type: "item"
 			}]
-			x: 14.5d
-			y: -2.0d
+			x: 16.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["0E5CA4D9E70B6765"]
+			dependencies: [
+				"0E5CA4D9E70B6765"
+				"5C4C868D08B4DE6F"
+			]
 			description: ["{ftbquests.power.gargantuan_flux_storage.description}"]
 			id: "25E66BD9F536A3F2"
 			rewards: [{
@@ -1612,11 +1634,280 @@
 			}]
 			tasks: [{
 				id: "5ADC12CE566588F7"
-				item: "fluxnetworks:gargantuan_flux_storage"
+				item: "fluxupgrades:tier_3_flux_storage"
 				type: "item"
 			}]
-			x: 14.5d
-			y: -1.0d
+			x: 16.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"69F43BE9D0935398"
+				"51F889E1432E4DAD"
+			]
+			description: ["{ftbquests.power.flux_core.description}"]
+			id: "5EAB5A9BE583F1D5"
+			rewards: [{
+				id: "550B79C1116DBD4A"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3275223682AD0017"
+				item: "fluxupgrades:tier_2_flux_core"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"0B5F19D1FB43ACF5"
+				"5EAB5A9BE583F1D5"
+			]
+			id: "406636F348A5B6F0"
+			rewards: [{
+				id: "39683E358409E5BD"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "606B47DA194AC8EC"
+				item: "fluxupgrades:tier_2_flux_plug"
+				type: "item"
+			}]
+			x: 14.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"5F0540C28B46F4B4"
+				"5EAB5A9BE583F1D5"
+			]
+			id: "31FFDACF3BA279BD"
+			rewards: [{
+				id: "2FC9DA8B7E9B6717"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4FCC1D7CB3F3CB6A"
+				item: "fluxupgrades:tier_2_flux_point"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"5EAB5A9BE583F1D5"
+				"0055CE82469F239C"
+			]
+			id: "5C4C868D08B4DE6F"
+			rewards: [{
+				id: "7E5DC3B69413E912"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "456DBE159FD3A0FA"
+				item: "fluxupgrades:tier_3_flux_core"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"406636F348A5B6F0"
+				"5C4C868D08B4DE6F"
+			]
+			id: "71B28BB4F24BF4DF"
+			rewards: [{
+				id: "7A5AD72ABB678C0E"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "13F8FD96BC635AD4"
+				item: "fluxupgrades:tier_3_flux_plug"
+				type: "item"
+			}]
+			x: 14.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"31FFDACF3BA279BD"
+				"5C4C868D08B4DE6F"
+			]
+			id: "5557279D2A0D19EF"
+			rewards: [{
+				id: "22F8224A13F7A407"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3EA6D6D94FB774D8"
+				item: "fluxupgrades:tier_3_flux_point"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"5C4C868D08B4DE6F"
+				"5D107FD21879F54B"
+			]
+			id: "555489DA954BC2E0"
+			rewards: [{
+				id: "2A70013579D47DAB"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "25E11060AB707100"
+				item: "fluxupgrades:tier_4_flux_core"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"71B28BB4F24BF4DF"
+				"555489DA954BC2E0"
+			]
+			id: "324D4228715839A6"
+			rewards: [{
+				id: "3EB6209CBB770C89"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3F14916B46AD0FD7"
+				item: "fluxupgrades:tier_4_flux_plug"
+				type: "item"
+			}]
+			x: 14.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5557279D2A0D19EF"
+				"555489DA954BC2E0"
+			]
+			id: "54D0EC43866CB6A5"
+			rewards: [{
+				id: "4B692149ECA1430B"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7FD23A8394DF147F"
+				item: "fluxupgrades:tier_4_flux_point"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"25E66BD9F536A3F2"
+				"555489DA954BC2E0"
+			]
+			description: ["{ftbquests.power.colossal_flux_storage.description}"]
+			id: "14D3F678C25B6850"
+			rewards: [{
+				id: "69D8851FCACE858D"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6670E00D1191196E"
+				item: "fluxupgrades:tier_4_flux_storage"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"555489DA954BC2E0"
+				"007D5B58CBF1BBE2"
+			]
+			id: "532461AA6DE7D346"
+			rewards: [{
+				id: "5D1A773996712664"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5AC03D7BCA6271D2"
+				item: "fluxupgrades:tier_5_flux_core"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"324D4228715839A6"
+				"532461AA6DE7D346"
+			]
+			id: "3B58BB88A0259712"
+			rewards: [{
+				id: "7397A2E090E3D576"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "779248E739FE13D7"
+				item: "fluxupgrades:tier_5_flux_plug"
+				type: "item"
+			}]
+			x: 14.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"54D0EC43866CB6A5"
+				"532461AA6DE7D346"
+			]
+			id: "526F364FA3344F0F"
+			rewards: [{
+				id: "73DF5A457A55828A"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "23BCDF1841E3229D"
+				item: "fluxupgrades:tier_5_flux_point"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"14D3F678C25B6850"
+				"532461AA6DE7D346"
+			]
+			description: ["{ftbquests.power.titanic_flux_storage.description}"]
+			id: "63255FC6E32CE32C"
+			rewards: [{
+				id: "2BF4A191F59A5EC2"
+				item: "kubejs:coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D7FACA70B5A17F4"
+				item: "fluxupgrades:tier_5_flux_storage"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -0.5d
 		}
 		{
 			dependencies: [

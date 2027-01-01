@@ -14,7 +14,7 @@
     let $BlockStateProperties = Java.loadClass('net.minecraft.world.level.block.state.properties.BlockStateProperties');
     let $Boolean = Java.loadClass('java.lang.Boolean');
     let $Conversion = Java.loadClass(/** @type {any} */ ('net.povstalec.sgjourney.common.misc.Conversion'));
-    let $TileFluxPoint = Java.loadClass(/** @type {any} */ ('sonar.fluxnetworks.common.device.TileFluxPoint'));
+    let $TileFluxPoint = Java.loadClass(/** @type {any} */ ('com.trulyno.fluxupgrades.device.TieredTileFluxPoint'));
 
     defineScene('classic_stargate', (scene, util) => {
         resetScene(scene, 9, true);
@@ -204,7 +204,7 @@
         revealBlocks(scene, [
             {
                 pos: csgInterface.pos.offset(-1, 0, 0),
-                state: block('fluxnetworks:flux_point'),
+                state: block('fluxupgrades:tier_1_flux_point'),
             },
         ]);
 
@@ -214,7 +214,7 @@
             .world()
             .setBlock(
                 csgInterface.pos.offset(-1, 0, 0),
-                block('fluxnetworks:flux_point').setValue($BlockStateProperties.EAST, $Boolean.valueOf(true)),
+                block('fluxupgrades:tier_1_flux_point').setValue($BlockStateProperties.EAST, $Boolean.valueOf(true)),
                 false
             );
 
