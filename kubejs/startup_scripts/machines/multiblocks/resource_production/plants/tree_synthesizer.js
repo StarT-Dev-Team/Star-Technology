@@ -8,6 +8,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
             GTRecipeModifiers.OC_NON_PERFECT_SUBTICK,
             GTRecipeModifiers.BATCH_MODE,
         ])
+        .allowMobSpawning(false)
         .appearanceBlock(() => Block.getBlock('gtceu:robust_machine_casing'))
         .pattern((definition) =>
             newFactoryBlockPattern([
