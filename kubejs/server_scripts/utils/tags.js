@@ -208,6 +208,7 @@ ServerEvents.tags('block', (event) => {
     isModLoaded('kubejs', () => event.add('forge:mineable/wrench', /^kubejs:.*/));
     isModLoaded('thermal', () => event.add('forge:mineable/wrench', /^thermal:.*/));
     isModLoaded('fluxnetworks', () => event.add('forge:mineable/wrench', /^fluxnetworks:.*/));
+    isModLoaded('fluxupgrades', () => event.add('forge:mineable/wrench', /^fluxupgrades:.*/));
     isModLoaded('modularrouters', () => event.add('forge:mineable/wrench', /^modularrouters:.*/));
     isModLoaded('trashcans', () => event.add('forge:mineable/wrench', /^trashcans:.*/));
 
