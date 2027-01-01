@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_stripped_mangrove_log",
+    "name": "Chipped Stripped Mangrove Log",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:stripped_mangrove_log"
+    ],
+    "exclusions": [
+        "item:minecraft:stripped_mangrove_log"
+    ]
+}

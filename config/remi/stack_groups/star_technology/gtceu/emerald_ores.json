@@ -1,0 +1,22 @@
+{
+    "id": "start:emerald_ores",
+    "name": "Emerald Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_emerald_ore",
+        "item:gtceu:blackstone_emerald_ore",
+        "item:gtceu:deepslate_emerald_ore",
+        "item:gtceu:emerald_ore",
+        "item:gtceu:endstone_emerald_ore",
+        "item:gtceu:gravel_emerald_ore",
+        "item:gtceu:marble_emerald_ore",
+        "item:gtceu:netherrack_emerald_ore",
+        "item:gtceu:red_granite_emerald_ore",
+        "item:gtceu:red_sand_emerald_ore",
+        "item:gtceu:sand_emerald_ore",
+        "item:gtceu:tuff_emerald_ore",
+        "item:minecraft:deepslate_emerald_ore",
+        "item:minecraft:emerald_ore"
+    ]
+}

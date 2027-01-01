@@ -1,0 +1,12 @@
+{
+    "id": "start:create_cardboard_armor",
+    "name": "Cardboard Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cardboard_boots",
+        "item:create:cardboard_chestplate",
+        "item:create:cardboard_helmet",
+        "item:create:cardboard_leggings"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "id": "start:fruit_tinctures",
+    "name": "Fruit Tinctures",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:start_core:apatite_fruit_tincture",
+        "fluid:start_core:certus_quartz_fruit_tincture",
+        "fluid:start_core:chromite_fruit_tincture",
+        "fluid:start_core:cobaltite_fruit_tincture",
+        "fluid:start_core:concentrated_debris_fruit_tincture",
+        "fluid:start_core:concentrated_naquadah_fruit_tincture",
+        "fluid:start_core:debris_fruit_tincture",
+        "fluid:start_core:lepidolite_fruit_tincture",
+        "fluid:start_core:magnesite_fruit_tincture",
+        "fluid:start_core:monazite_fruit_tincture",
+        "fluid:start_core:naquadah_fruit_tincture",
+        "fluid:start_core:pyrochlore_fruit_tincture",
+        "fluid:start_core:pyrolusite_fruit_tincture",
+        "fluid:start_core:rare_earth_fruit_tincture",
+        "fluid:start_core:spessartine_fruit_tincture",
+        "fluid:start_core:topaz_fruit_tincture",
+        "fluid:start_core:vanadium_magnetite_fruit_tincture"
+    ]
+}

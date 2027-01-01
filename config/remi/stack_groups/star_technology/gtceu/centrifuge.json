@@ -1,0 +1,19 @@
+{
+    "id": "start:centrifuge",
+    "name": "Centrifuges",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_centrifuge",
+        "item:gtceu:hv_centrifuge",
+        "item:gtceu:iv_centrifuge",
+        "item:gtceu:luv_centrifuge",
+        "item:gtceu:lv_centrifuge",
+        "item:gtceu:mv_centrifuge",
+        "item:gtceu:uev_centrifuge",
+        "item:gtceu:uhv_centrifuge",
+        "item:gtceu:uiv_centrifuge",
+        "item:gtceu:uv_centrifuge",
+        "item:gtceu:zpm_centrifuge"
+    ]
+}

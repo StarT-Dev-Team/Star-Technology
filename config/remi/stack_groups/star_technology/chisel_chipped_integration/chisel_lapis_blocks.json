@@ -1,0 +1,17 @@
+{
+    "id": "start:chisel_lapis_blocks",
+    "name": "Chisel Lapis Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:gem_lapis_cobble",
+        "item:chisel_chipped_integration:gem_lapis_gold_encrusted",
+        "item:chisel_chipped_integration:gem_lapis_masonry",
+        "item:chisel_chipped_integration:gem_lapis_panel",
+        "item:chisel_chipped_integration:gem_lapis_shiny_tile",
+        "item:chisel_chipped_integration:gem_lapis_smooth",
+        "item:chisel_chipped_integration:gem_lapis_tile",
+        "item:chisel_chipped_integration:gem_lapis_wood_framed",
+        "item:chisel_chipped_integration:gem_lapis_zelda"
+    ]
+}

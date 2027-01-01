@@ -1,0 +1,24 @@
+{
+    "id": "start:glowing_rgb_lamps",
+    "name": "Glowing RGB Lamps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:lamp_rgb_glowing_black",
+        "item:xycraft_world:lamp_rgb_glowing_blue",
+        "item:xycraft_world:lamp_rgb_glowing_brown",
+        "item:xycraft_world:lamp_rgb_glowing_cyan",
+        "item:xycraft_world:lamp_rgb_glowing_gray",
+        "item:xycraft_world:lamp_rgb_glowing_green",
+        "item:xycraft_world:lamp_rgb_glowing_light_blue",
+        "item:xycraft_world:lamp_rgb_glowing_light_gray",
+        "item:xycraft_world:lamp_rgb_glowing_lime",
+        "item:xycraft_world:lamp_rgb_glowing_magenta",
+        "item:xycraft_world:lamp_rgb_glowing_orange",
+        "item:xycraft_world:lamp_rgb_glowing_pink",
+        "item:xycraft_world:lamp_rgb_glowing_purple",
+        "item:xycraft_world:lamp_rgb_glowing_red",
+        "item:xycraft_world:lamp_rgb_glowing_white",
+        "item:xycraft_world:lamp_rgb_glowing_yellow"
+    ]
+}

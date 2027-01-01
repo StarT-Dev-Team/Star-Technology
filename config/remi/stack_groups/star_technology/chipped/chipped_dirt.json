@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_dirt",
+    "name": "Chipped Dirt",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:dirt"
+    ],
+    "exclusions": [
+        "item:minecraft:dirt"
+    ]
+}

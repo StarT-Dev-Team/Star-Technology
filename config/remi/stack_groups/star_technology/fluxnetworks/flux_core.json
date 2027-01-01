@@ -1,0 +1,13 @@
+{
+    "id": "start:flux_core",
+    "name": "Flux Cores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:fluxnetworks:flux_core",
+        "item:fluxupgrades:tier_2_flux_core",
+        "item:fluxupgrades:tier_3_flux_core",
+        "item:fluxupgrades:tier_4_flux_core",
+        "item:fluxupgrades:tier_5_flux_core"
+    ]
+}

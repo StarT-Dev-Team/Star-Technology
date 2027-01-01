@@ -1,0 +1,24 @@
+{
+    "id": "start:sky_stone_blocks",
+    "name": "Sky Stone Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:sky_stone_block",
+        "item:ae2:sky_stone_brick",
+        "item:ae2:sky_stone_brick_slab",
+        "item:ae2:sky_stone_brick_stairs",
+        "item:ae2:sky_stone_brick_wall",
+        "item:ae2:sky_stone_slab",
+        "item:ae2:sky_stone_small_brick",
+        "item:ae2:sky_stone_small_brick_slab",
+        "item:ae2:sky_stone_small_brick_stairs",
+        "item:ae2:sky_stone_small_brick_wall",
+        "item:ae2:sky_stone_stairs",
+        "item:ae2:sky_stone_wall",
+        "item:ae2:smooth_sky_stone_block",
+        "item:ae2:smooth_sky_stone_slab",
+        "item:ae2:smooth_sky_stone_stairs",
+        "item:ae2:smooth_sky_stone_wall"
+    ]
+}

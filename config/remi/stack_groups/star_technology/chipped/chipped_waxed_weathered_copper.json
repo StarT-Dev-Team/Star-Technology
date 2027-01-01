@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_waxed_weathered_copper",
+    "name": "Chipped Waxed Weathered Copper",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:waxed_weathered_copper"
+    ],
+    "exclusions": [
+        "item:minecraft:waxed_weathered_copper"
+    ]
+}

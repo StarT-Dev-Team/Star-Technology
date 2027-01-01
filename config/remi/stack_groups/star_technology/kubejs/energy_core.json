@@ -1,0 +1,14 @@
+{
+    "id": "start:energy_core",
+    "name": "Energy Cores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ev_energy_core",
+        "item:kubejs:iv_energy_core",
+        "item:kubejs:luv_energy_core",
+        "item:kubejs:uhv_energy_core",
+        "item:kubejs:uv_energy_core",
+        "item:kubejs:zpm_energy_core"
+    ]
+}

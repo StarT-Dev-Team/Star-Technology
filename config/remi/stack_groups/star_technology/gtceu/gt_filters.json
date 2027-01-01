@@ -1,0 +1,13 @@
+{
+    "id": "start:gt_filters",
+    "name": "GregTech Filters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:fluid_filter",
+        "item:gtceu:fluid_tag_filter",
+        "item:gtceu:item_filter",
+        "item:gtceu:item_smart_filter",
+        "item:gtceu:item_tag_filter"
+    ]
+}

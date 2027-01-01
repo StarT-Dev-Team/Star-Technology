@@ -1,0 +1,11 @@
+{
+    "id": "start:absolute_parallel_hatch",
+    "name": "Absolute Parallel Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:uev_absolute_parallel_hatch",
+        "item:start_core:uhv_absolute_parallel_hatch",
+        "item:start_core:uiv_absolute_parallel_hatch"
+    ]
+}

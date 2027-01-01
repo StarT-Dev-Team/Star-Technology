@@ -1,0 +1,19 @@
+{
+    "id": "start:distillery",
+    "name": "Distilleries",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_distillery",
+        "item:gtceu:hv_distillery",
+        "item:gtceu:iv_distillery",
+        "item:gtceu:luv_distillery",
+        "item:gtceu:lv_distillery",
+        "item:gtceu:mv_distillery",
+        "item:gtceu:uev_distillery",
+        "item:gtceu:uhv_distillery",
+        "item:gtceu:uiv_distillery",
+        "item:gtceu:uv_distillery",
+        "item:gtceu:zpm_distillery"
+    ]
+}

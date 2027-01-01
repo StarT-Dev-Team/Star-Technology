@@ -1,0 +1,15 @@
+{
+    "id": "start:certus_quartz_tools",
+    "name": "Certus Quartz Tools",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:certus_quartz_axe",
+        "item:ae2:certus_quartz_cutting_knife",
+        "item:ae2:certus_quartz_hoe",
+        "item:ae2:certus_quartz_pickaxe",
+        "item:ae2:certus_quartz_shovel",
+        "item:ae2:certus_quartz_sword",
+        "item:ae2:certus_quartz_wrench"
+    ]
+}

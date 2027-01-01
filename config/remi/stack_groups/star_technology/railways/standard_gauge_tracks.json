@@ -1,0 +1,25 @@
+{
+    "id": "start:standard_gauge_tracks",
+    "name": "Standard Gauge Tracks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:railways:track_acacia",
+        "item:railways:track_bamboo",
+        "item:railways:track_birch",
+        "item:railways:track_blackstone",
+        "item:railways:track_cherry",
+        "item:railways:track_crimson",
+        "item:railways:track_dark_oak",
+        "item:railways:track_ender",
+        "item:railways:track_jungle",
+        "item:railways:track_mangrove",
+        "item:railways:track_monorail",
+        "item:railways:track_oak",
+        "item:railways:track_phantom",
+        "item:railways:track_spruce",
+        "item:railways:track_stripped_bamboo",
+        "item:railways:track_tieless",
+        "item:railways:track_warped"
+    ]
+}

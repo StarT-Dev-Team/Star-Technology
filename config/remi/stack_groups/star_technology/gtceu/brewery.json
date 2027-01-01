@@ -1,0 +1,19 @@
+{
+    "id": "start:brewery",
+    "name": "Breweries",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_brewery",
+        "item:gtceu:hv_brewery",
+        "item:gtceu:iv_brewery",
+        "item:gtceu:luv_brewery",
+        "item:gtceu:lv_brewery",
+        "item:gtceu:mv_brewery",
+        "item:gtceu:uev_brewery",
+        "item:gtceu:uhv_brewery",
+        "item:gtceu:uiv_brewery",
+        "item:gtceu:uv_brewery",
+        "item:gtceu:zpm_brewery"
+    ]
+}

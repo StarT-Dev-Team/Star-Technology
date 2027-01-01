@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_hay_block",
+    "name": "Chipped Hay Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:hay_block"
+    ],
+    "exclusions": [
+        "item:minecraft:hay_block"
+    ]
+}

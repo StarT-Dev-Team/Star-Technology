@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_glaxx",
+    "name": "Glaxx Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:glaxx_block_0",
+        "item:xtonesreworked:glaxx_block_1",
+        "item:xtonesreworked:glaxx_block_10",
+        "item:xtonesreworked:glaxx_block_11",
+        "item:xtonesreworked:glaxx_block_12",
+        "item:xtonesreworked:glaxx_block_13",
+        "item:xtonesreworked:glaxx_block_14",
+        "item:xtonesreworked:glaxx_block_15",
+        "item:xtonesreworked:glaxx_block_2",
+        "item:xtonesreworked:glaxx_block_3",
+        "item:xtonesreworked:glaxx_block_4",
+        "item:xtonesreworked:glaxx_block_5",
+        "item:xtonesreworked:glaxx_block_6",
+        "item:xtonesreworked:glaxx_block_7",
+        "item:xtonesreworked:glaxx_block_8",
+        "item:xtonesreworked:glaxx_block_9"
+    ]
+}

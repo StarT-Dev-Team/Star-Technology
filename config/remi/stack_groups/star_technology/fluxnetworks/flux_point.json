@@ -1,0 +1,14 @@
+{
+    "id": "start:flux_point",
+    "name": "Flux Points",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:fluxnetworks:flux_point",
+        "item:fluxupgrades:tier_1_flux_point",
+        "item:fluxupgrades:tier_2_flux_point",
+        "item:fluxupgrades:tier_3_flux_point",
+        "item:fluxupgrades:tier_4_flux_point",
+        "item:fluxupgrades:tier_5_flux_point"
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "id": "start:sensor",
+    "name": "Sensors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_sensor",
+        "item:gtceu:hv_sensor",
+        "item:gtceu:iv_sensor",
+        "item:gtceu:luv_sensor",
+        "item:gtceu:lv_sensor",
+        "item:gtceu:mv_sensor",
+        "item:gtceu:opv_sensor",
+        "item:gtceu:uev_sensor",
+        "item:gtceu:uhv_sensor",
+        "item:gtceu:uiv_sensor",
+        "item:gtceu:uv_sensor",
+        "item:gtceu:uxv_sensor",
+        "item:gtceu:zpm_sensor"
+    ]
+}

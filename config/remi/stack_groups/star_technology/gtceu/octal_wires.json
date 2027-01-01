@@ -1,0 +1,7 @@
+{
+    "id": "start:octal_wires",
+    "name": "Octal Wires",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_octal_wire"
+}

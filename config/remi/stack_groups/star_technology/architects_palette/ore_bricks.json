@@ -1,0 +1,29 @@
+{
+    "id": "start:ore_bricks",
+    "name": "Ore Bricks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:architects_palette:chiseled_coal_ore_bricks",
+        "item:architects_palette:chiseled_diamond_ore_bricks",
+        "item:architects_palette:chiseled_emerald_ore_bricks",
+        "item:architects_palette:chiseled_gold_ore_bricks",
+        "item:architects_palette:chiseled_iron_ore_bricks",
+        "item:architects_palette:chiseled_lapis_ore_bricks",
+        "item:architects_palette:chiseled_redstone_ore_bricks",
+        "item:architects_palette:coal_ore_bricks",
+        "item:architects_palette:cracked_coal_ore_bricks",
+        "item:architects_palette:cracked_diamond_ore_bricks",
+        "item:architects_palette:cracked_emerald_ore_bricks",
+        "item:architects_palette:cracked_gold_ore_bricks",
+        "item:architects_palette:cracked_iron_ore_bricks",
+        "item:architects_palette:cracked_lapis_ore_bricks",
+        "item:architects_palette:cracked_redstone_ore_bricks",
+        "item:architects_palette:diamond_ore_bricks",
+        "item:architects_palette:emerald_ore_bricks",
+        "item:architects_palette:gold_ore_bricks",
+        "item:architects_palette:iron_ore_bricks",
+        "item:architects_palette:lapis_ore_bricks",
+        "item:architects_palette:redstone_ore_bricks"
+    ]
+}

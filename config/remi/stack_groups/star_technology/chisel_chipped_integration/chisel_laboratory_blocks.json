@@ -1,0 +1,24 @@
+{
+    "id": "start:chisel_laboratory_blocks",
+    "name": "Chisel Laboratory Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:laboratory_checkered_tiles",
+        "item:chisel_chipped_integration:laboratory_colsole",
+        "item:chisel_chipped_integration:laboratory_dark_medium_tiles",
+        "item:chisel_chipped_integration:laboratory_dotted_panel",
+        "item:chisel_chipped_integration:laboratory_fuzzy_screen",
+        "item:chisel_chipped_integration:laboratory_large_steel",
+        "item:chisel_chipped_integration:laboratory_large_tiles",
+        "item:chisel_chipped_integration:laboratory_left_faced_arrows",
+        "item:chisel_chipped_integration:laboratory_medium_tiles",
+        "item:chisel_chipped_integration:laboratory_right_faced_arrows",
+        "item:chisel_chipped_integration:laboratory_roundel",
+        "item:chisel_chipped_integration:laboratory_screen",
+        "item:chisel_chipped_integration:laboratory_small_steel",
+        "item:chisel_chipped_integration:laboratory_tiles",
+        "item:chisel_chipped_integration:laboratory_vents",
+        "item:chisel_chipped_integration:laboratory_white_panel"
+    ]
+}

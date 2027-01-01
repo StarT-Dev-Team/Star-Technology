@@ -1,0 +1,12 @@
+{
+    "id": "start:thermal_beekeeper_armor",
+    "name": "Beekeeper Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:beekeeper_boots",
+        "item:thermal:beekeeper_chestplate",
+        "item:thermal:beekeeper_helmet",
+        "item:thermal:beekeeper_leggings"
+    ]
+}

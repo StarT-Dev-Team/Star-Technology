@@ -1,0 +1,22 @@
+{
+    "id": "start:transformer_16a",
+    "name": "Transformers 16A",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_transformer_16a",
+        "item:gtceu:hv_transformer_16a",
+        "item:gtceu:iv_transformer_16a",
+        "item:gtceu:luv_transformer_16a",
+        "item:gtceu:lv_transformer_16a",
+        "item:gtceu:mv_transformer_16a",
+        "item:gtceu:opv_transformer_16a",
+        "item:gtceu:uev_transformer_16a",
+        "item:gtceu:uhv_transformer_16a",
+        "item:gtceu:uiv_transformer_16a",
+        "item:gtceu:ulv_transformer_16a",
+        "item:gtceu:uv_transformer_16a",
+        "item:gtceu:uxv_transformer_16a",
+        "item:gtceu:zpm_transformer_16a"
+    ]
+}

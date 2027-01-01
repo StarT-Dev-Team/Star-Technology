@@ -1,0 +1,11 @@
+{
+    "id": "start:ender_link_covers",
+    "name": "Ender Link Covers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ender_fluid_link_cover",
+        "item:gtceu:ender_item_link_cover",
+        "item:gtceu:ender_redstone_link_cover"
+    ]
+}

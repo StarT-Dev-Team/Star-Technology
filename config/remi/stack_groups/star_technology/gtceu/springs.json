@@ -1,0 +1,7 @@
+{
+    "id": "start:springs",
+    "name": "Springs",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:(?!small_).+_spring"
+}

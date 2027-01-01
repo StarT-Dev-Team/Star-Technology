@@ -1,0 +1,19 @@
+{
+    "id": "start:assembler",
+    "name": "Assemblers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_assembler",
+        "item:gtceu:hv_assembler",
+        "item:gtceu:iv_assembler",
+        "item:gtceu:luv_assembler",
+        "item:gtceu:lv_assembler",
+        "item:gtceu:mv_assembler",
+        "item:gtceu:uev_assembler",
+        "item:gtceu:uhv_assembler",
+        "item:gtceu:uiv_assembler",
+        "item:gtceu:uv_assembler",
+        "item:gtceu:zpm_assembler"
+    ]
+}

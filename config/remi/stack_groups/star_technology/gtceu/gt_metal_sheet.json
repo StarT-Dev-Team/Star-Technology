@@ -1,0 +1,24 @@
+{
+    "id": "start:gt_metal_sheet",
+    "name": "GregTech Metal Sheets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:black_metal_sheet",
+        "item:gtceu:blue_metal_sheet",
+        "item:gtceu:brown_metal_sheet",
+        "item:gtceu:cyan_metal_sheet",
+        "item:gtceu:gray_metal_sheet",
+        "item:gtceu:green_metal_sheet",
+        "item:gtceu:light_blue_metal_sheet",
+        "item:gtceu:light_gray_metal_sheet",
+        "item:gtceu:lime_metal_sheet",
+        "item:gtceu:magenta_metal_sheet",
+        "item:gtceu:orange_metal_sheet",
+        "item:gtceu:pink_metal_sheet",
+        "item:gtceu:purple_metal_sheet",
+        "item:gtceu:red_metal_sheet",
+        "item:gtceu:white_metal_sheet",
+        "item:gtceu:yellow_metal_sheet"
+    ]
+}

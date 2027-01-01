@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_iron_bars",
+    "name": "Chipped Iron Bars",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:iron_bars"
+    ],
+    "exclusions": [
+        "item:minecraft:iron_bars"
+    ]
+}

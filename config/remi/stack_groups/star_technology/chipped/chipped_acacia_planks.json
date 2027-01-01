@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_acacia_planks",
+    "name": "Chipped Acacia Planks",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:acacia_planks"
+    ],
+    "exclusions": [
+        "item:minecraft:acacia_planks"
+    ]
+}

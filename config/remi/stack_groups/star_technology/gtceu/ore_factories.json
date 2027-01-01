@@ -1,0 +1,14 @@
+{
+    "id": "start:ore_factories",
+    "name": "Ore Factories",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:bulk_ore_processing_array",
+        "item:gtceu:electric_ore_factory",
+        "item:gtceu:ore_processing_plant",
+        "item:gtceu:primitive_ore_factory",
+        "item:gtceu:steam_ore_factory",
+        "item:gtceu:super_electric_ore_factory"
+    ]
+}

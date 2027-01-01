@@ -1,0 +1,24 @@
+{
+    "id": "start:framed_slopes",
+    "name": "Framed Slopes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_corner_slope",
+        "item:framedblocks:framed_divided_slope",
+        "item:framedblocks:framed_double_half_slope",
+        "item:framedblocks:framed_double_slope",
+        "item:framedblocks:framed_double_threeway_corner",
+        "item:framedblocks:framed_double_threeway_corner_pillar",
+        "item:framedblocks:framed_elevated_double_slope_edge",
+        "item:framedblocks:framed_elevated_slope_edge",
+        "item:framedblocks:framed_half_slope",
+        "item:framedblocks:framed_inner_corner_slope",
+        "item:framedblocks:framed_inner_threeway_corner",
+        "item:framedblocks:framed_slope",
+        "item:framedblocks:framed_slope_edge",
+        "item:framedblocks:framed_stacked_slope_edge",
+        "item:framedblocks:framed_threeway_corner",
+        "item:framedblocks:framed_threeway_corner_pillar"
+    ]
+}

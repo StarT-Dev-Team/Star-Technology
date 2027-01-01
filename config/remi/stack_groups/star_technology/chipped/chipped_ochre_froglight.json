@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_ochre_froglight",
+    "name": "Chipped Ochre Froglight",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:ochre_froglight"
+    ],
+    "exclusions": [
+        "item:minecraft:ochre_froglight"
+    ]
+}

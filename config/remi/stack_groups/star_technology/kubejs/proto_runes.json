@@ -1,0 +1,11 @@
+{
+    "id": "start:proto_runes",
+    "name": "Proto Runes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:proto_energized_rune",
+        "item:kubejs:proto_lunarus_rune",
+        "item:kubejs:proto_solarus_rune"
+    ]
+}

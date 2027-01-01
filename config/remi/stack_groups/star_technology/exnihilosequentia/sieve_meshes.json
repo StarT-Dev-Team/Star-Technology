@@ -1,0 +1,11 @@
+{
+    "id": "start:sieve_meshes",
+    "name": "Sieve Meshes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:exnihilosequentia:flint_mesh",
+        "item:exnihilosequentia:iron_mesh",
+        "item:exnihilosequentia:string_mesh"
+    ]
+}

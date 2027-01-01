@@ -1,0 +1,14 @@
+{
+    "id": "start:rechiseled_scoria",
+    "name": "Rechiseled Scoria",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:scoria_cut_polished_connecting",
+        "item:rechiseledcreate:scoria_cut_polished_slab_connecting",
+        "item:rechiseledcreate:scoria_cut_polished_stairs_connecting",
+        "item:rechiseledcreate:scoria_cut_small_brick_connecting",
+        "item:rechiseledcreate:scoria_cut_small_brick_slab_connecting",
+        "item:rechiseledcreate:scoria_cut_small_brick_stairs_connecting"
+    ]
+}

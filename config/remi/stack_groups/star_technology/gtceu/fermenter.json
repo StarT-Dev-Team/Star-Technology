@@ -1,0 +1,19 @@
+{
+    "id": "start:fermenter",
+    "name": "Fermenters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_fermenter",
+        "item:gtceu:hv_fermenter",
+        "item:gtceu:iv_fermenter",
+        "item:gtceu:luv_fermenter",
+        "item:gtceu:lv_fermenter",
+        "item:gtceu:mv_fermenter",
+        "item:gtceu:uev_fermenter",
+        "item:gtceu:uhv_fermenter",
+        "item:gtceu:uiv_fermenter",
+        "item:gtceu:uv_fermenter",
+        "item:gtceu:zpm_fermenter"
+    ]
+}

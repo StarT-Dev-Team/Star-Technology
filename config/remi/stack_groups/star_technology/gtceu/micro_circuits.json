@@ -1,0 +1,13 @@
+{
+    "id": "start:micro_circuits",
+    "name": "Micro Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:micro_processor",
+        "item:gtceu:micro_processor_assembly",
+        "item:gtceu:micro_processor_computer",
+        "item:gtceu:micro_processor_mainframe",
+        "item:gtceu:microchip_processor"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "id": "start:crown_ethers",
+    "name": "Crown Ethers and Cryptands",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:gtceu:12_crown_4",
+        "fluid:gtceu:12_crown_4_li",
+        "fluid:gtceu:15_crown_5",
+        "fluid:gtceu:15_crown_5_na",
+        "fluid:gtceu:18_crown_6",
+        "fluid:gtceu:18_crown_6_k",
+        "fluid:gtceu:cryptand",
+        "fluid:gtceu:cryptand_k",
+        "fluid:gtceu:cryptand_li",
+        "fluid:gtceu:cryptand_na"
+    ]
+}

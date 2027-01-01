@@ -1,0 +1,11 @@
+{
+    "id": "start:dynamos",
+    "name": "Dynamos",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:dynamo_compression",
+        "item:thermal:dynamo_lapidary",
+        "item:thermal:dynamo_stirling"
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "id": "start:butchery_knives",
+    "name": "Butchery Knives",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_butchery_knife",
+        "item:gtceu:blue_steel_butchery_knife",
+        "item:gtceu:bronze_butchery_knife",
+        "item:gtceu:cobalt_brass_butchery_knife",
+        "item:gtceu:damascus_steel_butchery_knife",
+        "item:gtceu:diamond_butchery_knife",
+        "item:gtceu:duranium_butchery_knife",
+        "item:gtceu:hsse_butchery_knife",
+        "item:gtceu:invar_butchery_knife",
+        "item:gtceu:iron_butchery_knife",
+        "item:gtceu:naquadah_alloy_butchery_knife",
+        "item:gtceu:netherite_butchery_knife",
+        "item:gtceu:neutronium_butchery_knife",
+        "item:gtceu:red_steel_butchery_knife",
+        "item:gtceu:rose_gold_butchery_knife",
+        "item:gtceu:stainless_steel_butchery_knife",
+        "item:gtceu:steel_butchery_knife",
+        "item:gtceu:sterling_silver_butchery_knife",
+        "item:gtceu:titanium_butchery_knife",
+        "item:gtceu:tungsten_carbide_butchery_knife",
+        "item:gtceu:tungsten_steel_butchery_knife",
+        "item:gtceu:ultimet_butchery_knife",
+        "item:gtceu:vanadium_steel_butchery_knife",
+        "item:gtceu:wrought_iron_butchery_knife"
+    ]
+}

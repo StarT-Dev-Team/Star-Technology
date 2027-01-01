@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_pumpkin",
+    "name": "Chipped Pumpkin",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:pumpkin"
+    ],
+    "exclusions": [
+        "item:minecraft:pumpkin"
+    ]
+}

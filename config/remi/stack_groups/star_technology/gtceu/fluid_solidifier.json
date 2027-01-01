@@ -1,0 +1,19 @@
+{
+    "id": "start:fluid_solidifier",
+    "name": "Fluid Solidifiers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_fluid_solidifier",
+        "item:gtceu:hv_fluid_solidifier",
+        "item:gtceu:iv_fluid_solidifier",
+        "item:gtceu:luv_fluid_solidifier",
+        "item:gtceu:lv_fluid_solidifier",
+        "item:gtceu:mv_fluid_solidifier",
+        "item:gtceu:uev_fluid_solidifier",
+        "item:gtceu:uhv_fluid_solidifier",
+        "item:gtceu:uiv_fluid_solidifier",
+        "item:gtceu:uv_fluid_solidifier",
+        "item:gtceu:zpm_fluid_solidifier"
+    ]
+}

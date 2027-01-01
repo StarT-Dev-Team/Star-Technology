@@ -1,0 +1,24 @@
+{
+    "id": "start:inverted_glowing_rgb_lamps",
+    "name": "Inverted Glowing RGB Lamps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:lamp_rgb_glowing_inverted_black",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_blue",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_brown",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_cyan",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_gray",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_green",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_light_blue",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_light_gray",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_lime",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_magenta",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_orange",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_pink",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_purple",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_red",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_white",
+        "item:xycraft_world:lamp_rgb_glowing_inverted_yellow"
+    ]
+}

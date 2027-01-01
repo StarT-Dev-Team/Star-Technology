@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_mangrove_roots",
+    "name": "Chipped Mangrove Roots",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:mangrove_roots"
+    ],
+    "exclusions": [
+        "item:minecraft:mangrove_roots"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "id": "start:colossal_chest_walls",
+    "name": "Colossal Chest Walls",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:colossalchests:chest_wall_copper",
+        "item:colossalchests:chest_wall_diamond",
+        "item:colossalchests:chest_wall_gold",
+        "item:colossalchests:chest_wall_iron",
+        "item:colossalchests:chest_wall_obsidian",
+        "item:colossalchests:chest_wall_silver",
+        "item:colossalchests:chest_wall_wood"
+    ]
+}

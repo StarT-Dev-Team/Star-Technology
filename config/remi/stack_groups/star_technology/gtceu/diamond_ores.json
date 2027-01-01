@@ -1,0 +1,22 @@
+{
+    "id": "start:diamond_ores",
+    "name": "Diamond Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_diamond_ore",
+        "item:gtceu:blackstone_diamond_ore",
+        "item:gtceu:deepslate_diamond_ore",
+        "item:gtceu:diamond_ore",
+        "item:gtceu:endstone_diamond_ore",
+        "item:gtceu:gravel_diamond_ore",
+        "item:gtceu:marble_diamond_ore",
+        "item:gtceu:netherrack_diamond_ore",
+        "item:gtceu:red_granite_diamond_ore",
+        "item:gtceu:red_sand_diamond_ore",
+        "item:gtceu:sand_diamond_ore",
+        "item:gtceu:tuff_diamond_ore",
+        "item:minecraft:deepslate_diamond_ore",
+        "item:minecraft:diamond_ore"
+    ]
+}

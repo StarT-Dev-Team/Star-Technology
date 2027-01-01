@@ -1,0 +1,17 @@
+{
+    "id": "start:crates",
+    "name": "Crates",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_crate",
+        "item:gtceu:bronze_crate",
+        "item:gtceu:stainless_steel_crate",
+        "item:gtceu:steel_crate",
+        "item:gtceu:titanium_crate",
+        "item:gtceu:tungsten_steel_crate",
+        "item:gtceu:wood_crate",
+        "item:start_core:enriched_naquadah_crate",
+        "item:start_core:neutronium_crate"
+    ]
+}

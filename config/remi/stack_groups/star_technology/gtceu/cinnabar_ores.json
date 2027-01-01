@@ -1,0 +1,19 @@
+{
+    "id": "start:cinnabar_ores",
+    "name": "Cinnabar Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_cinnabar_ore",
+        "item:gtceu:blackstone_cinnabar_ore",
+        "item:gtceu:endstone_cinnabar_ore",
+        "item:gtceu:gravel_cinnabar_ore",
+        "item:gtceu:marble_cinnabar_ore",
+        "item:gtceu:netherrack_cinnabar_ore",
+        "item:gtceu:red_granite_cinnabar_ore",
+        "item:gtceu:red_sand_cinnabar_ore",
+        "item:gtceu:sand_cinnabar_ore",
+        "item:gtceu:tuff_cinnabar_ore",
+        "item:thermal:deepslate_cinnabar_ore"
+    ]
+}

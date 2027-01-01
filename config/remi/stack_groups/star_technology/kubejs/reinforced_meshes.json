@@ -1,0 +1,11 @@
+{
+    "id": "start:reinforced_meshes",
+    "name": "Reinforced Meshes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ancient_netherite_reinforced_mesh",
+        "item:kubejs:netherite_reinforced_mesh",
+        "item:kubejs:voidic_reinforced_mesh"
+    ]
+}

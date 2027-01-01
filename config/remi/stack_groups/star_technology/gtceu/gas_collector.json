@@ -1,0 +1,19 @@
+{
+    "id": "start:gas_collector",
+    "name": "Gas Collectors",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_gas_collector",
+        "item:gtceu:hv_gas_collector",
+        "item:gtceu:iv_gas_collector",
+        "item:gtceu:luv_gas_collector",
+        "item:gtceu:lv_gas_collector",
+        "item:gtceu:mv_gas_collector",
+        "item:gtceu:uev_gas_collector",
+        "item:gtceu:uhv_gas_collector",
+        "item:gtceu:uiv_gas_collector",
+        "item:gtceu:uv_gas_collector",
+        "item:gtceu:zpm_gas_collector"
+    ]
+}

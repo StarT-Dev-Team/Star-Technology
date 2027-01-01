@@ -1,0 +1,14 @@
+{
+    "id": "start:drink_fluids",
+    "name": "Drinks (Fluid)",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:kubejs:apple_cider",
+        "fluid:kubejs:berry_wine",
+        "fluid:kubejs:carrot_ale",
+        "fluid:kubejs:sake",
+        "fluid:kubejs:sweetcorn_beer",
+        "fluid:kubejs:wheat_kvass"
+    ]
+}

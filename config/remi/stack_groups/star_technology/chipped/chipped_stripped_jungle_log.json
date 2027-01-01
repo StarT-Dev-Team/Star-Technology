@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_stripped_jungle_log",
+    "name": "Chipped Stripped Jungle Log",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:stripped_jungle_log"
+    ],
+    "exclusions": [
+        "item:minecraft:stripped_jungle_log"
+    ]
+}

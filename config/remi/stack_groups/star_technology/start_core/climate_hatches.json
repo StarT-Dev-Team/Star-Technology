@@ -1,0 +1,13 @@
+{
+    "id": "start:climate_hatches",
+    "name": "Climate Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:damp_climate_hatch",
+        "item:start_core:desertic_climate_hatch",
+        "item:start_core:frosty_climate_hatch",
+        "item:start_core:scorching_climate_hatch",
+        "item:start_core:tropical_climate_hatch"
+    ]
+}

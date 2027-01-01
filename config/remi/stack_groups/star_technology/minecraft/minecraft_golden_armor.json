@@ -1,0 +1,12 @@
+{
+    "id": "start:minecraft_golden_armor",
+    "name": "Golden Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:minecraft:golden_boots",
+        "item:minecraft:golden_chestplate",
+        "item:minecraft:golden_helmet",
+        "item:minecraft:golden_leggings"
+    ]
+}

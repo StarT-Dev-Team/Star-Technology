@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_purpur_block",
+    "name": "Chipped Purpur Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:purpur_block"
+    ],
+    "exclusions": [
+        "item:minecraft:purpur_block"
+    ]
+}

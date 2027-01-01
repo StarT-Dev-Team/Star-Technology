@@ -1,0 +1,12 @@
+{
+    "id": "start:wetware_circuits",
+    "name": "Wetware Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:wetware_processor",
+        "item:gtceu:wetware_processor_assembly",
+        "item:gtceu:wetware_processor_computer",
+        "item:gtceu:wetware_processor_mainframe"
+    ]
+}

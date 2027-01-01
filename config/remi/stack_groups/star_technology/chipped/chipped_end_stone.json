@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_end_stone",
+    "name": "Chipped End Stone",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:end_stone"
+    ],
+    "exclusions": [
+        "item:minecraft:end_stone"
+    ]
+}

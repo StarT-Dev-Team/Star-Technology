@@ -1,0 +1,19 @@
+{
+    "id": "start:16a_modular_conduit_node",
+    "name": "16A Modular Conduit Nodes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_16a_modular_conduit_node",
+        "item:start_core:iv_16a_modular_conduit_node",
+        "item:start_core:luv_16a_modular_conduit_node",
+        "item:start_core:max_16a_modular_conduit_node",
+        "item:start_core:opv_16a_modular_conduit_node",
+        "item:start_core:uev_16a_modular_conduit_node",
+        "item:start_core:uhv_16a_modular_conduit_node",
+        "item:start_core:uiv_16a_modular_conduit_node",
+        "item:start_core:uv_16a_modular_conduit_node",
+        "item:start_core:uxv_16a_modular_conduit_node",
+        "item:start_core:zpm_16a_modular_conduit_node"
+    ]
+}

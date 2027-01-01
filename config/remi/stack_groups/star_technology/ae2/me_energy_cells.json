@@ -1,0 +1,13 @@
+{
+    "id": "start:me_energy_cells",
+    "name": "ME Energy Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:creative_energy_cell",
+        "item:ae2:dense_energy_cell",
+        "item:ae2:energy_cell",
+        "item:expandedae:exp_energy_cell",
+        "item:megacells:mega_energy_cell"
+    ]
+}

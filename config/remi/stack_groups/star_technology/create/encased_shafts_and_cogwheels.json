@@ -1,0 +1,14 @@
+{
+    "id": "start:encased_shafts_and_cogwheels",
+    "name": "Encased Shafts and Cogwheels",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:andesite_encased_cogwheel",
+        "item:create:andesite_encased_large_cogwheel",
+        "item:create:andesite_encased_shaft",
+        "item:create:brass_encased_cogwheel",
+        "item:create:brass_encased_large_cogwheel",
+        "item:create:brass_encased_shaft"
+    ]
+}

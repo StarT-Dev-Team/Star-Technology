@@ -1,0 +1,13 @@
+{
+    "id": "start:chipped_borderless_bricks",
+    "name": "Chipped Bricks",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:borderless_bricks",
+        "#item:chipped:bricks"
+    ],
+    "exclusions": [
+        "item:minecraft:bricks"
+    ]
+}

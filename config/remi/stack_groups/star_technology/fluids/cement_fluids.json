@@ -1,0 +1,24 @@
+{
+    "id": "start:cement_fluids",
+    "name": "Liquid Cement",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:createdieselgenerators:black_cement",
+        "fluid:createdieselgenerators:blue_cement",
+        "fluid:createdieselgenerators:brown_cement",
+        "fluid:createdieselgenerators:cyan_cement",
+        "fluid:createdieselgenerators:gray_cement",
+        "fluid:createdieselgenerators:green_cement",
+        "fluid:createdieselgenerators:light_blue_cement",
+        "fluid:createdieselgenerators:light_gray_cement",
+        "fluid:createdieselgenerators:lime_cement",
+        "fluid:createdieselgenerators:magenta_cement",
+        "fluid:createdieselgenerators:orange_cement",
+        "fluid:createdieselgenerators:pink_cement",
+        "fluid:createdieselgenerators:purple_cement",
+        "fluid:createdieselgenerators:red_cement",
+        "fluid:createdieselgenerators:white_cement",
+        "fluid:createdieselgenerators:yellow_cement"
+    ]
+}

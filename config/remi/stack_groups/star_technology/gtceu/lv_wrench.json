@@ -1,0 +1,32 @@
+{
+    "id": "start:lv_wrench",
+    "name": "LV Wrenches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:lv_aluminium_wrench",
+        "item:gtceu:lv_blue_steel_wrench",
+        "item:gtceu:lv_bronze_wrench",
+        "item:gtceu:lv_cobalt_brass_wrench",
+        "item:gtceu:lv_damascus_steel_wrench",
+        "item:gtceu:lv_diamond_wrench",
+        "item:gtceu:lv_duranium_wrench",
+        "item:gtceu:lv_hsse_wrench",
+        "item:gtceu:lv_invar_wrench",
+        "item:gtceu:lv_iron_wrench",
+        "item:gtceu:lv_naquadah_alloy_wrench",
+        "item:gtceu:lv_netherite_wrench",
+        "item:gtceu:lv_neutronium_wrench",
+        "item:gtceu:lv_red_steel_wrench",
+        "item:gtceu:lv_rose_gold_wrench",
+        "item:gtceu:lv_stainless_steel_wrench",
+        "item:gtceu:lv_steel_wrench",
+        "item:gtceu:lv_sterling_silver_wrench",
+        "item:gtceu:lv_titanium_wrench",
+        "item:gtceu:lv_tungsten_carbide_wrench",
+        "item:gtceu:lv_tungsten_steel_wrench",
+        "item:gtceu:lv_ultimet_wrench",
+        "item:gtceu:lv_vanadium_steel_wrench",
+        "item:gtceu:lv_wrought_iron_wrench"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_nether_wart_block",
+    "name": "Chipped Nether Wart Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:nether_wart_block"
+    ],
+    "exclusions": [
+        "item:minecraft:nether_wart_block"
+    ]
+}

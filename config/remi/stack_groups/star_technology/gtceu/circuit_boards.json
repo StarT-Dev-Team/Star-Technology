@@ -1,0 +1,18 @@
+{
+    "id": "start:circuit_boards",
+    "name": "Circuit Boards",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:epoxy_circuit_board",
+        "item:gtceu:fiber_reinforced_circuit_board",
+        "item:gtceu:multilayer_fiber_reinforced_circuit_board",
+        "item:gtceu:phenolic_circuit_board",
+        "item:gtceu:plastic_circuit_board",
+        "item:gtceu:resin_circuit_board",
+        "item:gtceu:wetware_circuit_board",
+        "item:kubejs:abyssal_circuit_board",
+        "item:kubejs:draconic_circuit_board",
+        "item:kubejs:runic_circuit_board"
+    ]
+}

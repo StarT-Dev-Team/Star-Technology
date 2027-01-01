@@ -1,0 +1,18 @@
+{
+    "id": "start:16a_energy_converter",
+    "name": "16A Energy Converters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_16a_energy_converter",
+        "item:gtceu:hv_16a_energy_converter",
+        "item:gtceu:iv_16a_energy_converter",
+        "item:gtceu:luv_16a_energy_converter",
+        "item:gtceu:lv_16a_energy_converter",
+        "item:gtceu:mv_16a_energy_converter",
+        "item:gtceu:uev_16a_energy_converter",
+        "item:gtceu:uhv_16a_energy_converter",
+        "item:gtceu:uv_16a_energy_converter",
+        "item:gtceu:zpm_16a_energy_converter"
+    ]
+}

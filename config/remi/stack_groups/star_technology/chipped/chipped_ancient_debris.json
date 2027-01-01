@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_ancient_debris",
+    "name": "Chipped Ancient Debris",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:ancient_debris"
+    ],
+    "exclusions": [
+        "item:minecraft:ancient_debris"
+    ]
+}

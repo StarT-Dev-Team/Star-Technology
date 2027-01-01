@@ -1,0 +1,18 @@
+{
+    "id": "start:boards",
+    "name": "Boards",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:architects_palette:acacia_boards",
+        "item:architects_palette:birch_boards",
+        "item:architects_palette:crimson_boards",
+        "item:architects_palette:dark_oak_boards",
+        "item:architects_palette:jungle_boards",
+        "item:architects_palette:mangrove_boards",
+        "item:architects_palette:oak_boards",
+        "item:architects_palette:spruce_boards",
+        "item:architects_palette:twisted_boards",
+        "item:architects_palette:warped_boards"
+    ]
+}

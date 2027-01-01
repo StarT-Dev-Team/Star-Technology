@@ -1,0 +1,12 @@
+{
+    "id": "start:demystified_essences",
+    "name": "Demystified Essences",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:demystified_basalz_essence_dust",
+        "item:start_core:demystified_blaze_essence_dust",
+        "item:start_core:demystified_blitz_essence_dust",
+        "item:start_core:demystified_blizz_essence_dust"
+    ]
+}

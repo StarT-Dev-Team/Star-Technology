@@ -1,0 +1,12 @@
+{
+    "id": "start:draconic_cells",
+    "name": "Draconic Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:draconic_brain_matter_cells",
+        "item:kubejs:draconic_scale_cells",
+        "item:kubejs:draconic_stem_cells",
+        "item:kubejs:secreting_draconic_cells"
+    ]
+}

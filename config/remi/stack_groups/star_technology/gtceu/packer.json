@@ -1,0 +1,19 @@
+{
+    "id": "start:packer",
+    "name": "Packers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_packer",
+        "item:gtceu:hv_packer",
+        "item:gtceu:iv_packer",
+        "item:gtceu:luv_packer",
+        "item:gtceu:lv_packer",
+        "item:gtceu:mv_packer",
+        "item:gtceu:uev_packer",
+        "item:gtceu:uhv_packer",
+        "item:gtceu:uiv_packer",
+        "item:gtceu:uv_packer",
+        "item:gtceu:zpm_packer"
+    ]
+}

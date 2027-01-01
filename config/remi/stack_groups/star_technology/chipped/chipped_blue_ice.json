@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_blue_ice",
+    "name": "Chipped Blue Ice",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:blue_ice"
+    ],
+    "exclusions": [
+        "item:minecraft:blue_ice"
+    ]
+}

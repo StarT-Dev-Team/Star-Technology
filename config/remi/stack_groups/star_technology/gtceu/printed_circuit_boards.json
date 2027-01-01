@@ -1,0 +1,18 @@
+{
+    "id": "start:printed_circuit_boards",
+    "name": "Printed Circuit Boards",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:epoxy_printed_circuit_board",
+        "item:gtceu:fiber_reinforced_printed_circuit_board",
+        "item:gtceu:multilayer_fiber_reinforced_printed_circuit_board",
+        "item:gtceu:phenolic_printed_circuit_board",
+        "item:gtceu:plastic_printed_circuit_board",
+        "item:gtceu:resin_printed_circuit_board",
+        "item:gtceu:wetware_printed_circuit_board",
+        "item:kubejs:abyssal_printed_circuit_board",
+        "item:kubejs:draconic_printed_circuit_board",
+        "item:kubejs:runic_printed_circuit_board"
+    ]
+}

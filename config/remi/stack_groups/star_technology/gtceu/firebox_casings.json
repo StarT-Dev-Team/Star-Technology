@@ -1,0 +1,16 @@
+{
+    "id": "start:firebox_casings",
+    "name": "Firebox Casings",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:bronze_firebox_casing",
+        "item:gtceu:steel_firebox_casing",
+        "item:gtceu:titanium_firebox_casing",
+        "item:gtceu:tungstensteel_firebox_casing",
+        "item:kubejs:enriched_naquadah_firebox_casing",
+        "item:kubejs:nyanium_firebox_casing",
+        "item:kubejs:pallaridium_firebox_casing",
+        "item:kubejs:stainless_steel_firebox_casing"
+    ]
+}

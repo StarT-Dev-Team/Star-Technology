@@ -1,0 +1,26 @@
+{
+    "id": "start:spray_cans",
+    "name": "Spray Cans",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:black_dye_spray_can",
+        "item:gtceu:blue_dye_spray_can",
+        "item:gtceu:brown_dye_spray_can",
+        "item:gtceu:cyan_dye_spray_can",
+        "item:gtceu:empty_spray_can",
+        "item:gtceu:gray_dye_spray_can",
+        "item:gtceu:green_dye_spray_can",
+        "item:gtceu:light_blue_dye_spray_can",
+        "item:gtceu:light_gray_dye_spray_can",
+        "item:gtceu:lime_dye_spray_can",
+        "item:gtceu:magenta_dye_spray_can",
+        "item:gtceu:orange_dye_spray_can",
+        "item:gtceu:pink_dye_spray_can",
+        "item:gtceu:purple_dye_spray_can",
+        "item:gtceu:red_dye_spray_can",
+        "item:gtceu:solvent_spray_can",
+        "item:gtceu:white_dye_spray_can",
+        "item:gtceu:yellow_dye_spray_can"
+    ]
+}

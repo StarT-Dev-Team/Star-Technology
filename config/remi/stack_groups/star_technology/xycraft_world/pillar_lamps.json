@@ -1,0 +1,24 @@
+{
+    "id": "start:pillar_lamps",
+    "name": "Pillar Lamps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:lamp_pillar_black",
+        "item:xycraft_world:lamp_pillar_blue",
+        "item:xycraft_world:lamp_pillar_brown",
+        "item:xycraft_world:lamp_pillar_cyan",
+        "item:xycraft_world:lamp_pillar_gray",
+        "item:xycraft_world:lamp_pillar_green",
+        "item:xycraft_world:lamp_pillar_light_blue",
+        "item:xycraft_world:lamp_pillar_light_gray",
+        "item:xycraft_world:lamp_pillar_lime",
+        "item:xycraft_world:lamp_pillar_magenta",
+        "item:xycraft_world:lamp_pillar_orange",
+        "item:xycraft_world:lamp_pillar_pink",
+        "item:xycraft_world:lamp_pillar_purple",
+        "item:xycraft_world:lamp_pillar_red",
+        "item:xycraft_world:lamp_pillar_white",
+        "item:xycraft_world:lamp_pillar_yellow"
+    ]
+}

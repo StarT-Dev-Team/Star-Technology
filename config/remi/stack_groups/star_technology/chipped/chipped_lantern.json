@@ -1,0 +1,13 @@
+{
+    "id": "start:chipped_lantern",
+    "name": "Chipped Lantern",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:lantern",
+        "#item:chipped:special_lantern"
+    ],
+    "exclusions": [
+        "item:minecraft:lantern"
+    ]
+}

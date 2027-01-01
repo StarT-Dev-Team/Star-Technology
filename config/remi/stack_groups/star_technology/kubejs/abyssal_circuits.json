@@ -1,0 +1,12 @@
+{
+    "id": "start:abyssal_circuits",
+    "name": "Abyssal Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:abyssal_processor",
+        "item:kubejs:abyssal_processor_assembly",
+        "item:kubejs:abyssal_processor_computer",
+        "item:kubejs:abyssal_processor_mainframe"
+    ]
+}

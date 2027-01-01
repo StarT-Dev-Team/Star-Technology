@@ -1,0 +1,11 @@
+{
+    "id": "start:cage_lanterns",
+    "name": "Cage Lanterns",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:architects_palette:algal_cage_lantern",
+        "item:architects_palette:glowstone_cage_lantern",
+        "item:architects_palette:redstone_cage_lantern"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_light_blue_terracotta",
+    "name": "Chipped Light Blue Terracotta",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:light_blue_terracotta"
+    ],
+    "exclusions": [
+        "item:minecraft:light_blue_terracotta"
+    ]
+}

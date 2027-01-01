@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_black_concrete",
+    "name": "Chipped Black Concrete",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:black_concrete"
+    ],
+    "exclusions": [
+        "item:minecraft:black_concrete"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "id": "start:cabinets",
+    "name": "Cabinets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:farmersdelight:acacia_cabinet",
+        "item:farmersdelight:bamboo_cabinet",
+        "item:farmersdelight:birch_cabinet",
+        "item:farmersdelight:cherry_cabinet",
+        "item:farmersdelight:crimson_cabinet",
+        "item:farmersdelight:dark_oak_cabinet",
+        "item:farmersdelight:jungle_cabinet",
+        "item:farmersdelight:mangrove_cabinet",
+        "item:farmersdelight:oak_cabinet",
+        "item:farmersdelight:spruce_cabinet",
+        "item:farmersdelight:warped_cabinet"
+    ]
+}

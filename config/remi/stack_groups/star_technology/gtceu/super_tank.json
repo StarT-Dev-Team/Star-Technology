@@ -1,0 +1,12 @@
+{
+    "id": "start:super_tank",
+    "name": "Super Tanks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_super_tank",
+        "item:gtceu:hv_super_tank",
+        "item:gtceu:lv_super_tank",
+        "item:gtceu:mv_super_tank"
+    ]
+}

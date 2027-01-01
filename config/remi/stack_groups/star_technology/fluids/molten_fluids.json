@@ -1,0 +1,7 @@
+{
+    "id": "start:molten_fluids",
+    "name": "Molten Fluids",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "fluid:gtceu:molten_.+"
+}

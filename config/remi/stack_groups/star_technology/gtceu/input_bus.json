@@ -1,0 +1,18 @@
+{
+    "id": "start:input_bus",
+    "name": "Input Buses",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_input_bus",
+        "item:gtceu:hv_input_bus",
+        "item:gtceu:iv_input_bus",
+        "item:gtceu:luv_input_bus",
+        "item:gtceu:lv_input_bus",
+        "item:gtceu:mv_input_bus",
+        "item:gtceu:uhv_input_bus",
+        "item:gtceu:ulv_input_bus",
+        "item:gtceu:uv_input_bus",
+        "item:gtceu:zpm_input_bus"
+    ]
+}

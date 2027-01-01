@@ -1,0 +1,20 @@
+{
+    "id": "start:me_upgrade_cards",
+    "name": "ME Upgrade Cards",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:advanced_card",
+        "item:ae2:basic_card",
+        "item:ae2:capacity_card",
+        "item:ae2:crafting_card",
+        "item:ae2:energy_card",
+        "item:ae2:equal_distribution_card",
+        "item:ae2:fuzzy_card",
+        "item:ae2:inverter_card",
+        "item:ae2:redstone_card",
+        "item:ae2:speed_card",
+        "item:ae2:sticky_card",
+        "item:ae2:void_card"
+    ]
+}

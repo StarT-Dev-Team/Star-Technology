@@ -1,0 +1,22 @@
+{
+    "id": "start:gt_dark_concrete",
+    "name": "Dark Concrete Variants",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:chiseled_dark_concrete",
+        "item:gtceu:cracked_dark_concrete_bricks",
+        "item:gtceu:dark_concrete",
+        "item:gtceu:dark_concrete_bricks",
+        "item:gtceu:dark_concrete_cobblestone",
+        "item:gtceu:dark_concrete_small_tile",
+        "item:gtceu:dark_concrete_tile",
+        "item:gtceu:dark_concrete_windmill_a",
+        "item:gtceu:dark_concrete_windmill_b",
+        "item:gtceu:mossy_dark_concrete_bricks",
+        "item:gtceu:mossy_dark_concrete_cobblestone",
+        "item:gtceu:polished_dark_concrete",
+        "item:gtceu:small_dark_concrete_bricks",
+        "item:gtceu:square_dark_concrete_bricks"
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "id": "start:create_veridium",
+    "name": "Veridium Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cut_veridium",
+        "item:create:cut_veridium_brick_slab",
+        "item:create:cut_veridium_brick_stairs",
+        "item:create:cut_veridium_brick_wall",
+        "item:create:cut_veridium_bricks",
+        "item:create:cut_veridium_slab",
+        "item:create:cut_veridium_stairs",
+        "item:create:cut_veridium_wall",
+        "item:create:layered_veridium",
+        "item:create:polished_cut_veridium",
+        "item:create:polished_cut_veridium_slab",
+        "item:create:polished_cut_veridium_stairs",
+        "item:create:polished_cut_veridium_wall",
+        "item:create:small_veridium_brick_slab",
+        "item:create:small_veridium_brick_stairs",
+        "item:create:small_veridium_brick_wall",
+        "item:create:small_veridium_bricks",
+        "item:create:veridium",
+        "item:create:veridium_pillar"
+    ]
+}

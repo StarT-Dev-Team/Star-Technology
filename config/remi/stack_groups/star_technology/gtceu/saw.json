@@ -1,0 +1,32 @@
+{
+    "id": "start:saw",
+    "name": "Saws",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_saw",
+        "item:gtceu:blue_steel_saw",
+        "item:gtceu:bronze_saw",
+        "item:gtceu:cobalt_brass_saw",
+        "item:gtceu:damascus_steel_saw",
+        "item:gtceu:diamond_saw",
+        "item:gtceu:duranium_saw",
+        "item:gtceu:hsse_saw",
+        "item:gtceu:invar_saw",
+        "item:gtceu:iron_saw",
+        "item:gtceu:naquadah_alloy_saw",
+        "item:gtceu:netherite_saw",
+        "item:gtceu:neutronium_saw",
+        "item:gtceu:red_steel_saw",
+        "item:gtceu:rose_gold_saw",
+        "item:gtceu:stainless_steel_saw",
+        "item:gtceu:steel_saw",
+        "item:gtceu:sterling_silver_saw",
+        "item:gtceu:titanium_saw",
+        "item:gtceu:tungsten_carbide_saw",
+        "item:gtceu:tungsten_steel_saw",
+        "item:gtceu:ultimet_saw",
+        "item:gtceu:vanadium_steel_saw",
+        "item:gtceu:wrought_iron_saw"
+    ]
+}

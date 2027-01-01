@@ -1,0 +1,7 @@
+{
+    "id": "start:foils",
+    "name": "Foils",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_foil"
+}

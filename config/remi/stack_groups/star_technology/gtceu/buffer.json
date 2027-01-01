@@ -1,0 +1,11 @@
+{
+    "id": "start:buffer",
+    "name": "Buffers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:hv_buffer",
+        "item:gtceu:lv_buffer",
+        "item:gtceu:mv_buffer"
+    ]
+}

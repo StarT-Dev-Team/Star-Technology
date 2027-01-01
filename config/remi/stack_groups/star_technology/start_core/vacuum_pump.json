@@ -1,0 +1,13 @@
+{
+    "id": "start:vacuum_pump",
+    "name": "Vacuum Pumps",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:uev_vacuum_pump",
+        "item:start_core:uhv_vacuum_pump",
+        "item:start_core:uiv_vacuum_pump",
+        "item:start_core:uv_vacuum_pump",
+        "item:start_core:zpm_vacuum_pump"
+    ]
+}

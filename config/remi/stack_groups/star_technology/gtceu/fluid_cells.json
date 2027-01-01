@@ -1,0 +1,17 @@
+{
+    "id": "start:fluid_cells",
+    "name": "Fluid Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_fluid_cell",
+        "item:gtceu:fluid_cell",
+        "item:gtceu:stainless_steel_fluid_cell",
+        "item:gtceu:steel_fluid_cell",
+        "item:gtceu:titanium_fluid_cell",
+        "item:gtceu:tungsten_steel_fluid_cell",
+        "item:gtceu:universal_fluid_cell",
+        "item:start_core:enriched_naquadah_fluid_cell",
+        "item:start_core:neutronium_fluid_cell"
+    ]
+}

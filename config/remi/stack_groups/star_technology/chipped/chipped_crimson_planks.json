@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_crimson_planks",
+    "name": "Chipped Crimson Planks",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:crimson_planks"
+    ],
+    "exclusions": [
+        "item:minecraft:crimson_planks"
+    ]
+}

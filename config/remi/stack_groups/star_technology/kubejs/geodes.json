@@ -1,0 +1,21 @@
+{
+    "id": "start:geodes",
+    "name": "Geodes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:apatite_geode",
+        "item:kubejs:blue_topaz_geode",
+        "item:kubejs:certus_quartz_geode",
+        "item:kubejs:diamond_geode",
+        "item:kubejs:emerald_geode",
+        "item:kubejs:green_sapphire_geode",
+        "item:kubejs:monazite_geode",
+        "item:kubejs:quartzite_geode",
+        "item:kubejs:realgar_geode",
+        "item:kubejs:ruby_geode",
+        "item:kubejs:sapphire_geode",
+        "item:kubejs:spessartine_geode",
+        "item:kubejs:topaz_geode"
+    ]
+}

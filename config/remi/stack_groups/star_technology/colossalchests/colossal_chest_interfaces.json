@@ -1,0 +1,15 @@
+{
+    "id": "start:colossal_chest_interfaces",
+    "name": "Colossal Chest Interfaces",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:colossalchests:interface_copper",
+        "item:colossalchests:interface_diamond",
+        "item:colossalchests:interface_gold",
+        "item:colossalchests:interface_iron",
+        "item:colossalchests:interface_obsidian",
+        "item:colossalchests:interface_silver",
+        "item:colossalchests:interface_wood"
+    ]
+}

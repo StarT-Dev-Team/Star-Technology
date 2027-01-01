@@ -1,0 +1,17 @@
+{
+    "id": "start:framed_cubes",
+    "name": "Framed Cubes",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_bouncy_cube",
+        "item:framedblocks:framed_checkered_cube",
+        "item:framedblocks:framed_collapsible_block",
+        "item:framedblocks:framed_collapsible_copycat_block",
+        "item:framedblocks:framed_cube",
+        "item:framedblocks:framed_glowing_cube",
+        "item:framedblocks:framed_lattice_block",
+        "item:framedblocks:framed_mini_cube",
+        "item:framedblocks:framed_redstone_block"
+    ]
+}

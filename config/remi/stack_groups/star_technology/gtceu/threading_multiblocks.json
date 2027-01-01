@@ -1,0 +1,20 @@
+{
+    "id": "start:threading_multiblocks",
+    "name": "Threading Multiblocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aqueous_transformation_processing_center",
+        "item:gtceu:ascendant_engraving_matrix",
+        "item:gtceu:byteforce_unified_incomparable_logistics_depot",
+        "item:gtceu:electro_magnetic_material_ripper",
+        "item:gtceu:fermenting_arboreal_rejuvenation_monstrosity",
+        "item:gtceu:gravitational_compression_chamber",
+        "item:gtceu:material_annihilation_array",
+        "item:gtceu:molecular_inducing_xanadu",
+        "item:gtceu:multithreaded_component_synthesis_forge",
+        "item:gtceu:subatomic_particle_lattice_isolation_terminal",
+        "item:gtceu:superior_particulate_isolation_nexus",
+        "item:gtceu:yielding_excression_advanced_seperation_transformator"
+    ]
+}

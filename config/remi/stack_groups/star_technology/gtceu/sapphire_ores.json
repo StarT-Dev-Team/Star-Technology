@@ -1,0 +1,19 @@
+{
+    "id": "start:sapphire_ores",
+    "name": "Sapphire Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_sapphire_ore",
+        "item:gtceu:blackstone_sapphire_ore",
+        "item:gtceu:endstone_sapphire_ore",
+        "item:gtceu:gravel_sapphire_ore",
+        "item:gtceu:marble_sapphire_ore",
+        "item:gtceu:netherrack_sapphire_ore",
+        "item:gtceu:red_granite_sapphire_ore",
+        "item:gtceu:red_sand_sapphire_ore",
+        "item:gtceu:sand_sapphire_ore",
+        "item:gtceu:tuff_sapphire_ore",
+        "item:thermal:deepslate_sapphire_ore"
+    ]
+}

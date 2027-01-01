@@ -1,0 +1,15 @@
+{
+    "id": "start:plunger",
+    "name": "Plungers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:perfluoroelastomer_rubber_plunger",
+        "item:gtceu:polybenzimidazole_plunger",
+        "item:gtceu:polyethylene_plunger",
+        "item:gtceu:polytetrafluoroethylene_plunger",
+        "item:gtceu:rubber_plunger",
+        "item:gtceu:silicone_rubber_plunger",
+        "item:gtceu:styrene_butadiene_rubber_plunger"
+    ]
+}

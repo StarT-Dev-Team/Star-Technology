@@ -1,0 +1,18 @@
+{
+    "id": "start:me_storage_components",
+    "name": "ME Storage Components",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:cell_component_16k",
+        "item:ae2:cell_component_1k",
+        "item:ae2:cell_component_256k",
+        "item:ae2:cell_component_4k",
+        "item:ae2:cell_component_64k",
+        "item:megacells:cell_component_16m",
+        "item:megacells:cell_component_1m",
+        "item:megacells:cell_component_256m",
+        "item:megacells:cell_component_4m",
+        "item:megacells:cell_component_64m"
+    ]
+}

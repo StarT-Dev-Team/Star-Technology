@@ -1,0 +1,20 @@
+{
+    "id": "start:stargate_rods",
+    "name": "Stargate Rods",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:abyssally_reforged_stargate_rod",
+        "item:kubejs:activated_stargate_rod",
+        "item:kubejs:awakened_abyss_stargate_rod",
+        "item:kubejs:awakened_inferno_stargate_rod",
+        "item:kubejs:faetic_stargate_rod",
+        "item:kubejs:infernally_reforged_stargate_rod",
+        "item:kubejs:kaleidoscopicly_infused_stargate_rod",
+        "item:kubejs:primordicly_infused_stargate_rod",
+        "item:kubejs:prismaticly_infused_stargate_rod",
+        "item:kubejs:raw_stargate_rod",
+        "item:kubejs:riftic_stargate_rod",
+        "item:kubejs:temporic_stargate_rod"
+    ]
+}

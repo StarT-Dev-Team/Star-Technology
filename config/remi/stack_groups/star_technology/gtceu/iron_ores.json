@@ -1,0 +1,22 @@
+{
+    "id": "start:iron_ores",
+    "name": "Iron Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_iron_ore",
+        "item:gtceu:blackstone_iron_ore",
+        "item:gtceu:deepslate_iron_ore",
+        "item:gtceu:endstone_iron_ore",
+        "item:gtceu:gravel_iron_ore",
+        "item:gtceu:iron_ore",
+        "item:gtceu:marble_iron_ore",
+        "item:gtceu:netherrack_iron_ore",
+        "item:gtceu:red_granite_iron_ore",
+        "item:gtceu:red_sand_iron_ore",
+        "item:gtceu:sand_iron_ore",
+        "item:gtceu:tuff_iron_ore",
+        "item:minecraft:deepslate_iron_ore",
+        "item:minecraft:iron_ore"
+    ]
+}

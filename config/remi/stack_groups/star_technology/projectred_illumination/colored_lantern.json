@@ -1,0 +1,24 @@
+{
+    "id": "start:colored_lantern",
+    "name": "Colored Lanterns",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:projectred_illumination:black_lantern",
+        "item:projectred_illumination:blue_lantern",
+        "item:projectred_illumination:brown_lantern",
+        "item:projectred_illumination:cyan_lantern",
+        "item:projectred_illumination:gray_lantern",
+        "item:projectred_illumination:green_lantern",
+        "item:projectred_illumination:light_blue_lantern",
+        "item:projectred_illumination:light_gray_lantern",
+        "item:projectred_illumination:lime_lantern",
+        "item:projectred_illumination:magenta_lantern",
+        "item:projectred_illumination:orange_lantern",
+        "item:projectred_illumination:pink_lantern",
+        "item:projectred_illumination:purple_lantern",
+        "item:projectred_illumination:red_lantern",
+        "item:projectred_illumination:white_lantern",
+        "item:projectred_illumination:yellow_lantern"
+    ]
+}

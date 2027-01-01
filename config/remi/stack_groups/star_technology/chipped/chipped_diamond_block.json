@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_diamond_block",
+    "name": "Chipped Diamond Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:diamond_block"
+    ],
+    "exclusions": [
+        "item:minecraft:diamond_block"
+    ]
+}

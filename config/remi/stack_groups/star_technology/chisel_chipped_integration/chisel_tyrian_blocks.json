@@ -1,0 +1,24 @@
+{
+    "id": "start:chisel_tyrian_blocks",
+    "name": "Chisel Tyrian Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:tyrian_black_scaled_plates",
+        "item:chisel_chipped_integration:tyrian_black_strips",
+        "item:chisel_chipped_integration:tyrian_blue_plates",
+        "item:chisel_chipped_integration:tyrian_dent",
+        "item:chisel_chipped_integration:tyrian_diagonal_plates",
+        "item:chisel_chipped_integration:tyrian_disordered_metal_bits",
+        "item:chisel_chipped_integration:tyrian_disordered_purple_bits",
+        "item:chisel_chipped_integration:tyrian_metal_plates",
+        "item:chisel_chipped_integration:tyrian_opening",
+        "item:chisel_chipped_integration:tyrian_platform",
+        "item:chisel_chipped_integration:tyrian_purple_plates",
+        "item:chisel_chipped_integration:tyrian_routes",
+        "item:chisel_chipped_integration:tyrian_rust",
+        "item:chisel_chipped_integration:tyrian_shiny_plate",
+        "item:chisel_chipped_integration:tyrian_shiny_plates",
+        "item:chisel_chipped_integration:tyrian_small_uneven_tiles"
+    ]
+}

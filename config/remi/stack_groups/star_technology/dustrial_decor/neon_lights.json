@@ -1,0 +1,17 @@
+{
+    "id": "start:neon_lights",
+    "name": "Neon Lights",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:dustrial_decor:blue_neon_light",
+        "item:dustrial_decor:cyan_neon_light",
+        "item:dustrial_decor:green_neon_light",
+        "item:dustrial_decor:orange_neon_light",
+        "item:dustrial_decor:pink_neon_light",
+        "item:dustrial_decor:purple_neon_light",
+        "item:dustrial_decor:rainbow_neon_light",
+        "item:dustrial_decor:red_neon_light",
+        "item:dustrial_decor:yellow_neon_light"
+    ]
+}

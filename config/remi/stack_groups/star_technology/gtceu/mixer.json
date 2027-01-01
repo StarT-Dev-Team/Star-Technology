@@ -1,0 +1,19 @@
+{
+    "id": "start:mixer",
+    "name": "Mixers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_mixer",
+        "item:gtceu:hv_mixer",
+        "item:gtceu:iv_mixer",
+        "item:gtceu:luv_mixer",
+        "item:gtceu:lv_mixer",
+        "item:gtceu:mv_mixer",
+        "item:gtceu:uev_mixer",
+        "item:gtceu:uhv_mixer",
+        "item:gtceu:uiv_mixer",
+        "item:gtceu:uv_mixer",
+        "item:gtceu:zpm_mixer"
+    ]
+}

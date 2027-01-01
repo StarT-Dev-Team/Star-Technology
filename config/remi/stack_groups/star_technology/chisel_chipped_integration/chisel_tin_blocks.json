@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_tin_blocks",
+    "name": "Chisel Tin Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_tin_bolted",
+        "item:chisel_chipped_integration:metal_tin_caution",
+        "item:chisel_chipped_integration:metal_tin_egregious",
+        "item:chisel_chipped_integration:metal_tin_industrial_relic",
+        "item:chisel_chipped_integration:metal_tin_scaffold",
+        "item:chisel_chipped_integration:metal_tin_shipping_crate",
+        "item:chisel_chipped_integration:metal_tin_thermal"
+    ]
+}

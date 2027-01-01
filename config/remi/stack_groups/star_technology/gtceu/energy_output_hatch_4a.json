@@ -1,0 +1,19 @@
+{
+    "id": "start:energy_output_hatch_4a",
+    "name": "Energy Output Hatches 4A",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_energy_output_hatch_4a",
+        "item:gtceu:iv_energy_output_hatch_4a",
+        "item:gtceu:luv_energy_output_hatch_4a",
+        "item:gtceu:max_energy_output_hatch_4a",
+        "item:gtceu:opv_energy_output_hatch_4a",
+        "item:gtceu:uev_energy_output_hatch_4a",
+        "item:gtceu:uhv_energy_output_hatch_4a",
+        "item:gtceu:uiv_energy_output_hatch_4a",
+        "item:gtceu:uv_energy_output_hatch_4a",
+        "item:gtceu:uxv_energy_output_hatch_4a",
+        "item:gtceu:zpm_energy_output_hatch_4a"
+    ]
+}

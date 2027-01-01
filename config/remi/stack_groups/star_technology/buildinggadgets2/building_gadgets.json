@@ -1,0 +1,13 @@
+{
+    "id": "start:building_gadgets",
+    "name": "Building Gadgets",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:buildinggadgets2:gadget_building",
+        "item:buildinggadgets2:gadget_copy_paste",
+        "item:buildinggadgets2:gadget_cut_paste",
+        "item:buildinggadgets2:gadget_destruction",
+        "item:buildinggadgets2:gadget_exchanging"
+    ]
+}

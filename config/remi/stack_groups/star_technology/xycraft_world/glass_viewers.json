@@ -1,0 +1,19 @@
+{
+    "id": "start:glass_viewers",
+    "name": "Glass Viewers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:glass_viewer",
+        "item:xycraft_world:glass_viewer_dark",
+        "item:xycraft_world:glass_viewer_dire",
+        "item:xycraft_world:glass_viewer_glowing",
+        "item:xycraft_world:glass_viewer_glowing_clear",
+        "item:xycraft_world:glass_viewer_immortal",
+        "item:xycraft_world:glass_viewer_phantom",
+        "item:xycraft_world:glass_viewer_phantom_dark",
+        "item:xycraft_world:glass_viewer_phantom_glowing",
+        "item:xycraft_world:glass_viewer_reinforced",
+        "item:xycraft_world:glass_viewer_silicon"
+    ]
+}

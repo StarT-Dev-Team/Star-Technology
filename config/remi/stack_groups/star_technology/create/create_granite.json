@@ -1,0 +1,26 @@
+{
+    "id": "start:create_granite",
+    "name": "Granite Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:cut_granite",
+        "item:create:cut_granite_brick_slab",
+        "item:create:cut_granite_brick_stairs",
+        "item:create:cut_granite_brick_wall",
+        "item:create:cut_granite_bricks",
+        "item:create:cut_granite_slab",
+        "item:create:cut_granite_stairs",
+        "item:create:cut_granite_wall",
+        "item:create:granite_pillar",
+        "item:create:layered_granite",
+        "item:create:polished_cut_granite",
+        "item:create:polished_cut_granite_slab",
+        "item:create:polished_cut_granite_stairs",
+        "item:create:polished_cut_granite_wall",
+        "item:create:small_granite_brick_slab",
+        "item:create:small_granite_brick_stairs",
+        "item:create:small_granite_brick_wall",
+        "item:create:small_granite_bricks"
+    ]
+}

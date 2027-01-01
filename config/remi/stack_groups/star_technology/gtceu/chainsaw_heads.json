@@ -1,0 +1,7 @@
+{
+    "id": "start:chainsaw_heads",
+    "name": "Chainsaw Heads",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_chainsaw_head"
+}

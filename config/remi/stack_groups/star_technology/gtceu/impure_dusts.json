@@ -1,0 +1,7 @@
+{
+    "id": "start:impure_dusts",
+    "name": "Impure Dusts",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:impure_.+_dust"
+}

@@ -1,0 +1,16 @@
+{
+    "id": "start:flux_storage",
+    "name": "Flux Storages",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:fluxnetworks:basic_flux_storage",
+        "item:fluxnetworks:gargantuan_flux_storage",
+        "item:fluxnetworks:herculean_flux_storage",
+        "item:fluxupgrades:tier_1_flux_storage",
+        "item:fluxupgrades:tier_2_flux_storage",
+        "item:fluxupgrades:tier_3_flux_storage",
+        "item:fluxupgrades:tier_4_flux_storage",
+        "item:fluxupgrades:tier_5_flux_storage"
+    ]
+}

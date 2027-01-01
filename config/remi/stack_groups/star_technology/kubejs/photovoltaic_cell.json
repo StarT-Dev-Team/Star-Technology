@@ -1,0 +1,14 @@
+{
+    "id": "start:photovoltaic_cell",
+    "name": "Photovoltaic Cells",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ev_photovoltaic_cell",
+        "item:kubejs:iv_photovoltaic_cell",
+        "item:kubejs:luv_photovoltaic_cell",
+        "item:kubejs:uhv_photovoltaic_cell",
+        "item:kubejs:uv_photovoltaic_cell",
+        "item:kubejs:zpm_photovoltaic_cell"
+    ]
+}

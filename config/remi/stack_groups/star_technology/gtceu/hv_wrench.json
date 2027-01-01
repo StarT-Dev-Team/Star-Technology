@@ -1,0 +1,32 @@
+{
+    "id": "start:hv_wrench",
+    "name": "HV Wrenches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:hv_aluminium_wrench",
+        "item:gtceu:hv_blue_steel_wrench",
+        "item:gtceu:hv_bronze_wrench",
+        "item:gtceu:hv_cobalt_brass_wrench",
+        "item:gtceu:hv_damascus_steel_wrench",
+        "item:gtceu:hv_diamond_wrench",
+        "item:gtceu:hv_duranium_wrench",
+        "item:gtceu:hv_hsse_wrench",
+        "item:gtceu:hv_invar_wrench",
+        "item:gtceu:hv_iron_wrench",
+        "item:gtceu:hv_naquadah_alloy_wrench",
+        "item:gtceu:hv_netherite_wrench",
+        "item:gtceu:hv_neutronium_wrench",
+        "item:gtceu:hv_red_steel_wrench",
+        "item:gtceu:hv_rose_gold_wrench",
+        "item:gtceu:hv_stainless_steel_wrench",
+        "item:gtceu:hv_steel_wrench",
+        "item:gtceu:hv_sterling_silver_wrench",
+        "item:gtceu:hv_titanium_wrench",
+        "item:gtceu:hv_tungsten_carbide_wrench",
+        "item:gtceu:hv_tungsten_steel_wrench",
+        "item:gtceu:hv_ultimet_wrench",
+        "item:gtceu:hv_vanadium_steel_wrench",
+        "item:gtceu:hv_wrought_iron_wrench"
+    ]
+}

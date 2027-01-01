@@ -1,0 +1,20 @@
+{
+    "id": "start:sheet_metal",
+    "name": "Sheet Metal",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:dustrial_decor:sheet_metal",
+        "item:dustrial_decor:sheet_metal_door",
+        "item:dustrial_decor:sheet_metal_paneling",
+        "item:dustrial_decor:sheet_metal_plating",
+        "item:dustrial_decor:sheet_metal_plating_slab",
+        "item:dustrial_decor:sheet_metal_plating_stairs",
+        "item:dustrial_decor:sheet_metal_siding",
+        "item:dustrial_decor:sheet_metal_trapdoor",
+        "item:dustrial_decor:sheet_metal_treading",
+        "item:dustrial_decor:sheet_metal_treading_slab",
+        "item:dustrial_decor:sheet_metal_treading_stairs",
+        "item:dustrial_decor:sheet_metal_walling"
+    ]
+}

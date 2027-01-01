@@ -1,0 +1,13 @@
+{
+    "id": "start:cooking_knives",
+    "name": "Cooking Knives",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:farmersdelight:diamond_knife",
+        "item:farmersdelight:flint_knife",
+        "item:farmersdelight:golden_knife",
+        "item:farmersdelight:iron_knife",
+        "item:farmersdelight:netherite_knife"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_magenta_concrete",
+    "name": "Chipped Magenta Concrete",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:magenta_concrete"
+    ],
+    "exclusions": [
+        "item:minecraft:magenta_concrete"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_pink_stained_glass",
+    "name": "Chipped Pink Stained Glass",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:pink_stained_glass"
+    ],
+    "exclusions": [
+        "item:minecraft:pink_stained_glass"
+    ]
+}

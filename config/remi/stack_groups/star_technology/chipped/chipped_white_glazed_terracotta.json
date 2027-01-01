@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_white_glazed_terracotta",
+    "name": "Chipped White Glazed Terracotta",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:white_glazed_terracotta"
+    ],
+    "exclusions": [
+        "item:minecraft:white_glazed_terracotta"
+    ]
+}

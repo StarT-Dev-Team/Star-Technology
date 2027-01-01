@@ -1,0 +1,19 @@
+{
+    "id": "start:laser_engraver",
+    "name": "Laser Engravers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_laser_engraver",
+        "item:gtceu:hv_laser_engraver",
+        "item:gtceu:iv_laser_engraver",
+        "item:gtceu:luv_laser_engraver",
+        "item:gtceu:lv_laser_engraver",
+        "item:gtceu:mv_laser_engraver",
+        "item:gtceu:uev_laser_engraver",
+        "item:gtceu:uhv_laser_engraver",
+        "item:gtceu:uiv_laser_engraver",
+        "item:gtceu:uv_laser_engraver",
+        "item:gtceu:zpm_laser_engraver"
+    ]
+}

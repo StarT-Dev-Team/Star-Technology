@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_cobalt_blocks",
+    "name": "Chisel Cobalt Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_cobalt_bolted",
+        "item:chisel_chipped_integration:metal_cobalt_caution",
+        "item:chisel_chipped_integration:metal_cobalt_egregious",
+        "item:chisel_chipped_integration:metal_cobalt_industrial_relic",
+        "item:chisel_chipped_integration:metal_cobalt_scaffold",
+        "item:chisel_chipped_integration:metal_cobalt_shipping_crate",
+        "item:chisel_chipped_integration:metal_cobalt_thermal"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_tuff",
+    "name": "Chipped Tuff",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:tuff"
+    ],
+    "exclusions": [
+        "item:minecraft:tuff"
+    ]
+}

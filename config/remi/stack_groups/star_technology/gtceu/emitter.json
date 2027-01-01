@@ -1,0 +1,21 @@
+{
+    "id": "start:emitter",
+    "name": "Emitters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_emitter",
+        "item:gtceu:hv_emitter",
+        "item:gtceu:iv_emitter",
+        "item:gtceu:luv_emitter",
+        "item:gtceu:lv_emitter",
+        "item:gtceu:mv_emitter",
+        "item:gtceu:opv_emitter",
+        "item:gtceu:uev_emitter",
+        "item:gtceu:uhv_emitter",
+        "item:gtceu:uiv_emitter",
+        "item:gtceu:uv_emitter",
+        "item:gtceu:uxv_emitter",
+        "item:gtceu:zpm_emitter"
+    ]
+}

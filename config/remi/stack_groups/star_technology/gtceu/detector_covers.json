@@ -1,0 +1,18 @@
+{
+    "id": "start:detector_covers",
+    "name": "Detector Covers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:activity_detector_cover",
+        "item:gtceu:advanced_activity_detector_cover",
+        "item:gtceu:advanced_energy_detector_cover",
+        "item:gtceu:advanced_fluid_detector_cover",
+        "item:gtceu:advanced_item_detector_cover",
+        "item:gtceu:energy_detector_cover",
+        "item:gtceu:fluid_detector_cover",
+        "item:gtceu:item_detector_cover",
+        "item:gtceu:layered_step_detector_cover",
+        "item:gtceu:maintenance_detector_cover"
+    ]
+}

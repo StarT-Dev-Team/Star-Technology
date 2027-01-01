@@ -1,0 +1,24 @@
+{
+    "id": "start:rechiseled_dark_oak_window",
+    "name": "Rechiseled Dark Oak Window",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:dark_oak_window_bars",
+        "item:rechiseledcreate:dark_oak_window_bars_connecting",
+        "item:rechiseledcreate:dark_oak_window_covered",
+        "item:rechiseledcreate:dark_oak_window_covered_connecting",
+        "item:rechiseledcreate:dark_oak_window_diagonal",
+        "item:rechiseledcreate:dark_oak_window_diagonal_connecting",
+        "item:rechiseledcreate:dark_oak_window_panes",
+        "item:rechiseledcreate:dark_oak_window_panes_connecting",
+        "item:rechiseledcreate:dark_oak_window_rounded",
+        "item:rechiseledcreate:dark_oak_window_rounded_connecting",
+        "item:rechiseledcreate:dark_oak_window_slim",
+        "item:rechiseledcreate:dark_oak_window_slim_connecting",
+        "item:rechiseledcreate:dark_oak_window_swirling",
+        "item:rechiseledcreate:dark_oak_window_swirling_connecting",
+        "item:rechiseledcreate:dark_oak_window_tiles",
+        "item:rechiseledcreate:dark_oak_window_tiles_connecting"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:nano_circuits",
+    "name": "Nano Circuits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:nano_processor",
+        "item:gtceu:nano_processor_assembly",
+        "item:gtceu:nano_processor_computer",
+        "item:gtceu:nano_processor_mainframe"
+    ]
+}

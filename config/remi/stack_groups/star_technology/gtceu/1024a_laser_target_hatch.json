@@ -1,0 +1,17 @@
+{
+    "id": "start:1024a_laser_target_hatch",
+    "name": "1024A Laser Target Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:iv_1024a_laser_target_hatch",
+        "item:gtceu:luv_1024a_laser_target_hatch",
+        "item:gtceu:opv_1024a_laser_target_hatch",
+        "item:gtceu:uev_1024a_laser_target_hatch",
+        "item:gtceu:uhv_1024a_laser_target_hatch",
+        "item:gtceu:uiv_1024a_laser_target_hatch",
+        "item:gtceu:uv_1024a_laser_target_hatch",
+        "item:gtceu:uxv_1024a_laser_target_hatch",
+        "item:gtceu:zpm_1024a_laser_target_hatch"
+    ]
+}

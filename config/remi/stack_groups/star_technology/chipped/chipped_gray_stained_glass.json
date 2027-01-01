@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_gray_stained_glass",
+    "name": "Chipped Gray Stained Glass",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:gray_stained_glass"
+    ],
+    "exclusions": [
+        "item:minecraft:gray_stained_glass"
+    ]
+}

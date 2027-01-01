@@ -1,0 +1,32 @@
+{
+    "id": "start:wire_cutter",
+    "name": "Wire Cutters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_wire_cutter",
+        "item:gtceu:blue_steel_wire_cutter",
+        "item:gtceu:bronze_wire_cutter",
+        "item:gtceu:cobalt_brass_wire_cutter",
+        "item:gtceu:damascus_steel_wire_cutter",
+        "item:gtceu:diamond_wire_cutter",
+        "item:gtceu:duranium_wire_cutter",
+        "item:gtceu:hsse_wire_cutter",
+        "item:gtceu:invar_wire_cutter",
+        "item:gtceu:iron_wire_cutter",
+        "item:gtceu:naquadah_alloy_wire_cutter",
+        "item:gtceu:netherite_wire_cutter",
+        "item:gtceu:neutronium_wire_cutter",
+        "item:gtceu:red_steel_wire_cutter",
+        "item:gtceu:rose_gold_wire_cutter",
+        "item:gtceu:stainless_steel_wire_cutter",
+        "item:gtceu:steel_wire_cutter",
+        "item:gtceu:sterling_silver_wire_cutter",
+        "item:gtceu:titanium_wire_cutter",
+        "item:gtceu:tungsten_carbide_wire_cutter",
+        "item:gtceu:tungsten_steel_wire_cutter",
+        "item:gtceu:ultimet_wire_cutter",
+        "item:gtceu:vanadium_steel_wire_cutter",
+        "item:gtceu:wrought_iron_wire_cutter"
+    ]
+}

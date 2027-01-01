@@ -1,0 +1,7 @@
+{
+    "id": "start:purified_ores",
+    "name": "Purified Ores",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:purified_.+_ore"
+}

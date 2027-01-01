@@ -1,0 +1,22 @@
+{
+    "id": "start:gt_marble",
+    "name": "Marble Variants",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:chiseled_marble",
+        "item:gtceu:cracked_marble_bricks",
+        "item:gtceu:marble",
+        "item:gtceu:marble_bricks",
+        "item:gtceu:marble_cobblestone",
+        "item:gtceu:marble_small_tile",
+        "item:gtceu:marble_tile",
+        "item:gtceu:marble_windmill_a",
+        "item:gtceu:marble_windmill_b",
+        "item:gtceu:mossy_marble_bricks",
+        "item:gtceu:mossy_marble_cobblestone",
+        "item:gtceu:polished_marble",
+        "item:gtceu:small_marble_bricks",
+        "item:gtceu:square_marble_bricks"
+    ]
+}

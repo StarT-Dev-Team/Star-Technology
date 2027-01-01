@@ -1,0 +1,24 @@
+{
+    "id": "start:gt_studs",
+    "name": "GregTech Studs",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:black_studs",
+        "item:gtceu:blue_studs",
+        "item:gtceu:brown_studs",
+        "item:gtceu:cyan_studs",
+        "item:gtceu:gray_studs",
+        "item:gtceu:green_studs",
+        "item:gtceu:light_blue_studs",
+        "item:gtceu:light_gray_studs",
+        "item:gtceu:lime_studs",
+        "item:gtceu:magenta_studs",
+        "item:gtceu:orange_studs",
+        "item:gtceu:pink_studs",
+        "item:gtceu:purple_studs",
+        "item:gtceu:red_studs",
+        "item:gtceu:white_studs",
+        "item:gtceu:yellow_studs"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "id": "start:storage_drawers_4",
+    "name": "4-Slot Drawers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:functionalstorage:acacia_4",
+        "item:functionalstorage:birch_4",
+        "item:functionalstorage:cherry_4",
+        "item:functionalstorage:crimson_4",
+        "item:functionalstorage:dark_oak_4",
+        "item:functionalstorage:framed_4",
+        "item:functionalstorage:jungle_4",
+        "item:functionalstorage:mangrove_4",
+        "item:functionalstorage:oak_4",
+        "item:functionalstorage:spruce_4",
+        "item:functionalstorage:warped_4"
+    ]
+}

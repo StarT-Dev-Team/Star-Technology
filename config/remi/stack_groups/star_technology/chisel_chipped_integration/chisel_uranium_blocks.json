@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_uranium_blocks",
+    "name": "Chisel Uranium Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_uranium_bolted",
+        "item:chisel_chipped_integration:metal_uranium_caution",
+        "item:chisel_chipped_integration:metal_uranium_egregious",
+        "item:chisel_chipped_integration:metal_uranium_industrial_relic",
+        "item:chisel_chipped_integration:metal_uranium_scaffold",
+        "item:chisel_chipped_integration:metal_uranium_shipping_crate",
+        "item:chisel_chipped_integration:metal_uranium_thermal"
+    ]
+}

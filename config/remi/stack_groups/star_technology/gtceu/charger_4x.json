@@ -1,0 +1,23 @@
+{
+    "id": "start:charger_4x",
+    "name": "Chargers 4x",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_charger_4x",
+        "item:gtceu:hv_charger_4x",
+        "item:gtceu:iv_charger_4x",
+        "item:gtceu:luv_charger_4x",
+        "item:gtceu:lv_charger_4x",
+        "item:gtceu:max_charger_4x",
+        "item:gtceu:mv_charger_4x",
+        "item:gtceu:opv_charger_4x",
+        "item:gtceu:uev_charger_4x",
+        "item:gtceu:uhv_charger_4x",
+        "item:gtceu:uiv_charger_4x",
+        "item:gtceu:ulv_charger_4x",
+        "item:gtceu:uv_charger_4x",
+        "item:gtceu:uxv_charger_4x",
+        "item:gtceu:zpm_charger_4x"
+    ]
+}

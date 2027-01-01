@@ -1,0 +1,7 @@
+{
+    "id": "start:large_restrictive_item_pipes",
+    "name": "Large Restrictive Item Pipes",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_large_restrictive_item_pipe"
+}

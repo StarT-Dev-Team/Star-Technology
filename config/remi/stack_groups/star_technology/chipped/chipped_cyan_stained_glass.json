@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_cyan_stained_glass",
+    "name": "Chipped Cyan Stained Glass",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:cyan_stained_glass"
+    ],
+    "exclusions": [
+        "item:minecraft:cyan_stained_glass"
+    ]
+}

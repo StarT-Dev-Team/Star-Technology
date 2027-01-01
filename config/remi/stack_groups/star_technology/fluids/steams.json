@@ -1,0 +1,12 @@
+{
+    "id": "start:steams",
+    "name": "Steams",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:systeams:steam",
+        "fluid:systeams:steamier",
+        "fluid:systeams:steamiest",
+        "fluid:systeams:steamiester"
+    ]
+}

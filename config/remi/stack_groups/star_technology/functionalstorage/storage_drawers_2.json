@@ -1,0 +1,19 @@
+{
+    "id": "start:storage_drawers_2",
+    "name": "2-Slot Drawers",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:functionalstorage:acacia_2",
+        "item:functionalstorage:birch_2",
+        "item:functionalstorage:cherry_2",
+        "item:functionalstorage:crimson_2",
+        "item:functionalstorage:dark_oak_2",
+        "item:functionalstorage:framed_2",
+        "item:functionalstorage:jungle_2",
+        "item:functionalstorage:mangrove_2",
+        "item:functionalstorage:oak_2",
+        "item:functionalstorage:spruce_2",
+        "item:functionalstorage:warped_2"
+    ]
+}

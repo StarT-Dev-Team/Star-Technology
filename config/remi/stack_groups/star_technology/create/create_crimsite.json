@@ -1,0 +1,27 @@
+{
+    "id": "start:create_crimsite",
+    "name": "Crimsite Building Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:create:crimsite",
+        "item:create:crimsite_pillar",
+        "item:create:cut_crimsite",
+        "item:create:cut_crimsite_brick_slab",
+        "item:create:cut_crimsite_brick_stairs",
+        "item:create:cut_crimsite_brick_wall",
+        "item:create:cut_crimsite_bricks",
+        "item:create:cut_crimsite_slab",
+        "item:create:cut_crimsite_stairs",
+        "item:create:cut_crimsite_wall",
+        "item:create:layered_crimsite",
+        "item:create:polished_cut_crimsite",
+        "item:create:polished_cut_crimsite_slab",
+        "item:create:polished_cut_crimsite_stairs",
+        "item:create:polished_cut_crimsite_wall",
+        "item:create:small_crimsite_brick_slab",
+        "item:create:small_crimsite_brick_stairs",
+        "item:create:small_crimsite_brick_wall",
+        "item:create:small_crimsite_bricks"
+    ]
+}

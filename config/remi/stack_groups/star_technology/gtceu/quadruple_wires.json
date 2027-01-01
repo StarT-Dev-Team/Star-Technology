@@ -1,0 +1,7 @@
+{
+    "id": "start:quadruple_wires",
+    "name": "Quadruple Wires",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_quadruple_wire"
+}

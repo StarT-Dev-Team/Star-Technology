@@ -1,0 +1,13 @@
+{
+    "id": "start:boules",
+    "name": "Boules",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:naquadah_boule",
+        "item:gtceu:neutronium_boule",
+        "item:gtceu:phosphorus_boule",
+        "item:gtceu:silicon_boule",
+        "item:kubejs:draco_boule"
+    ]
+}

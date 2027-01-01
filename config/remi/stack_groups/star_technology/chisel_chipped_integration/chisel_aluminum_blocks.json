@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_aluminum_blocks",
+    "name": "Chisel Aluminum Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_aluminum_bolted",
+        "item:chisel_chipped_integration:metal_aluminum_caution",
+        "item:chisel_chipped_integration:metal_aluminum_egregious",
+        "item:chisel_chipped_integration:metal_aluminum_industrial_relic",
+        "item:chisel_chipped_integration:metal_aluminum_scaffold",
+        "item:chisel_chipped_integration:metal_aluminum_shipping_crate",
+        "item:chisel_chipped_integration:metal_aluminum_thermal"
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "id": "start:compressed_fruit_ingots",
+    "name": "Compressed Fruit Ingots",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:compressed_adamantine_fruit_ingot",
+        "item:start_core:compressed_ancient_netherite_fruit_ingot",
+        "item:start_core:compressed_atomic_nether_sludge_fruit_ingot",
+        "item:start_core:compressed_calamatium_fruit_ingot",
+        "item:start_core:compressed_celestine_fruit_ingot",
+        "item:start_core:compressed_crookesite_fruit_ingot",
+        "item:start_core:compressed_debris_fruit_ingot",
+        "item:start_core:compressed_einsteinium_253_fruit_ingot",
+        "item:start_core:compressed_estalt_fruit_ingot",
+        "item:start_core:compressed_fermium_fruit_ingot",
+        "item:start_core:compressed_isovol_fruit_ingot",
+        "item:start_core:compressed_kitkaite_fruit_ingot",
+        "item:start_core:compressed_lautarite_fruit_ingot",
+        "item:start_core:compressed_mythril_fruit_ingot",
+        "item:start_core:compressed_naquadah_fruit_ingot",
+        "item:start_core:compressed_neptunium_fruit_ingot",
+        "item:start_core:compressed_plutonium_241_fruit_ingot",
+        "item:start_core:compressed_titanite_fruit_ingot",
+        "item:start_core:compressed_xenotime_fruit_ingot",
+        "item:start_core:compressed_zapolite_fruit_ingot"
+    ]
+}

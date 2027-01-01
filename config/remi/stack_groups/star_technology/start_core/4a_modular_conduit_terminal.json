@@ -1,0 +1,19 @@
+{
+    "id": "start:4a_modular_conduit_terminal",
+    "name": "4A Modular Conduit Terminals",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_4a_modular_conduit_terminal",
+        "item:start_core:iv_4a_modular_conduit_terminal",
+        "item:start_core:luv_4a_modular_conduit_terminal",
+        "item:start_core:max_4a_modular_conduit_terminal",
+        "item:start_core:opv_4a_modular_conduit_terminal",
+        "item:start_core:uev_4a_modular_conduit_terminal",
+        "item:start_core:uhv_4a_modular_conduit_terminal",
+        "item:start_core:uiv_4a_modular_conduit_terminal",
+        "item:start_core:uv_4a_modular_conduit_terminal",
+        "item:start_core:uxv_4a_modular_conduit_terminal",
+        "item:start_core:zpm_4a_modular_conduit_terminal"
+    ]
+}

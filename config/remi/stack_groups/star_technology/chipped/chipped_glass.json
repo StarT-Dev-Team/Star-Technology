@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_glass",
+    "name": "Chipped Glass",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:glass"
+    ],
+    "exclusions": [
+        "item:minecraft:glass"
+    ]
+}

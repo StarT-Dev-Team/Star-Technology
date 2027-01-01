@@ -1,0 +1,18 @@
+{
+    "id": "start:framed_slabs",
+    "name": "Framed Slabs",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_adj_double_copycat_slab",
+        "item:framedblocks:framed_adj_double_slab",
+        "item:framedblocks:framed_centered_slab",
+        "item:framedblocks:framed_checkered_slab",
+        "item:framedblocks:framed_divided_slab",
+        "item:framedblocks:framed_double_slab",
+        "item:framedblocks:framed_pyramid_slab",
+        "item:framedblocks:framed_slab",
+        "item:framedblocks:framed_slab_corner",
+        "item:framedblocks:framed_slab_edge"
+    ]
+}

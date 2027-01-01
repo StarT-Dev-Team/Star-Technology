@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_bookshelf",
+    "name": "Chipped Bookshelf",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:bookshelf"
+    ],
+    "exclusions": [
+        "item:minecraft:bookshelf"
+    ]
+}

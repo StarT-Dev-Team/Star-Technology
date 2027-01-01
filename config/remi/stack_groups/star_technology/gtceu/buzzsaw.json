@@ -1,0 +1,32 @@
+{
+    "id": "start:buzzsaw",
+    "name": "Buzzsaws",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:aluminium_buzzsaw",
+        "item:gtceu:blue_steel_buzzsaw",
+        "item:gtceu:bronze_buzzsaw",
+        "item:gtceu:cobalt_brass_buzzsaw",
+        "item:gtceu:damascus_steel_buzzsaw",
+        "item:gtceu:diamond_buzzsaw",
+        "item:gtceu:duranium_buzzsaw",
+        "item:gtceu:hsse_buzzsaw",
+        "item:gtceu:invar_buzzsaw",
+        "item:gtceu:iron_buzzsaw",
+        "item:gtceu:naquadah_alloy_buzzsaw",
+        "item:gtceu:netherite_buzzsaw",
+        "item:gtceu:neutronium_buzzsaw",
+        "item:gtceu:red_steel_buzzsaw",
+        "item:gtceu:rose_gold_buzzsaw",
+        "item:gtceu:stainless_steel_buzzsaw",
+        "item:gtceu:steel_buzzsaw",
+        "item:gtceu:sterling_silver_buzzsaw",
+        "item:gtceu:titanium_buzzsaw",
+        "item:gtceu:tungsten_carbide_buzzsaw",
+        "item:gtceu:tungsten_steel_buzzsaw",
+        "item:gtceu:ultimet_buzzsaw",
+        "item:gtceu:vanadium_steel_buzzsaw",
+        "item:gtceu:wrought_iron_buzzsaw"
+    ]
+}

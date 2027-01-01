@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_lapis_block",
+    "name": "Chipped Lapis Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:lapis_block"
+    ],
+    "exclusions": [
+        "item:minecraft:lapis_block"
+    ]
+}

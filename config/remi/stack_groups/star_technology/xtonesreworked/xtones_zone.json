@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_zone",
+    "name": "Zone Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:zone_block_0",
+        "item:xtonesreworked:zone_block_1",
+        "item:xtonesreworked:zone_block_10",
+        "item:xtonesreworked:zone_block_11",
+        "item:xtonesreworked:zone_block_12",
+        "item:xtonesreworked:zone_block_13",
+        "item:xtonesreworked:zone_block_14",
+        "item:xtonesreworked:zone_block_15",
+        "item:xtonesreworked:zone_block_2",
+        "item:xtonesreworked:zone_block_3",
+        "item:xtonesreworked:zone_block_4",
+        "item:xtonesreworked:zone_block_5",
+        "item:xtonesreworked:zone_block_6",
+        "item:xtonesreworked:zone_block_7",
+        "item:xtonesreworked:zone_block_8",
+        "item:xtonesreworked:zone_block_9"
+    ]
+}

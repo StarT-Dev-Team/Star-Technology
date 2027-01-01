@@ -1,0 +1,14 @@
+{
+    "id": "start:transcension_sigils",
+    "name": "Transcension Sigils",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:transcension_engraved_gnomus_sigil",
+        "item:kubejs:transcension_engraved_illustris_sigil",
+        "item:kubejs:transcension_engraved_sylvestris_sigil",
+        "item:kubejs:transcension_engraved_tenebrosus_sigil",
+        "item:kubejs:transcension_engraved_undina_sigil",
+        "item:kubejs:transcension_engraved_vulcanus_sigil"
+    ]
+}

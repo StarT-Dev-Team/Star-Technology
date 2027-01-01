@@ -1,0 +1,20 @@
+{
+    "id": "start:framed_rails",
+    "name": "Framed Rails",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:framedblocks:framed_activator_rail_slope",
+        "item:framedblocks:framed_detector_rail_slope",
+        "item:framedblocks:framed_fancy_activator_rail",
+        "item:framedblocks:framed_fancy_activator_rail_slope",
+        "item:framedblocks:framed_fancy_detector_rail",
+        "item:framedblocks:framed_fancy_detector_rail_slope",
+        "item:framedblocks:framed_fancy_powered_rail",
+        "item:framedblocks:framed_fancy_powered_rail_slope",
+        "item:framedblocks:framed_fancy_rail",
+        "item:framedblocks:framed_fancy_rail_slope",
+        "item:framedblocks:framed_powered_rail_slope",
+        "item:framedblocks:framed_rail_slope"
+    ]
+}

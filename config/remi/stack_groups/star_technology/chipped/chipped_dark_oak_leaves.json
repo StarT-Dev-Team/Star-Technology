@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_dark_oak_leaves",
+    "name": "Chipped Dark Oak Leaves",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:dark_oak_leaves"
+    ],
+    "exclusions": [
+        "item:minecraft:dark_oak_leaves"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_purple_glazed_terracotta",
+    "name": "Chipped Purple Glazed Terracotta",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:purple_glazed_terracotta"
+    ],
+    "exclusions": [
+        "item:minecraft:purple_glazed_terracotta"
+    ]
+}

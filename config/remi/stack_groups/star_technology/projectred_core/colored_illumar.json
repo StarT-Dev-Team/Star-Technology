@@ -1,0 +1,24 @@
+{
+    "id": "start:colored_illumar",
+    "name": "Colored Illumars",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:projectred_core:black_illumar",
+        "item:projectred_core:blue_illumar",
+        "item:projectred_core:brown_illumar",
+        "item:projectred_core:cyan_illumar",
+        "item:projectred_core:gray_illumar",
+        "item:projectred_core:green_illumar",
+        "item:projectred_core:light_blue_illumar",
+        "item:projectred_core:light_gray_illumar",
+        "item:projectred_core:lime_illumar",
+        "item:projectred_core:magenta_illumar",
+        "item:projectred_core:orange_illumar",
+        "item:projectred_core:pink_illumar",
+        "item:projectred_core:purple_illumar",
+        "item:projectred_core:red_illumar",
+        "item:projectred_core:white_illumar",
+        "item:projectred_core:yellow_illumar"
+    ]
+}

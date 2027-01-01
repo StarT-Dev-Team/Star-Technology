@@ -1,0 +1,13 @@
+{
+    "id": "start:matte_xychorium_bricks",
+    "name": "Matte Xychorium Bricks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:matte_xychorium_bricks_blue",
+        "item:xycraft_world:matte_xychorium_bricks_dark",
+        "item:xycraft_world:matte_xychorium_bricks_green",
+        "item:xycraft_world:matte_xychorium_bricks_light",
+        "item:xycraft_world:matte_xychorium_bricks_red"
+    ]
+}

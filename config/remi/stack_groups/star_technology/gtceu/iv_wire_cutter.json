@@ -1,0 +1,32 @@
+{
+    "id": "start:iv_wire_cutter",
+    "name": "IV Wire Cutters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:iv_aluminium_wire_cutter",
+        "item:gtceu:iv_blue_steel_wire_cutter",
+        "item:gtceu:iv_bronze_wire_cutter",
+        "item:gtceu:iv_cobalt_brass_wire_cutter",
+        "item:gtceu:iv_damascus_steel_wire_cutter",
+        "item:gtceu:iv_diamond_wire_cutter",
+        "item:gtceu:iv_duranium_wire_cutter",
+        "item:gtceu:iv_hsse_wire_cutter",
+        "item:gtceu:iv_invar_wire_cutter",
+        "item:gtceu:iv_iron_wire_cutter",
+        "item:gtceu:iv_naquadah_alloy_wire_cutter",
+        "item:gtceu:iv_netherite_wire_cutter",
+        "item:gtceu:iv_neutronium_wire_cutter",
+        "item:gtceu:iv_red_steel_wire_cutter",
+        "item:gtceu:iv_rose_gold_wire_cutter",
+        "item:gtceu:iv_stainless_steel_wire_cutter",
+        "item:gtceu:iv_steel_wire_cutter",
+        "item:gtceu:iv_sterling_silver_wire_cutter",
+        "item:gtceu:iv_titanium_wire_cutter",
+        "item:gtceu:iv_tungsten_carbide_wire_cutter",
+        "item:gtceu:iv_tungsten_steel_wire_cutter",
+        "item:gtceu:iv_ultimet_wire_cutter",
+        "item:gtceu:iv_vanadium_steel_wire_cutter",
+        "item:gtceu:iv_wrought_iron_wire_cutter"
+    ]
+}

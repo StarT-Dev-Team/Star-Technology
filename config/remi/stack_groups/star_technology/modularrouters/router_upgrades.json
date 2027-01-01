@@ -1,0 +1,18 @@
+{
+    "id": "start:router_upgrades",
+    "name": "Router Upgrades",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:modularrouters:blank_upgrade",
+        "item:modularrouters:blast_upgrade",
+        "item:modularrouters:camouflage_upgrade",
+        "item:modularrouters:energy_upgrade",
+        "item:modularrouters:fluid_upgrade",
+        "item:modularrouters:muffler_upgrade",
+        "item:modularrouters:security_upgrade",
+        "item:modularrouters:speed_upgrade",
+        "item:modularrouters:stack_upgrade",
+        "item:modularrouters:sync_upgrade"
+    ]
+}

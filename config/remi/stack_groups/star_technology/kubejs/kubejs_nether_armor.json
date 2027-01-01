@@ -1,0 +1,12 @@
+{
+    "id": "start:kubejs_nether_armor",
+    "name": "Nether Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:nether_boots",
+        "item:kubejs:nether_chestplate",
+        "item:kubejs:nether_helmet",
+        "item:kubejs:nether_leggings"
+    ]
+}

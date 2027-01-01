@@ -1,0 +1,11 @@
+{
+    "id": "start:froglights",
+    "name": "Froglights",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:minecraft:ochre_froglight",
+        "item:minecraft:pearlescent_froglight",
+        "item:minecraft:verdant_froglight"
+    ]
+}

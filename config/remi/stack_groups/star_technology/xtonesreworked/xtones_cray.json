@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_cray",
+    "name": "Cray Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:cray_block_0",
+        "item:xtonesreworked:cray_block_1",
+        "item:xtonesreworked:cray_block_10",
+        "item:xtonesreworked:cray_block_11",
+        "item:xtonesreworked:cray_block_12",
+        "item:xtonesreworked:cray_block_13",
+        "item:xtonesreworked:cray_block_14",
+        "item:xtonesreworked:cray_block_15",
+        "item:xtonesreworked:cray_block_2",
+        "item:xtonesreworked:cray_block_3",
+        "item:xtonesreworked:cray_block_4",
+        "item:xtonesreworked:cray_block_5",
+        "item:xtonesreworked:cray_block_6",
+        "item:xtonesreworked:cray_block_7",
+        "item:xtonesreworked:cray_block_8",
+        "item:xtonesreworked:cray_block_9"
+    ]
+}

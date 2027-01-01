@@ -1,0 +1,7 @@
+{
+    "id": "start:plasma_buckets",
+    "name": "Plasma Buckets",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_plasma_bucket"
+}

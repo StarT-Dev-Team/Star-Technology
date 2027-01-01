@@ -1,0 +1,26 @@
+{
+    "id": "start:thermal_rf_coil_kits",
+    "name": "RF Coil Kits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ev_rfc_kit",
+        "item:kubejs:ev_rfs_kit",
+        "item:kubejs:ev_rft_kit",
+        "item:kubejs:hv_rfc_kit",
+        "item:kubejs:hv_rfs_kit",
+        "item:kubejs:hv_rft_kit",
+        "item:kubejs:iv_rfc_kit",
+        "item:kubejs:iv_rfs_kit",
+        "item:kubejs:iv_rft_kit",
+        "item:kubejs:lv_rfc_kit",
+        "item:kubejs:lv_rfs_kit",
+        "item:kubejs:lv_rft_kit",
+        "item:kubejs:mv_rfc_kit",
+        "item:kubejs:mv_rfs_kit",
+        "item:kubejs:mv_rft_kit",
+        "item:kubejs:ulv_rfc_kit",
+        "item:kubejs:ulv_rfs_kit",
+        "item:kubejs:ulv_rft_kit"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "id": "start:bacteria",
+    "name": "Bacteria",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:bacteria_bituminimonas_combustilis",
+        "item:start_core:bacteria_carbanogasibacter_volatilis",
+        "item:start_core:bacteria_dormant",
+        "item:start_core:bacteria_fermentibacter_solvatis",
+        "item:start_core:bacteria_octanivorax_sorbitolens",
+        "item:start_core:bacteria_petrospirillum_solvans",
+        "item:start_core:bacteria_xylotoxibacter_aromatica"
+    ]
+}

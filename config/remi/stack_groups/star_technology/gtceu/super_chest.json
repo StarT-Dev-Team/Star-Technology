@@ -1,0 +1,12 @@
+{
+    "id": "start:super_chest",
+    "name": "Super Chests",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_super_chest",
+        "item:gtceu:hv_super_chest",
+        "item:gtceu:lv_super_chest",
+        "item:gtceu:mv_super_chest"
+    ]
+}

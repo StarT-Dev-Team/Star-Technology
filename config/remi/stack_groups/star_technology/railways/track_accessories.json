@@ -1,0 +1,11 @@
+{
+    "id": "start:track_accessories",
+    "name": "Track Couplers and Switches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:railways:track_coupler",
+        "item:railways:track_switch_andesite",
+        "item:railways:track_switch_brass"
+    ]
+}

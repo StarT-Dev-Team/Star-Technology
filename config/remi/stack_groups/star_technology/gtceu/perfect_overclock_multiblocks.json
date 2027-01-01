@@ -1,0 +1,25 @@
+{
+    "id": "start:perfect_overclock_multiblocks",
+    "name": "Perfect Overclock Multiblocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:large_rock_crusher",
+        "item:gtceu:t_large_arc_furnace",
+        "item:gtceu:t_large_autoclave",
+        "item:gtceu:t_large_bender",
+        "item:gtceu:t_large_centrifuge",
+        "item:gtceu:t_large_electrolyzer",
+        "item:gtceu:t_large_electromagnetic_separator",
+        "item:gtceu:t_large_extruder",
+        "item:gtceu:t_large_forming_press",
+        "item:gtceu:t_large_lathe",
+        "item:gtceu:t_large_macerator",
+        "item:gtceu:t_large_mixer",
+        "item:gtceu:t_large_ore_washer",
+        "item:gtceu:t_large_pulverizer",
+        "item:gtceu:t_large_sifter",
+        "item:gtceu:t_large_thermal_centrifuge",
+        "item:gtceu:t_large_wiremill"
+    ]
+}

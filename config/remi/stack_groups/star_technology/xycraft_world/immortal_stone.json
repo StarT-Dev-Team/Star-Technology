@@ -1,0 +1,13 @@
+{
+    "id": "start:immortal_stone",
+    "name": "Immortal Stone",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xycraft_world:immortal_stone_blue",
+        "item:xycraft_world:immortal_stone_dark",
+        "item:xycraft_world:immortal_stone_green",
+        "item:xycraft_world:immortal_stone_light",
+        "item:xycraft_world:immortal_stone_red"
+    ]
+}

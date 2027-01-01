@@ -1,0 +1,12 @@
+{
+    "id": "start:minecraft_iron_armor",
+    "name": "Iron Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:minecraft:iron_boots",
+        "item:minecraft:iron_chestplate",
+        "item:minecraft:iron_helmet",
+        "item:minecraft:iron_leggings"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "id": "start:rechiseled_rose_quartz",
+    "name": "Rechiseled Rose Quartz",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:rose_quartz_bricks",
+        "item:rechiseledcreate:rose_quartz_bricks_connecting",
+        "item:rechiseledcreate:rose_quartz_chiseled",
+        "item:rechiseledcreate:rose_quartz_chiseled_connecting",
+        "item:rechiseledcreate:rose_quartz_crushed",
+        "item:rechiseledcreate:rose_quartz_crushed_connecting",
+        "item:rechiseledcreate:rose_quartz_polished_block",
+        "item:rechiseledcreate:rose_quartz_polished_block_connecting",
+        "item:rechiseledcreate:rose_quartz_squares",
+        "item:rechiseledcreate:rose_quartz_squares_connecting",
+        "item:rechiseledcreate:rose_quartz_tiles_connecting"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "id": "start:64a_energy_converter",
+    "name": "64A Energy Converters",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_64a_energy_converter",
+        "item:start_core:iv_64a_energy_converter",
+        "item:start_core:luv_64a_energy_converter",
+        "item:start_core:uev_64a_energy_converter",
+        "item:start_core:uhv_64a_energy_converter",
+        "item:start_core:uv_64a_energy_converter",
+        "item:start_core:zpm_64a_energy_converter"
+    ]
+}

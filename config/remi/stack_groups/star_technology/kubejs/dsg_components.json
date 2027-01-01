@@ -1,0 +1,20 @@
+{
+    "id": "start:dsg_components",
+    "name": "DSG Components",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:dsg_chevron",
+        "item:kubejs:dsg_computational_matrix",
+        "item:kubejs:dsg_dimensional_supercomputer",
+        "item:kubejs:dsg_dpu",
+        "item:kubejs:dsg_energy_modulator",
+        "item:kubejs:dsg_enscription_chip",
+        "item:kubejs:dsg_enscription_plate",
+        "item:kubejs:dsg_field_stabiliser",
+        "item:kubejs:dsg_reinforced_plating",
+        "item:kubejs:dsg_stargate_rod_base",
+        "item:kubejs:dsg_stellar_access_point",
+        "item:kubejs:dsg_stellar_dialer"
+    ]
+}

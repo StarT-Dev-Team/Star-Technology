@@ -1,0 +1,16 @@
+{
+    "id": "start:me_stocking_input_bus",
+    "name": "ME Stocking Input Buses",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:me_stocking_input_bus",
+        "item:gtceu:me_stocking_input_bus_opv",
+        "item:gtceu:me_stocking_input_bus_uev",
+        "item:gtceu:me_stocking_input_bus_uhv",
+        "item:gtceu:me_stocking_input_bus_uiv",
+        "item:gtceu:me_stocking_input_bus_uv",
+        "item:gtceu:me_stocking_input_bus_uxv",
+        "item:gtceu:me_stocking_input_bus_zpm"
+    ]
+}

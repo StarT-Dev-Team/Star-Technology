@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_green_terracotta",
+    "name": "Chipped Green Terracotta",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:green_terracotta"
+    ],
+    "exclusions": [
+        "item:minecraft:green_terracotta"
+    ]
+}

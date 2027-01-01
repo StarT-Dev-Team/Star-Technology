@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_stripped_spruce_log",
+    "name": "Chipped Stripped Spruce Log",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:stripped_spruce_log"
+    ],
+    "exclusions": [
+        "item:minecraft:stripped_spruce_log"
+    ]
+}

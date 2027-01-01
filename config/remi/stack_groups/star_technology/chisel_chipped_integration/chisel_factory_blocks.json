@@ -1,0 +1,29 @@
+{
+    "id": "start:chisel_factory_blocks",
+    "name": "Chisel Factory Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:factory_blue_circuits",
+        "item:chisel_chipped_integration:factory_blue_framed_circuit",
+        "item:chisel_chipped_integration:factory_blue_wireframe",
+        "item:chisel_chipped_integration:factory_circuit",
+        "item:chisel_chipped_integration:factory_dotted_rusty_plate",
+        "item:chisel_chipped_integration:factory_gold_framed_purple_plates",
+        "item:chisel_chipped_integration:factory_gold_plated_circuit",
+        "item:chisel_chipped_integration:factory_grinder",
+        "item:chisel_chipped_integration:factory_ice_ice_ice",
+        "item:chisel_chipped_integration:factory_metal_column",
+        "item:chisel_chipped_integration:factory_metalbox",
+        "item:chisel_chipped_integration:factory_old_vents",
+        "item:chisel_chipped_integration:factory_orange_white_caution_stripes",
+        "item:chisel_chipped_integration:factory_purple_wireframe",
+        "item:chisel_chipped_integration:factory_rusty_plate",
+        "item:chisel_chipped_integration:factory_segmented_rusty_plates",
+        "item:chisel_chipped_integration:factory_slighly_rusty_plate",
+        "item:chisel_chipped_integration:factory_vents",
+        "item:chisel_chipped_integration:factory_very_rusty_plate",
+        "item:chisel_chipped_integration:factory_wireframe",
+        "item:chisel_chipped_integration:factory_yellow_black_caution_stripes"
+    ]
+}

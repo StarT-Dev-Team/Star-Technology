@@ -1,0 +1,15 @@
+{
+    "id": "start:nether_quartz_tools",
+    "name": "Nether Quartz Tools",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:nether_quartz_axe",
+        "item:ae2:nether_quartz_cutting_knife",
+        "item:ae2:nether_quartz_hoe",
+        "item:ae2:nether_quartz_pickaxe",
+        "item:ae2:nether_quartz_shovel",
+        "item:ae2:nether_quartz_sword",
+        "item:ae2:nether_quartz_wrench"
+    ]
+}

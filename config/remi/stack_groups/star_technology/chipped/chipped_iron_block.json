@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_iron_block",
+    "name": "Chipped Iron Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:iron_block"
+    ],
+    "exclusions": [
+        "item:minecraft:iron_block"
+    ]
+}

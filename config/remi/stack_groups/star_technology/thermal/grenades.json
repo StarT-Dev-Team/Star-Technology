@@ -1,0 +1,19 @@
+{
+    "id": "start:grenades",
+    "name": "Grenades",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:thermal:earth_grenade",
+        "item:thermal:ender_grenade",
+        "item:thermal:explosive_grenade",
+        "item:thermal:fire_grenade",
+        "item:thermal:glowstone_grenade",
+        "item:thermal:ice_grenade",
+        "item:thermal:lightning_grenade",
+        "item:thermal:nuke_grenade",
+        "item:thermal:phyto_grenade",
+        "item:thermal:redstone_grenade",
+        "item:thermal:slime_grenade"
+    ]
+}

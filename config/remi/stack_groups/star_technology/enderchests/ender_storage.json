@@ -1,0 +1,13 @@
+{
+    "id": "start:ender_storage",
+    "name": "Ender Chests and Tanks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:enderchests:ender_bag",
+        "item:enderchests:ender_chest",
+        "item:enderchests:ender_pouch",
+        "item:endertanks:ender_bucket",
+        "item:endertanks:ender_tank"
+    ]
+}

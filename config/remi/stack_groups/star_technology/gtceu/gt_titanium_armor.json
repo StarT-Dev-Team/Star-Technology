@@ -1,0 +1,12 @@
+{
+    "id": "start:gt_titanium_armor",
+    "name": "Titanium Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:titanium_boots",
+        "item:gtceu:titanium_chestplate",
+        "item:gtceu:titanium_helmet",
+        "item:gtceu:titanium_leggings"
+    ]
+}

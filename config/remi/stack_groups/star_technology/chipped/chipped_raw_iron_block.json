@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_raw_iron_block",
+    "name": "Chipped Raw Iron Block",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:raw_iron_block"
+    ],
+    "exclusions": [
+        "item:minecraft:raw_iron_block"
+    ]
+}

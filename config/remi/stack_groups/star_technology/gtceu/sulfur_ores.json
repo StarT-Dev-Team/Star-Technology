@@ -1,0 +1,19 @@
+{
+    "id": "start:sulfur_ores",
+    "name": "Sulfur Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:basalt_sulfur_ore",
+        "item:gtceu:blackstone_sulfur_ore",
+        "item:gtceu:endstone_sulfur_ore",
+        "item:gtceu:gravel_sulfur_ore",
+        "item:gtceu:marble_sulfur_ore",
+        "item:gtceu:netherrack_sulfur_ore",
+        "item:gtceu:red_granite_sulfur_ore",
+        "item:gtceu:red_sand_sulfur_ore",
+        "item:gtceu:sand_sulfur_ore",
+        "item:gtceu:tuff_sulfur_ore",
+        "item:thermal:deepslate_sulfur_ore"
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": "start:me_crafting_cpus",
+    "name": "ME Crafting CPUs",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:ae2:16k_crafting_storage",
+        "item:ae2:1k_crafting_storage",
+        "item:ae2:256k_crafting_storage",
+        "item:ae2:4k_crafting_storage",
+        "item:ae2:64k_crafting_storage",
+        "item:ae2:crafting_monitor",
+        "item:ae2:crafting_unit",
+        "item:expandedae:exp_crafting_unit",
+        "item:expandedae:singularity_crafting_storage",
+        "item:megacells:16m_crafting_storage",
+        "item:megacells:1m_crafting_storage",
+        "item:megacells:256m_crafting_storage",
+        "item:megacells:4m_crafting_storage",
+        "item:megacells:64m_crafting_storage",
+        "item:megacells:mega_crafting_monitor",
+        "item:megacells:mega_crafting_unit"
+    ]
+}

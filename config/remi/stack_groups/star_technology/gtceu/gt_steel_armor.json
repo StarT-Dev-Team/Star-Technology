@@ -1,0 +1,12 @@
+{
+    "id": "start:gt_steel_armor",
+    "name": "Steel Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:steel_boots",
+        "item:gtceu:steel_chestplate",
+        "item:gtceu:steel_helmet",
+        "item:gtceu:steel_leggings"
+    ]
+}

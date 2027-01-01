@@ -1,0 +1,7 @@
+{
+    "id": "start:hex_cables",
+    "name": "Hex Cables",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:.+_hex_cable"
+}

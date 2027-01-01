@@ -1,0 +1,15 @@
+{
+    "id": "start:chisel_bronze_blocks",
+    "name": "Chisel Bronze Blocks",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:metal_bronze_bolted",
+        "item:chisel_chipped_integration:metal_bronze_caution",
+        "item:chisel_chipped_integration:metal_bronze_egregious",
+        "item:chisel_chipped_integration:metal_bronze_industrial_relic",
+        "item:chisel_chipped_integration:metal_bronze_scaffold",
+        "item:chisel_chipped_integration:metal_bronze_shipping_crate",
+        "item:chisel_chipped_integration:metal_bronze_thermal"
+    ]
+}

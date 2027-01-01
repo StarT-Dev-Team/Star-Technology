@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_sols",
+    "name": "Sols Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:sols_block_0",
+        "item:xtonesreworked:sols_block_1",
+        "item:xtonesreworked:sols_block_10",
+        "item:xtonesreworked:sols_block_11",
+        "item:xtonesreworked:sols_block_12",
+        "item:xtonesreworked:sols_block_13",
+        "item:xtonesreworked:sols_block_14",
+        "item:xtonesreworked:sols_block_15",
+        "item:xtonesreworked:sols_block_2",
+        "item:xtonesreworked:sols_block_3",
+        "item:xtonesreworked:sols_block_4",
+        "item:xtonesreworked:sols_block_5",
+        "item:xtonesreworked:sols_block_6",
+        "item:xtonesreworked:sols_block_7",
+        "item:xtonesreworked:sols_block_8",
+        "item:xtonesreworked:sols_block_9"
+    ]
+}

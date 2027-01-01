@@ -1,0 +1,7 @@
+{
+    "id": "start:gcrops",
+    "name": "GCrop Seeds",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:start_core:.+_gcrop"
+}

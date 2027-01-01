@@ -1,0 +1,22 @@
+{
+    "id": "start:gt_red_granite",
+    "name": "Red Granite Variants",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:chiseled_red_granite",
+        "item:gtceu:cracked_red_granite_bricks",
+        "item:gtceu:mossy_red_granite_bricks",
+        "item:gtceu:mossy_red_granite_cobblestone",
+        "item:gtceu:polished_red_granite",
+        "item:gtceu:red_granite",
+        "item:gtceu:red_granite_bricks",
+        "item:gtceu:red_granite_cobblestone",
+        "item:gtceu:red_granite_small_tile",
+        "item:gtceu:red_granite_tile",
+        "item:gtceu:red_granite_windmill_a",
+        "item:gtceu:red_granite_windmill_b",
+        "item:gtceu:small_red_granite_bricks",
+        "item:gtceu:square_red_granite_bricks"
+    ]
+}

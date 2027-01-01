@@ -1,0 +1,12 @@
+{
+    "id": "start:sgjourney_naquadah_armor",
+    "name": "Naquadah Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:sgjourney:naquadah_boots",
+        "item:sgjourney:naquadah_chestplate",
+        "item:sgjourney:naquadah_helmet",
+        "item:sgjourney:naquadah_leggings"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "id": "start:router_augments",
+    "name": "Router Augments",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:modularrouters:fast_pickup_augment",
+        "item:modularrouters:filter_round_robin_augment",
+        "item:modularrouters:mimic_augment",
+        "item:modularrouters:pickup_delay_augment",
+        "item:modularrouters:pushing_augment",
+        "item:modularrouters:range_down_augment",
+        "item:modularrouters:range_up_augment",
+        "item:modularrouters:redstone_augment",
+        "item:modularrouters:regulator_augment",
+        "item:modularrouters:stack_augment",
+        "item:modularrouters:xp_vacuum_augment"
+    ]
+}

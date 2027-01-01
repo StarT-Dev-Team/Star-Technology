@@ -1,0 +1,24 @@
+{
+    "id": "start:rechiseled_jungle_window",
+    "name": "Rechiseled Jungle Window",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:rechiseledcreate:jungle_window_bars",
+        "item:rechiseledcreate:jungle_window_bars_connecting",
+        "item:rechiseledcreate:jungle_window_covered",
+        "item:rechiseledcreate:jungle_window_covered_connecting",
+        "item:rechiseledcreate:jungle_window_diagonal",
+        "item:rechiseledcreate:jungle_window_diagonal_connecting",
+        "item:rechiseledcreate:jungle_window_large",
+        "item:rechiseledcreate:jungle_window_large_connecting",
+        "item:rechiseledcreate:jungle_window_panes",
+        "item:rechiseledcreate:jungle_window_panes_connecting",
+        "item:rechiseledcreate:jungle_window_rounded",
+        "item:rechiseledcreate:jungle_window_rounded_connecting",
+        "item:rechiseledcreate:jungle_window_swirling",
+        "item:rechiseledcreate:jungle_window_swirling_connecting",
+        "item:rechiseledcreate:jungle_window_tiles",
+        "item:rechiseledcreate:jungle_window_tiles_connecting"
+    ]
+}

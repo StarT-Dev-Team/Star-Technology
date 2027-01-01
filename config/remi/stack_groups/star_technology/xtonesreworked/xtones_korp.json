@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_korp",
+    "name": "Korp Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:korp_block_0",
+        "item:xtonesreworked:korp_block_1",
+        "item:xtonesreworked:korp_block_10",
+        "item:xtonesreworked:korp_block_11",
+        "item:xtonesreworked:korp_block_12",
+        "item:xtonesreworked:korp_block_13",
+        "item:xtonesreworked:korp_block_14",
+        "item:xtonesreworked:korp_block_15",
+        "item:xtonesreworked:korp_block_2",
+        "item:xtonesreworked:korp_block_3",
+        "item:xtonesreworked:korp_block_4",
+        "item:xtonesreworked:korp_block_5",
+        "item:xtonesreworked:korp_block_6",
+        "item:xtonesreworked:korp_block_7",
+        "item:xtonesreworked:korp_block_8",
+        "item:xtonesreworked:korp_block_9"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "id": "start:256a_laser_source_hatch",
+    "name": "256A Laser Source Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:iv_256a_laser_source_hatch",
+        "item:gtceu:luv_256a_laser_source_hatch",
+        "item:gtceu:opv_256a_laser_source_hatch",
+        "item:gtceu:uev_256a_laser_source_hatch",
+        "item:gtceu:uhv_256a_laser_source_hatch",
+        "item:gtceu:uiv_256a_laser_source_hatch",
+        "item:gtceu:uv_256a_laser_source_hatch",
+        "item:gtceu:uxv_256a_laser_source_hatch",
+        "item:gtceu:zpm_256a_laser_source_hatch"
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_lair",
+    "name": "Lair Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:lair_block_0",
+        "item:xtonesreworked:lair_block_1",
+        "item:xtonesreworked:lair_block_10",
+        "item:xtonesreworked:lair_block_11",
+        "item:xtonesreworked:lair_block_12",
+        "item:xtonesreworked:lair_block_13",
+        "item:xtonesreworked:lair_block_14",
+        "item:xtonesreworked:lair_block_15",
+        "item:xtonesreworked:lair_block_2",
+        "item:xtonesreworked:lair_block_3",
+        "item:xtonesreworked:lair_block_4",
+        "item:xtonesreworked:lair_block_5",
+        "item:xtonesreworked:lair_block_6",
+        "item:xtonesreworked:lair_block_7",
+        "item:xtonesreworked:lair_block_8",
+        "item:xtonesreworked:lair_block_9"
+    ]
+}

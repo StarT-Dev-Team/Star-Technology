@@ -1,0 +1,7 @@
+{
+    "id": "start:long_rods",
+    "name": "Long Rods",
+    "type": "remi:regex",
+    "priority": 20,
+    "regex": "item:gtceu:long_.+_rod"
+}

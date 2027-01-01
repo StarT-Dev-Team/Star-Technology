@@ -1,0 +1,13 @@
+{
+    "id": "start:power_unit",
+    "name": "Power Units",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_power_unit",
+        "item:gtceu:hv_power_unit",
+        "item:gtceu:iv_power_unit",
+        "item:gtceu:lv_power_unit",
+        "item:gtceu:mv_power_unit"
+    ]
+}

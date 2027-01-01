@@ -1,0 +1,12 @@
+{
+    "id": "start:acacia_totems",
+    "name": "Acacia Totems",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:architects_palette:blank_acacia_totem",
+        "item:architects_palette:grinning_acacia_totem",
+        "item:architects_palette:placid_acacia_totem",
+        "item:architects_palette:shocked_acacia_totem"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "id": "start:gcrop_mutator",
+    "name": "GCrop Mutators",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:ev_gcrop_mutator",
+        "item:start_core:gcrop_mutator",
+        "item:start_core:hv_gcrop_mutator",
+        "item:start_core:iv_gcrop_mutator",
+        "item:start_core:luv_gcrop_mutator",
+        "item:start_core:lv_gcrop_mutator",
+        "item:start_core:mv_gcrop_mutator",
+        "item:start_core:opv_gcrop_mutator",
+        "item:start_core:uev_gcrop_mutator",
+        "item:start_core:uhv_gcrop_mutator",
+        "item:start_core:uiv_gcrop_mutator",
+        "item:start_core:uv_gcrop_mutator",
+        "item:start_core:uxv_gcrop_mutator",
+        "item:start_core:zpm_gcrop_mutator"
+    ]
+}

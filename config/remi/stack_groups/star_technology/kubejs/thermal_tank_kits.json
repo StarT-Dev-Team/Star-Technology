@@ -1,0 +1,14 @@
+{
+    "id": "start:thermal_tank_kits",
+    "name": "Expanded Tank Kits",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ev_fls_kit",
+        "item:kubejs:hv_fls_kit",
+        "item:kubejs:iv_fls_kit",
+        "item:kubejs:lv_fls_kit",
+        "item:kubejs:mv_fls_kit",
+        "item:kubejs:ulv_fls_kit"
+    ]
+}

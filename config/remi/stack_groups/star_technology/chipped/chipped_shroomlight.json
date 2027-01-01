@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_shroomlight",
+    "name": "Chipped Shroomlight",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:shroomlight"
+    ],
+    "exclusions": [
+        "item:minecraft:shroomlight"
+    ]
+}

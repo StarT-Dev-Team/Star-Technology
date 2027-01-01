@@ -1,0 +1,24 @@
+{
+    "id": "start:chisel_legacy_carpet",
+    "name": "Chisel Legacy Carpet",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:chisel_chipped_integration:carpet_legacy_black",
+        "item:chisel_chipped_integration:carpet_legacy_blue",
+        "item:chisel_chipped_integration:carpet_legacy_brown",
+        "item:chisel_chipped_integration:carpet_legacy_cyan",
+        "item:chisel_chipped_integration:carpet_legacy_gray",
+        "item:chisel_chipped_integration:carpet_legacy_green",
+        "item:chisel_chipped_integration:carpet_legacy_light_blue",
+        "item:chisel_chipped_integration:carpet_legacy_light_gray",
+        "item:chisel_chipped_integration:carpet_legacy_lime",
+        "item:chisel_chipped_integration:carpet_legacy_magenta",
+        "item:chisel_chipped_integration:carpet_legacy_orange",
+        "item:chisel_chipped_integration:carpet_legacy_pink",
+        "item:chisel_chipped_integration:carpet_legacy_purple",
+        "item:chisel_chipped_integration:carpet_legacy_red",
+        "item:chisel_chipped_integration:carpet_legacy_white",
+        "item:chisel_chipped_integration:carpet_legacy_yellow"
+    ]
+}

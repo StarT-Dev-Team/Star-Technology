@@ -1,0 +1,11 @@
+{
+    "id": "start:large_miner",
+    "name": "Large Miners",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_large_miner",
+        "item:gtceu:iv_large_miner",
+        "item:gtceu:luv_large_miner"
+    ]
+}

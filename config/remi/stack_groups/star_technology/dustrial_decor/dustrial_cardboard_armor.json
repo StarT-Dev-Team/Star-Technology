@@ -1,0 +1,12 @@
+{
+    "id": "start:dustrial_cardboard_armor",
+    "name": "Cardboard Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:dustrial_decor:cardboard_boots",
+        "item:dustrial_decor:cardboard_chestplate",
+        "item:dustrial_decor:cardboard_helmet",
+        "item:dustrial_decor:cardboard_leggings"
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_agon",
+    "name": "Agon Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:agon_block_0",
+        "item:xtonesreworked:agon_block_1",
+        "item:xtonesreworked:agon_block_10",
+        "item:xtonesreworked:agon_block_11",
+        "item:xtonesreworked:agon_block_12",
+        "item:xtonesreworked:agon_block_13",
+        "item:xtonesreworked:agon_block_14",
+        "item:xtonesreworked:agon_block_15",
+        "item:xtonesreworked:agon_block_2",
+        "item:xtonesreworked:agon_block_3",
+        "item:xtonesreworked:agon_block_4",
+        "item:xtonesreworked:agon_block_5",
+        "item:xtonesreworked:agon_block_6",
+        "item:xtonesreworked:agon_block_7",
+        "item:xtonesreworked:agon_block_8",
+        "item:xtonesreworked:agon_block_9"
+    ]
+}

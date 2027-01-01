@@ -1,0 +1,14 @@
+{
+    "id": "start:output_hatch_4x",
+    "name": "Output Hatches 4x",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_output_hatch_4x",
+        "item:gtceu:iv_output_hatch_4x",
+        "item:gtceu:luv_output_hatch_4x",
+        "item:gtceu:uhv_output_hatch_4x",
+        "item:gtceu:uv_output_hatch_4x",
+        "item:gtceu:zpm_output_hatch_4x"
+    ]
+}

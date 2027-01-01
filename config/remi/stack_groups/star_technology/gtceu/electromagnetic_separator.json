@@ -1,0 +1,19 @@
+{
+    "id": "start:electromagnetic_separator",
+    "name": "Electromagnetic Separators",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:ev_electromagnetic_separator",
+        "item:gtceu:hv_electromagnetic_separator",
+        "item:gtceu:iv_electromagnetic_separator",
+        "item:gtceu:luv_electromagnetic_separator",
+        "item:gtceu:lv_electromagnetic_separator",
+        "item:gtceu:mv_electromagnetic_separator",
+        "item:gtceu:uev_electromagnetic_separator",
+        "item:gtceu:uhv_electromagnetic_separator",
+        "item:gtceu:uiv_electromagnetic_separator",
+        "item:gtceu:uv_electromagnetic_separator",
+        "item:gtceu:zpm_electromagnetic_separator"
+    ]
+}

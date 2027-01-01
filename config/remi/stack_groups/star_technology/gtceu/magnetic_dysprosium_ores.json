@@ -1,0 +1,23 @@
+{
+    "id": "start:magnetic_dysprosium_ores",
+    "name": "Magnetic Dysprosium Ores",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:andesite_magnetic_dysprosium_ore",
+        "item:gtceu:basalt_magnetic_dysprosium_ore",
+        "item:gtceu:blackstone_magnetic_dysprosium_ore",
+        "item:gtceu:deepslate_magnetic_dysprosium_ore",
+        "item:gtceu:diorite_magnetic_dysprosium_ore",
+        "item:gtceu:endstone_magnetic_dysprosium_ore",
+        "item:gtceu:granite_magnetic_dysprosium_ore",
+        "item:gtceu:gravel_magnetic_dysprosium_ore",
+        "item:gtceu:magnetic_dysprosium_ore",
+        "item:gtceu:marble_magnetic_dysprosium_ore",
+        "item:gtceu:netherrack_magnetic_dysprosium_ore",
+        "item:gtceu:red_granite_magnetic_dysprosium_ore",
+        "item:gtceu:red_sand_magnetic_dysprosium_ore",
+        "item:gtceu:sand_magnetic_dysprosium_ore",
+        "item:gtceu:tuff_magnetic_dysprosium_ore"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:gt_bronze_armor",
+    "name": "Bronze Armor",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:bronze_boots",
+        "item:gtceu:bronze_chestplate",
+        "item:gtceu:bronze_helmet",
+        "item:gtceu:bronze_leggings"
+    ]
+}

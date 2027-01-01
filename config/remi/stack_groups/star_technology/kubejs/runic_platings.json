@@ -1,0 +1,12 @@
+{
+    "id": "start:runic_platings",
+    "name": "Runic Platings",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:runic_pathway_plating",
+        "item:kubejs:runic_reinforced_plating",
+        "item:kubejs:runic_stabilization_plating",
+        "item:kubejs:runic_transportation_plating"
+    ]
+}

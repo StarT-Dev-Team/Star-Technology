@@ -1,0 +1,10 @@
+{
+    "id": "start:hell_forges",
+    "name": "Hell Forges",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:fornaxs_infernal_rotary_engine",
+        "item:start_core:hellforge"
+    ]
+}

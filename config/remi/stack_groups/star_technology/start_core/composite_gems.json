@@ -1,0 +1,26 @@
+{
+    "id": "start:composite_gems",
+    "name": "Composite Gems",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:start_core:adamantine_composite_gem",
+        "item:start_core:ancient_netherite_composite_gem",
+        "item:start_core:atomic_nether_sludge_composite_gem",
+        "item:start_core:calamatium_composite_gem",
+        "item:start_core:celestine_composite_gem",
+        "item:start_core:crookesite_composite_gem",
+        "item:start_core:einsteinium_253_composite_gem",
+        "item:start_core:estalt_composite_gem",
+        "item:start_core:fermium_composite_gem",
+        "item:start_core:isovol_composite_gem",
+        "item:start_core:kitkaite_composite_gem",
+        "item:start_core:lautarite_composite_gem",
+        "item:start_core:mythril_composite_gem",
+        "item:start_core:neptunium_composite_gem",
+        "item:start_core:plutonium_241_composite_gem",
+        "item:start_core:titanite_composite_gem",
+        "item:start_core:xenotime_composite_gem",
+        "item:start_core:zapolite_composite_gem"
+    ]
+}

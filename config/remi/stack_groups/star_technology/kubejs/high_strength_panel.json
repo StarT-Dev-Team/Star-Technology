@@ -1,0 +1,12 @@
+{
+    "id": "start:high_strength_panel",
+    "name": "High Strength Panels",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:kubejs:ruined_high_strength_panel",
+        "item:kubejs:uev_high_strength_panel",
+        "item:kubejs:uhv_high_strength_panel",
+        "item:kubejs:uiv_high_strength_panel"
+    ]
+}

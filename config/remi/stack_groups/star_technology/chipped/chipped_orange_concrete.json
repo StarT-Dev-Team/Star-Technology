@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_orange_concrete",
+    "name": "Chipped Orange Concrete",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:orange_concrete"
+    ],
+    "exclusions": [
+        "item:minecraft:orange_concrete"
+    ]
+}

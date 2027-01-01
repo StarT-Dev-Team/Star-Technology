@@ -1,0 +1,24 @@
+{
+    "id": "start:xtones_zoea",
+    "name": "Zoea Xtones",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:xtonesreworked:zoea_block_0",
+        "item:xtonesreworked:zoea_block_1",
+        "item:xtonesreworked:zoea_block_10",
+        "item:xtonesreworked:zoea_block_11",
+        "item:xtonesreworked:zoea_block_12",
+        "item:xtonesreworked:zoea_block_13",
+        "item:xtonesreworked:zoea_block_14",
+        "item:xtonesreworked:zoea_block_15",
+        "item:xtonesreworked:zoea_block_2",
+        "item:xtonesreworked:zoea_block_3",
+        "item:xtonesreworked:zoea_block_4",
+        "item:xtonesreworked:zoea_block_5",
+        "item:xtonesreworked:zoea_block_6",
+        "item:xtonesreworked:zoea_block_7",
+        "item:xtonesreworked:zoea_block_8",
+        "item:xtonesreworked:zoea_block_9"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:dual_output_hatch",
+    "name": "Dual Output Hatches",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "item:gtceu:luv_dual_output_hatch",
+        "item:gtceu:uhv_dual_output_hatch",
+        "item:gtceu:uv_dual_output_hatch",
+        "item:gtceu:zpm_dual_output_hatch"
+    ]
+}

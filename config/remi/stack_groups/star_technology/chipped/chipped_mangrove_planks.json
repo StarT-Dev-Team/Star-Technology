@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_mangrove_planks",
+    "name": "Chipped Mangrove Planks",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:mangrove_planks"
+    ],
+    "exclusions": [
+        "item:minecraft:mangrove_planks"
+    ]
+}

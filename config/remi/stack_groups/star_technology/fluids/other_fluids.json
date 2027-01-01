@@ -1,0 +1,22 @@
+{
+    "id": "start:other_fluids",
+    "name": "Other Fluids",
+    "type": "remi:group",
+    "priority": 20,
+    "contents": [
+        "fluid:cofh_core:experience",
+        "fluid:cofh_core:honey",
+        "fluid:cofh_core:potion",
+        "fluid:create:chocolate",
+        "fluid:create:honey",
+        "fluid:create:potion",
+        "fluid:create:tea",
+        "fluid:exnihilosequentia:sea_water",
+        "fluid:exnihilosequentia:witch_water",
+        "fluid:minecraft:empty",
+        "fluid:minecraft:lava",
+        "fluid:minecraft:milk",
+        "fluid:minecraft:water",
+        "fluid:railways:paint"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_spruce_planks",
+    "name": "Chipped Spruce Planks",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:spruce_planks"
+    ],
+    "exclusions": [
+        "item:minecraft:spruce_planks"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_nether_sprouts",
+    "name": "Chipped Nether Sprouts",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:nether_sprouts"
+    ],
+    "exclusions": [
+        "item:minecraft:nether_sprouts"
+    ]
+}

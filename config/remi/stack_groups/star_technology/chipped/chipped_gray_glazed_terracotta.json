@@ -1,0 +1,12 @@
+{
+    "id": "start:chipped_gray_glazed_terracotta",
+    "name": "Chipped Gray Glazed Terracotta",
+    "type": "remi:group",
+    "priority": 10,
+    "contents": [
+        "#item:chipped:gray_glazed_terracotta"
+    ],
+    "exclusions": [
+        "item:minecraft:gray_glazed_terracotta"
+    ]
+}
