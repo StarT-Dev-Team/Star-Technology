@@ -30,6 +30,7 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .rotationState(RotationState.NON_Y_AXIS)
         .recipeTypes(['tree_greenhouse', 'wild_garden', 'crop_greenhouse'])
         .recipeModifiers([GTRecipeModifiers.OC_NON_PERFECT, GTRecipeModifiers.BATCH_MODE])
+        .allowMobSpawning(false)
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
         .pattern((definition) =>
             newFactoryBlockPattern([

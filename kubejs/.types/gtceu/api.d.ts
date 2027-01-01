@@ -1633,6 +1633,7 @@ declare namespace internal.com.gregtechceu.gtceu.api.registry.registrate {
         ) => this;
         shapeInfos(shapes: (definition: MultiblockMachineDefinition) => MultiblockShapeInfo[]): this;
         additionalDisplay(additionalDisplay: $wrapped<BiConsumer<IMultiController, List<Component>>>): this;
+        allowMobSpawning(allowMobSpawning: boolean): this;
     }
 }
 
