@@ -12,11 +12,11 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .appearanceBlock(() => Block.getBlock('gtceu:stable_machine_casing'))
         .pattern((definition) =>
             newFactoryBlockPattern([
-                ' GCCCG | GTTTG | GTTTG |  GGG  ',
-                ' CPPPC | T   T | T   T | GCCCG ',
-                ' CPMPC | T M T | T M T | GCCCG ',
-                ' CPPPC | T   T | T   T | GCCCG ',
-                ' GC@CG | GTTTG | GTTTG |  GGG  ',
+                'GCCCG|GTTTG|GTTTG| GGG ',
+                'CPPPC|T   T|T   T|GCCCG',
+                'CPMPC|T M T|T M T|GCCCG',
+                'CPPPC|T   T|T   T|GCCCG',
+                'GC@CG|GTTTG|GTTTG| GGG ',
             ])
                 .whereDict({
                     C: P.anyOf([

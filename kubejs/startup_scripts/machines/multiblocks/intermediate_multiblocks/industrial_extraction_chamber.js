@@ -12,13 +12,11 @@ GTCEuStartupEvents.registry('gtceu:machine', (event) => {
         .appearanceBlock(GTBlocks.CASING_STAINLESS_CLEAN)
         .pattern((definition) =>
             newFactoryBlockPattern([
-                '       |       |       |       |       ',
-                '  PPP  |  CCC  |  CGC  |   G   |       ',
-                ' PMMMP | C   C | C   C |       |   G   ',
-                ' PMIMP | C I C | G I G | G I G |  GGG  ',
-                ' PMMMP | C   C | C   C |       |   G   ',
-                '  PPP  |  C@C  |  CGC  |   G   |       ',
-                '       |       |       |       |       ',
+                ' PPP | CCC | CGC |  G  |     ',
+                'PMMMP|C   C|C   C|     |  G  ',
+                'PMIMP|C I C|G I G|G I G| GGG ',
+                'PMMMP|C   C|C   C|     |  G  ',
+                ' PPP | C@C | CGC |  G  |     ',
             ])
                 .whereDict({
                     C: P.anyOf([
